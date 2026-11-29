@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="28%" r="85%">
+      <stop offset="0%" stop-color="#201038"/>
+      <stop offset="50%" stop-color="#0a0414"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <circle cx="320" cy="220" r="80" fill="none" stroke="#ffd24a" stroke-width="5" opacity="0.4"/>
+  <circle cx="260" cy="180" r="10" fill="#5ee0ff" opacity="0.7"/>
+  <circle cx="380" cy="170" r="10" fill="#ff4fd8" opacity="0.7"/>
+  <circle cx="320" cy="140" r="10" fill="#b8ff3d" opacity="0.7"/>
+  <rect x="250" y="360" width="140" height="110" rx="14" fill="#c4a574" opacity="0.3"/>
+  <rect x="210" y="510" width="14" height="60" rx="3" fill="#ffd24a" opacity="0.4"/>
+  <rect x="280" y="460" width="14" height="110" rx="3" fill="#5ee0ff" opacity="0.5"/>
+  <rect x="350" y="440" width="14" height="130" rx="3" fill="#ff4fd8" opacity="0.55"/>
+  <rect x="420" y="490" width="14" height="80" rx="3" fill="#b8ff3d" opacity="0.4"/>
+</svg>
