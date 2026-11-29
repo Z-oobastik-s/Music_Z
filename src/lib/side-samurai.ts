@@ -46,16 +46,16 @@ export class SideSamurai {
   private onTick(t: TempoTick): void {
     if (!this.playing || this.frames.length < 2) return;
 
-    // 2x bob + pose rate vs one-step-per-beat (was too flipbook)
-    const phase2 = (t.beats * 2) % 1;
-    const nod = Math.pow(1 - phase2, 2);
+    // 4x bob + pose rate vs one-step-per-beat (another 2x after half beat)
+    const phase4 = (t.beats * 4) % 1;
+    const nod = Math.pow(1 - phase4, 2);
     this.writeMotion(nod);
 
     if (t.time <= 0) return;
-    const halfBeat = Math.floor(t.beats * 2);
-    if (halfBeat !== this.lastBeat) {
+    const quarterBeat = Math.floor(t.beats * 4);
+    if (quarterBeat !== this.lastBeat) {
       if (this.lastBeat >= 0) this.step();
-      this.lastBeat = halfBeat;
+      this.lastBeat = quarterBeat;
     }
   }
 

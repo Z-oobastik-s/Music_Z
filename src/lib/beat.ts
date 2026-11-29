@@ -445,16 +445,16 @@ export class BeatMotion {
       ({ bass, mid, voice, energy, onset, bassHit } = this.fallback());
     }
 
-    // Faster envelopes (~2x response) so viz doesn't sit on stepped frames
-    this.envBass = this.follow(this.envBass, bass, 0.75, 0.22);
-    this.envMid = this.follow(this.envMid, mid, 0.65, 0.18);
-    this.envVoice = this.follow(this.envVoice, voice, 0.55, 0.16);
-    this.envEnergy = this.follow(this.envEnergy, energy, 0.7, 0.24);
+    // Faster envelopes (~4x snappy) so side viz tracks the groove hard
+    this.envBass = this.follow(this.envBass, bass, 0.92, 0.38);
+    this.envMid = this.follow(this.envMid, mid, 0.85, 0.32);
+    this.envVoice = this.follow(this.envVoice, voice, 0.8, 0.28);
+    this.envEnergy = this.follow(this.envEnergy, energy, 0.9, 0.4);
 
     if (onset > 0.1) {
-      this.kick = Math.min(1, Math.max(this.kick, onset * 1.35));
+      this.kick = Math.min(1, Math.max(this.kick, onset * 1.5));
     }
-    this.kick *= 0.68;
+    this.kick *= 0.5;
 
     this.updateGrid(performance.now(), bassHit);
 
