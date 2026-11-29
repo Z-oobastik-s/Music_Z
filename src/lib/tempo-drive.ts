@@ -73,7 +73,7 @@ export class TempoDrive {
     if (!this.playing || this.suspended || document.hidden || this.listeners.size === 0) return;
 
     const now = performance.now();
-    if (now - this.lastTickAt < 32) return; // ~30fps
+    if (now - this.lastTickAt < 16) return; // ~60fps — smoother playing FX
     this.lastTickAt = now;
 
     const media = this.media;
