@@ -5034,5 +5034,603 @@
     "description": "Short intro hybrid rave festival EDM slam (v2).",
     "durationSec": 171,
     "src": "tracks/instant-slam-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "148 bpm",
+      "festival",
+      "club",
+      "glitch"
+    ],
+    "cover": "covers/trick-slam.svg",
+    "style": "148 BPM hybrid underground rave into festival EDM. About 90 to 120 seconds. Better than Instant Slam. Intro under 8 seconds, then DJ tag, then a customized monster drop packed with tricks. Club Hard Count spark: kick, acid, one tom, reverse flash, hole. Drop toys: kick stutter edit, bass kill switch for one beat, pitch down snare brick, stereo clap flip, filter scream open, fake out silence, nuclear reentry, rising snare machine gun into a second bigger slam. Bright hard festival lead motif on top. Mostly instrumental after the tag. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no western, no gospel, no phone chime, no crow, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: hybrid rave into festival EDM with customized monster drop]\n[Tempo: 148 BPM]\n[Duration: 90 to 120 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[CRITICAL: intro under 8 seconds, then tag, then IMMEDIATE drop]\n[CRITICAL: NO long build, NO 30 second wait]\n[Fresh: BETTER than Instant Slam, NEW drop tricks]\n[Spine: kick, acid, one tom crash, reverse flash, heartbeat hole]\n[Drop core: four on the floor, chest sub, dirty rolling bass, tight sidechain, clap stacks, hard festival lead]\n[Drop tricks MUST happen: kick stutter, bass kill switch one beat, pitch down snare brick, stereo clap flip, filter scream, fake out silence, nuclear reentry, snare machine gun into bigger slam]\n[Vocal rule: ONLY one line is sung, then pure instrumental]\n[Vocal lock: deep male producer tag voice, chesty, confident, slightly rough, dry close mic]\n[Vocal lock: short punched delivery, no melisma, no long vowels]\n[Vocal lock: NOT default generic AI singer, NOT female, NOT cute, NOT soft whisper]\n[Forbid: soft pop, western, gospel, phone chime, crow, long ambient open]\n\n[INTRO max 8 seconds]\n[kick slamming from 0:00]\n[acid bite bar 1]\n[one floor tom crash]\n[reverse flash]\n[heartbeat hole under 1 second]\n\n[DJ tag]\n[deep male producer tag voice, chesty, confident, slightly rough, dry close mic]\n[sing only this one line]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n\n[DROP 1 customized]\n[wall slam NOW]\n[four on the floor + chest sub + rolling bass]\n[tight sidechain]\n[hard festival lead motif]\n[bars 1 to 4: clean pressure]\n[bars 5 to 6: kick stutter edit]\n[bar 7: bass kill switch one beat then slam back]\n[bar 8: stereo clap flip left right]\n[bars 9 to 12: lead hotter, clap stacks]\n[bars 13 to 14: pitch down snare brick]\n[bars 15 to 16: filter scream opens]\n\n[FAKE OUT]\n[full silence one beat]\n[nuclear reentry slam bigger than before]\n\n[DROP 1B]\n[same identity, heavier]\n[8 bars ride]\n\n[BREAK short 4 to 8 bars]\n[bass growl alone]\n[rising snare machine gun]\n[mute gasp]\n\n[DROP 2 boss]\n[biggest slam of the track]\n[all drop tricks denser]\n[kick stutter flash]\n[bass kill switch flash]\n[festival lead screaming]\n[final 8 absolute max]\n[hard stop on the downbeat]\n\n[Outro]\n[kick once]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "trick-slam",
+    "title": "Trick Slam",
+    "description": "Short intro hybrid rave EDM with customized drop tricks: stutter, kill switch, fake out nuke.",
+    "durationSec": 200,
+    "src": "tracks/trick-slam.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "148 bpm",
+      "festival",
+      "club",
+      "glitch"
+    ],
+    "cover": "covers/trick-slam.svg",
+    "style": "148 BPM hybrid underground rave into festival EDM. About 90 to 120 seconds. Better than Instant Slam. Intro under 8 seconds, then DJ tag, then a customized monster drop packed with tricks. Club Hard Count spark: kick, acid, one tom, reverse flash, hole. Drop toys: kick stutter edit, bass kill switch for one beat, pitch down snare brick, stereo clap flip, filter scream open, fake out silence, nuclear reentry, rising snare machine gun into a second bigger slam. Bright hard festival lead motif on top. Mostly instrumental after the tag. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no western, no gospel, no phone chime, no crow, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: hybrid rave into festival EDM with customized monster drop]\n[Tempo: 148 BPM]\n[Duration: 90 to 120 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[CRITICAL: intro under 8 seconds, then tag, then IMMEDIATE drop]\n[CRITICAL: NO long build, NO 30 second wait]\n[Fresh: BETTER than Instant Slam, NEW drop tricks]\n[Spine: kick, acid, one tom crash, reverse flash, heartbeat hole]\n[Drop core: four on the floor, chest sub, dirty rolling bass, tight sidechain, clap stacks, hard festival lead]\n[Drop tricks MUST happen: kick stutter, bass kill switch one beat, pitch down snare brick, stereo clap flip, filter scream, fake out silence, nuclear reentry, snare machine gun into bigger slam]\n[Vocal rule: ONLY one line is sung, then pure instrumental]\n[Vocal lock: deep male producer tag voice, chesty, confident, slightly rough, dry close mic]\n[Vocal lock: short punched delivery, no melisma, no long vowels]\n[Vocal lock: NOT default generic AI singer, NOT female, NOT cute, NOT soft whisper]\n[Forbid: soft pop, western, gospel, phone chime, crow, long ambient open]\n\n[INTRO max 8 seconds]\n[kick slamming from 0:00]\n[acid bite bar 1]\n[one floor tom crash]\n[reverse flash]\n[heartbeat hole under 1 second]\n\n[DJ tag]\n[deep male producer tag voice, chesty, confident, slightly rough, dry close mic]\n[sing only this one line]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n\n[DROP 1 customized]\n[wall slam NOW]\n[four on the floor + chest sub + rolling bass]\n[tight sidechain]\n[hard festival lead motif]\n[bars 1 to 4: clean pressure]\n[bars 5 to 6: kick stutter edit]\n[bar 7: bass kill switch one beat then slam back]\n[bar 8: stereo clap flip left right]\n[bars 9 to 12: lead hotter, clap stacks]\n[bars 13 to 14: pitch down snare brick]\n[bars 15 to 16: filter scream opens]\n\n[FAKE OUT]\n[full silence one beat]\n[nuclear reentry slam bigger than before]\n\n[DROP 1B]\n[same identity, heavier]\n[8 bars ride]\n\n[BREAK short 4 to 8 bars]\n[bass growl alone]\n[rising snare machine gun]\n[mute gasp]\n\n[DROP 2 boss]\n[biggest slam of the track]\n[all drop tricks denser]\n[kick stutter flash]\n[bass kill switch flash]\n[festival lead screaming]\n[final 8 absolute max]\n[hard stop on the downbeat]\n\n[Outro]\n[kick once]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "trick-slam-v2",
+    "title": "Trick Slam (v2)",
+    "description": "Customized hybrid rave EDM drop tricks (v2).",
+    "durationSec": 203,
+    "src": "tracks/trick-slam-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 145,
+    "tags": [
+      "edm",
+      "rave",
+      "145 bpm",
+      "festival",
+      "club",
+      "hard count"
+    ],
+    "cover": "covers/megaphone-drop.svg",
+    "style": "145 BPM hybrid: underground rave into festival EDM that actually pumps. About 100 to 120 seconds. Kill the previous breakbeat take completely. No Amen chops, no 174 racing, no empty fast drums. Club Hard Count DNA open under 8 seconds: mean kick, acid bite, late tom crash, reverse flash, heartbeat hole, NEW DJ tag voice: distorted megaphone MC bark, mid pitch, aggressive, radio crushed, not the old deep producer. Then a wide festival EDM drop with body: four on the floor, chest crushing sub, dirty rolling bass that never rests, super tight sidechain, clap stacks, a sticky hard lead motif you can hum, mute gasp then a bigger second slam. Feels like warehouse into mainstage. Mostly instrumental after the tag. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no western, no gospel, no phone chime, no crow, no breakbeat spam, no default generic AI vocal.",
+    "prompt": "[Type: hybrid underground rave into festival EDM, body pump]\n[Tempo: 145 BPM]\n[Duration: 100 to 120 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[KILL previous: NOT 174 breakbeat, NOT Amen chops, NOT empty fast drums only]\n[MISSION: rave + EDM mix must pump the body every bar]\n[CRITICAL: intro under 8 seconds, then tag, then IMMEDIATE drop]\n[Section A DNA: Club Hard Count, kick, acid bite, late tom crash, reverse flash, heartbeat hole]\n[Section B DNA: festival EDM drop, four on the floor, chest sub, dirty rolling bass, tight sidechain, clap stacks, sticky hard lead motif]\n[Lead: memorable hard stab motif, simple and sticky, not random neural noodling]\n[Vocal rule: ONLY one line is sung, then pure instrumental]\n[Vocal lock NEW: distorted megaphone MC bark]\n[Vocal lock: mid pitch male, aggressive, barked, radio crushed, slight grit and clip]\n[Vocal lock: short punched tag, no melisma, no long vowels, no singing]\n[Vocal lock: NOT the old deep chesty producer voice]\n[Vocal lock: NOT soft, NOT cute, NOT whisper, NOT clean pop singer, NOT default generic AI vocal]\n[Forbid: soft pop, western, gospel, phone chime, crow, breakbeat race, long ambient intro]\n\n[INTRO max 8 seconds]\n[kick already mean]\n[acid bite]\n[one floor tom crash]\n[reverse flash]\n[heartbeat hole under 1 second]\n\n[DJ tag]\n[distorted megaphone MC bark, mid pitch, aggressive, radio crushed]\n[sing only this one line]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n\n[DROP 1 festival EDM]\n[wall slam NOW]\n[pounding four on the floor]\n[chest crushing sub under every kick]\n[dirty rolling bass that never rests]\n[super tight greedy sidechain]\n[clap stacks on the backbeat]\n[sticky hard lead motif enters and repeats]\n[16 bars of real body pump]\n\n[BREAK short 4 to 8 bars]\n[bass and motif thin]\n[snare pressure climbs]\n[mute gasp one beat]\n\n[DROP 2 bigger]\n[bigger slam than drop 1]\n[same rave EDM identity, hungrier]\n[lead motif higher variation]\n[bass nastier]\n[final 8 absolute max]\n[hard stop on the downbeat]\n\n[Outro]\n[kick once]\n[tiny acid blip]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "megaphone-drop",
+    "title": "Megaphone Drop",
+    "description": "145 BPM rave into festival EDM with distorted megaphone MC tag.",
+    "durationSec": 208,
+    "src": "tracks/megaphone-drop.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 145,
+    "tags": [
+      "edm",
+      "rave",
+      "145 bpm",
+      "festival",
+      "club",
+      "hard count"
+    ],
+    "cover": "covers/megaphone-drop.svg",
+    "style": "145 BPM hybrid: underground rave into festival EDM that actually pumps. About 100 to 120 seconds. Kill the previous breakbeat take completely. No Amen chops, no 174 racing, no empty fast drums. Club Hard Count DNA open under 8 seconds: mean kick, acid bite, late tom crash, reverse flash, heartbeat hole, NEW DJ tag voice: distorted megaphone MC bark, mid pitch, aggressive, radio crushed, not the old deep producer. Then a wide festival EDM drop with body: four on the floor, chest crushing sub, dirty rolling bass that never rests, super tight sidechain, clap stacks, a sticky hard lead motif you can hum, mute gasp then a bigger second slam. Feels like warehouse into mainstage. Mostly instrumental after the tag. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no western, no gospel, no phone chime, no crow, no breakbeat spam, no default generic AI vocal.",
+    "prompt": "[Type: hybrid underground rave into festival EDM, body pump]\n[Tempo: 145 BPM]\n[Duration: 100 to 120 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[KILL previous: NOT 174 breakbeat, NOT Amen chops, NOT empty fast drums only]\n[MISSION: rave + EDM mix must pump the body every bar]\n[CRITICAL: intro under 8 seconds, then tag, then IMMEDIATE drop]\n[Section A DNA: Club Hard Count, kick, acid bite, late tom crash, reverse flash, heartbeat hole]\n[Section B DNA: festival EDM drop, four on the floor, chest sub, dirty rolling bass, tight sidechain, clap stacks, sticky hard lead motif]\n[Lead: memorable hard stab motif, simple and sticky, not random neural noodling]\n[Vocal rule: ONLY one line is sung, then pure instrumental]\n[Vocal lock NEW: distorted megaphone MC bark]\n[Vocal lock: mid pitch male, aggressive, barked, radio crushed, slight grit and clip]\n[Vocal lock: short punched tag, no melisma, no long vowels, no singing]\n[Vocal lock: NOT the old deep chesty producer voice]\n[Vocal lock: NOT soft, NOT cute, NOT whisper, NOT clean pop singer, NOT default generic AI vocal]\n[Forbid: soft pop, western, gospel, phone chime, crow, breakbeat race, long ambient intro]\n\n[INTRO max 8 seconds]\n[kick already mean]\n[acid bite]\n[one floor tom crash]\n[reverse flash]\n[heartbeat hole under 1 second]\n\n[DJ tag]\n[distorted megaphone MC bark, mid pitch, aggressive, radio crushed]\n[sing only this one line]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n\n[DROP 1 festival EDM]\n[wall slam NOW]\n[pounding four on the floor]\n[chest crushing sub under every kick]\n[dirty rolling bass that never rests]\n[super tight greedy sidechain]\n[clap stacks on the backbeat]\n[sticky hard lead motif enters and repeats]\n[16 bars of real body pump]\n\n[BREAK short 4 to 8 bars]\n[bass and motif thin]\n[snare pressure climbs]\n[mute gasp one beat]\n\n[DROP 2 bigger]\n[bigger slam than drop 1]\n[same rave EDM identity, hungrier]\n[lead motif higher variation]\n[bass nastier]\n[final 8 absolute max]\n[hard stop on the downbeat]\n\n[Outro]\n[kick once]\n[tiny acid blip]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "megaphone-drop-v2",
+    "title": "Megaphone Drop (v2)",
+    "description": "145 BPM rave into festival EDM with megaphone MC tag (v2).",
+    "durationSec": 200,
+    "src": "tracks/megaphone-drop-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 146,
+    "tags": [
+      "edm",
+      "rave",
+      "146 bpm",
+      "festival",
+      "club",
+      "hard count"
+    ],
+    "cover": "covers/hype-gravel.svg",
+    "style": "146 BPM hybrid underground rave into festival EDM. About 100 to 120 seconds. Fresh take, not Megaphone Drop clone. Intro under 8 seconds. Club Hard Count spark: mean kick, acid bite, late tom crash, reverse flash, heartbeat hole. DJ tag voice NEW again: drunk club hype man, low mid gravel, loose timing, close wet mic, not megaphone, not deep clean producer. Then IMMEDIATE festival EDM drop that pumps: four on the floor, chest crushing sub, dirty rolling bass, tight sidechain, clap stacks, sticky hard lead motif, one mute gasp, bigger second slam. Warehouse into mainstage. Mostly instrumental after the tag. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no western, no gospel, no phone chime, no crow, no breakbeat race, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: hybrid underground rave into festival EDM]\n[Tempo: 146 BPM]\n[Duration: 100 to 120 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[Fresh: NOT Megaphone Drop, NOT breakbeat takes]\n[MISSION: rave + EDM must pump every bar]\n[CRITICAL: intro under 8 seconds, tag, IMMEDIATE drop]\n[Section A: Club Hard Count kick, acid, late tom, reverse flash, heartbeat hole]\n[Section B: festival EDM four on the floor, chest sub, rolling bass, tight sidechain, clap stacks, sticky hard lead]\n[Vocal rule: ONLY one line is sung, then pure instrumental]\n[Vocal lock NEW: drunk club hype man]\n[Vocal lock: low mid gravel voice, loose swagger, close wet mic]\n[Vocal lock: short punched tag, no melisma, no long vowels]\n[Vocal lock: NOT megaphone bark, NOT deep clean producer, NOT soft, NOT cute, NOT whisper, NOT default generic AI vocal]\n[Forbid: soft pop, western, gospel, phone chime, crow, breakbeat race, long ambient intro]\n\n[INTRO max 8 seconds]\n[kick already mean]\n[acid bite]\n[one floor tom crash]\n[reverse flash]\n[heartbeat hole under 1 second]\n\n[DJ tag]\n[drunk club hype man, low mid gravel, loose swagger, close wet mic]\n[sing only this one line]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n\n[DROP 1]\n[wall slam NOW]\n[pounding four on the floor]\n[chest crushing sub]\n[dirty rolling bass that never rests]\n[super tight sidechain]\n[clap stacks]\n[sticky hard lead motif]\n[16 bars body pump]\n\n[BREAK short 4 to 8 bars]\n[bass and motif thin]\n[snare pressure climbs]\n[mute gasp one beat]\n\n[DROP 2 bigger]\n[bigger slam]\n[same identity hungrier]\n[lead motif higher]\n[bass nastier]\n[final 8 absolute max]\n[hard stop]\n\n[Outro]\n[kick once]\n[tiny acid blip]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "hype-gravel",
+    "title": "Hype Gravel",
+    "description": "146 BPM rave into festival EDM with drunk club hype man tag.",
+    "durationSec": 188,
+    "src": "tracks/hype-gravel.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 146,
+    "tags": [
+      "edm",
+      "rave",
+      "146 bpm",
+      "festival",
+      "club",
+      "hard count"
+    ],
+    "cover": "covers/hype-gravel.svg",
+    "style": "146 BPM hybrid underground rave into festival EDM. About 100 to 120 seconds. Fresh take, not Megaphone Drop clone. Intro under 8 seconds. Club Hard Count spark: mean kick, acid bite, late tom crash, reverse flash, heartbeat hole. DJ tag voice NEW again: drunk club hype man, low mid gravel, loose timing, close wet mic, not megaphone, not deep clean producer. Then IMMEDIATE festival EDM drop that pumps: four on the floor, chest crushing sub, dirty rolling bass, tight sidechain, clap stacks, sticky hard lead motif, one mute gasp, bigger second slam. Warehouse into mainstage. Mostly instrumental after the tag. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no western, no gospel, no phone chime, no crow, no breakbeat race, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: hybrid underground rave into festival EDM]\n[Tempo: 146 BPM]\n[Duration: 100 to 120 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[Fresh: NOT Megaphone Drop, NOT breakbeat takes]\n[MISSION: rave + EDM must pump every bar]\n[CRITICAL: intro under 8 seconds, tag, IMMEDIATE drop]\n[Section A: Club Hard Count kick, acid, late tom, reverse flash, heartbeat hole]\n[Section B: festival EDM four on the floor, chest sub, rolling bass, tight sidechain, clap stacks, sticky hard lead]\n[Vocal rule: ONLY one line is sung, then pure instrumental]\n[Vocal lock NEW: drunk club hype man]\n[Vocal lock: low mid gravel voice, loose swagger, close wet mic]\n[Vocal lock: short punched tag, no melisma, no long vowels]\n[Vocal lock: NOT megaphone bark, NOT deep clean producer, NOT soft, NOT cute, NOT whisper, NOT default generic AI vocal]\n[Forbid: soft pop, western, gospel, phone chime, crow, breakbeat race, long ambient intro]\n\n[INTRO max 8 seconds]\n[kick already mean]\n[acid bite]\n[one floor tom crash]\n[reverse flash]\n[heartbeat hole under 1 second]\n\n[DJ tag]\n[drunk club hype man, low mid gravel, loose swagger, close wet mic]\n[sing only this one line]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n\n[DROP 1]\n[wall slam NOW]\n[pounding four on the floor]\n[chest crushing sub]\n[dirty rolling bass that never rests]\n[super tight sidechain]\n[clap stacks]\n[sticky hard lead motif]\n[16 bars body pump]\n\n[BREAK short 4 to 8 bars]\n[bass and motif thin]\n[snare pressure climbs]\n[mute gasp one beat]\n\n[DROP 2 bigger]\n[bigger slam]\n[same identity hungrier]\n[lead motif higher]\n[bass nastier]\n[final 8 absolute max]\n[hard stop]\n\n[Outro]\n[kick once]\n[tiny acid blip]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "hype-gravel-v2",
+    "title": "Hype Gravel (v2)",
+    "description": "146 BPM rave into festival EDM with hype gravel tag (v2).",
+    "durationSec": 188,
+    "src": "tracks/hype-gravel-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "148 bpm",
+      "festival",
+      "club",
+      "reese"
+    ],
+    "cover": "covers/reese-laser.svg",
+    "style": "148 BPM hybrid rave into festival EDM, but a NEW weapon not a clone. About 100 to 120 seconds. Kill identical takes: no same rolling bass loop forever, no same lead wallpaper. Signature sound is a huge Reese bass that morphs under the kick, plus a laser pluck call and response hook. Intro under 6 seconds only. Club Hard Count flash then hole. DJ tag voice NEW: pitched down shadow MC, almost spoken under the breath then snaps loud on the last syllable, dry and scary, not robotic, not gravel hype, not megaphone. Drop A is dark warehouse pump. Mid track hard mute then Drop B flips brighter festival with the laser pluck hook in your face. Body must move. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no western, no gospel, no phone chime, no crow, no breakbeat race, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: hybrid rave into festival EDM, anti clone weapon]\n[Tempo: 148 BPM]\n[Duration: 100 to 120 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[ANTI CLONE: NOT Hype Gravel, NOT Megaphone Drop, NOT the same drop twice]\n[ANTI CLONE: Drop A and Drop B must feel like two different rooms]\n[MISSION: pump hard, memorable hook, obvious contrast]\n[CRITICAL: intro under 6 seconds, tag, IMMEDIATE Drop A]\n[Signature A: huge morphing Reese bass under the kick]\n[Signature B: laser pluck call and response hook, sticky and bright]\n[Section open: Club Hard Count flash, kick, acid blip, reverse, hole]\n[Vocal rule: ONLY one line is sung, then pure instrumental]\n[Vocal lock NEW: pitched down shadow MC]\n[Vocal lock: almost spoken under the breath, then snaps loud on last syllable]\n[Vocal lock: dry, scary, short, no melisma]\n[Vocal lock: NOT robotic announcer, NOT drunk gravel, NOT megaphone, NOT soft, NOT cute, NOT whisper, NOT default generic AI]\n[Forbid: soft pop, western, gospel, phone chime, crow, identical loop drop, long ambient intro]\n\n[INTRO max 6 seconds]\n[kick smash]\n[one acid blip]\n[reverse flash]\n[hole under 1 second]\n\n[DJ tag]\n[pitched down shadow MC, under breath then loud snap on last syllable, dry scary]\n[sing only this one line]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n\n[DROP A dark warehouse 16 bars]\n[four on the floor]\n[chest sub]\n[HUGE Reese bass morphing, dark and wide]\n[tight sidechain]\n[NO laser pluck yet]\n[claps dry and mean]\n[real body pump]\n\n[SWITCH]\n[HARD MUTE one full beat]\n[no smooth blend]\n[then Drop B]\n\n[DROP B bright festival 16 bars]\n[bigger slam]\n[Reese still under but brighter top]\n[LASER PLUCK call and response hook in your face]\n[clap stacks wider]\n[sidechain greedier]\n[this room feels different from Drop A]\n\n[BREAK short]\n[Reese alone morphs]\n[laser pluck answers once]\n[snare climb]\n[mute gasp]\n\n[DROP B2 final]\n[Drop B identity maxed]\n[laser pluck denser]\n[Reese nastier]\n[final 8 absolute peak]\n[hard stop]\n\n[Outro]\n[one laser pluck echo]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "reese-laser",
+    "title": "Reese Laser",
+    "description": "148 BPM dual room rave EDM: dark Reese warehouse into bright laser pluck festival.",
+    "durationSec": 202,
+    "src": "tracks/reese-laser.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "148 bpm",
+      "festival",
+      "club",
+      "reese"
+    ],
+    "cover": "covers/reese-laser.svg",
+    "style": "148 BPM hybrid rave into festival EDM, but a NEW weapon not a clone. About 100 to 120 seconds. Kill identical takes: no same rolling bass loop forever, no same lead wallpaper. Signature sound is a huge Reese bass that morphs under the kick, plus a laser pluck call and response hook. Intro under 6 seconds only. Club Hard Count flash then hole. DJ tag voice NEW: pitched down shadow MC, almost spoken under the breath then snaps loud on the last syllable, dry and scary, not robotic, not gravel hype, not megaphone. Drop A is dark warehouse pump. Mid track hard mute then Drop B flips brighter festival with the laser pluck hook in your face. Body must move. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no western, no gospel, no phone chime, no crow, no breakbeat race, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: hybrid rave into festival EDM, anti clone weapon]\n[Tempo: 148 BPM]\n[Duration: 100 to 120 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[ANTI CLONE: NOT Hype Gravel, NOT Megaphone Drop, NOT the same drop twice]\n[ANTI CLONE: Drop A and Drop B must feel like two different rooms]\n[MISSION: pump hard, memorable hook, obvious contrast]\n[CRITICAL: intro under 6 seconds, tag, IMMEDIATE Drop A]\n[Signature A: huge morphing Reese bass under the kick]\n[Signature B: laser pluck call and response hook, sticky and bright]\n[Section open: Club Hard Count flash, kick, acid blip, reverse, hole]\n[Vocal rule: ONLY one line is sung, then pure instrumental]\n[Vocal lock NEW: pitched down shadow MC]\n[Vocal lock: almost spoken under the breath, then snaps loud on last syllable]\n[Vocal lock: dry, scary, short, no melisma]\n[Vocal lock: NOT robotic announcer, NOT drunk gravel, NOT megaphone, NOT soft, NOT cute, NOT whisper, NOT default generic AI]\n[Forbid: soft pop, western, gospel, phone chime, crow, identical loop drop, long ambient intro]\n\n[INTRO max 6 seconds]\n[kick smash]\n[one acid blip]\n[reverse flash]\n[hole under 1 second]\n\n[DJ tag]\n[pitched down shadow MC, under breath then loud snap on last syllable, dry scary]\n[sing only this one line]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n\n[DROP A dark warehouse 16 bars]\n[four on the floor]\n[chest sub]\n[HUGE Reese bass morphing, dark and wide]\n[tight sidechain]\n[NO laser pluck yet]\n[claps dry and mean]\n[real body pump]\n\n[SWITCH]\n[HARD MUTE one full beat]\n[no smooth blend]\n[then Drop B]\n\n[DROP B bright festival 16 bars]\n[bigger slam]\n[Reese still under but brighter top]\n[LASER PLUCK call and response hook in your face]\n[clap stacks wider]\n[sidechain greedier]\n[this room feels different from Drop A]\n\n[BREAK short]\n[Reese alone morphs]\n[laser pluck answers once]\n[snare climb]\n[mute gasp]\n\n[DROP B2 final]\n[Drop B identity maxed]\n[laser pluck denser]\n[Reese nastier]\n[final 8 absolute peak]\n[hard stop]\n\n[Outro]\n[one laser pluck echo]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "reese-laser-v2",
+    "title": "Reese Laser (v2)",
+    "description": "148 BPM dual room rave EDM with Reese and laser pluck (v2).",
+    "durationSec": 203,
+    "src": "tracks/reese-laser-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "148 bpm",
+      "festival",
+      "remix",
+      "water"
+    ],
+    "cover": "covers/drip-bootleg.svg",
+    "style": "148 BPM remix style hybrid: underground rave mashed into festival EDM like a DJ bootleg mix. About 100 to 120 seconds. Better than Reese Laser. Water drop SFX are a featured motif: close wet drips in the intro hole, drop burst before transitions, rhythmic drip taps in the break. Violent DJ style transitions: tape stop into splash, hard mute into slam, filter whip into the other room. Drop A dark warehouse Reese pump. Drop B brighter festival remix flip with sticky lead. Intro under 6 seconds. DJ tag voice NEW: wet close whisper that turns into a sharp barked last word, intimate then violent. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no western, no gospel, no phone chime, no crow, no breakbeat race, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: remix style rave into festival EDM bootleg hybrid]\n[Tempo: 148 BPM]\n[Duration: 100 to 120 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[Fresh: BETTER than Reese Laser, NOT a clone, feels like a remix mash]\n[MISSION: ahuennye transitions + water drop motif + body pump]\n[CRITICAL: intro under 6 seconds]\n[Water drops FEATURED: close wet drip SFX, obvious, musical]\n[Water map: drips in intro hole, drip burst before each transition, rhythmic drip taps in break]\n[Transitions MUST be violent and obvious: tape stop into splash, hard mute into slam, filter whip room flip]\n[Drop A: dark warehouse, Reese bass morph, four on the floor]\n[Drop B: brighter festival remix flip, sticky lead, different room]\n[Vocal rule: ONLY one line is sung, then pure instrumental plus drop SFX]\n[Vocal lock NEW: wet close whisper that snaps into a sharp bark on the last word]\n[Vocal lock: intimate then violent, short, no melisma]\n[Vocal lock: NOT shadow MC clone, NOT robotic, NOT gravel hype, NOT megaphone, NOT soft cute, NOT default AI]\n[Forbid: soft pop, western, gospel, phone chime, crow, smooth boring blends, long ambient intro]\n\n[INTRO max 6 seconds]\n[kick smash]\n[close wet water drip drip]\n[reverse flash]\n[hole with one loud drip]\n\n[DJ tag]\n[wet close whisper then sharp bark on last word]\n[sing only this one line]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n\n[DROP A dark warehouse remix 16 bars]\n[four on the floor]\n[chest sub]\n[Reese bass morphing dark]\n[tight sidechain]\n[water drip taps ghosted under the hats, quiet but audible]\n[pump hard]\n\n[TRANSITION 1 violent]\n[tape stop]\n[water splash burst]\n[HARD MUTE half a beat]\n[slam into Drop B]\n\n[DROP B festival remix flip 16 bars]\n[different room, brighter]\n[bigger slam]\n[sticky festival lead hook]\n[Reese still under but brighter top]\n[clap stacks]\n[feels like a bootleg remix flip]\n\n[BREAK]\n[drums thin]\n[rhythmic water drip taps as percussion lead]\n[Reese breathes]\n[filter whip up]\n[drip burst]\n\n[TRANSITION 2]\n[filter whip]\n[hard mute one beat]\n[nuclear reentry]\n\n[DROP B2 final remix peak]\n[Drop B maxed]\n[lead denser]\n[Reese nastier]\n[one last drip into the hard stop]\n[hard stop]\n\n[Outro]\n[two slow wet drips]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "drip-bootleg",
+    "title": "Drip Bootleg",
+    "description": "Remix style rave into festival EDM with water drop motif and violent transitions.",
+    "durationSec": 232,
+    "src": "tracks/drip-bootleg.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "148 bpm",
+      "festival",
+      "remix",
+      "water"
+    ],
+    "cover": "covers/drip-bootleg.svg",
+    "style": "148 BPM remix style hybrid: underground rave mashed into festival EDM like a DJ bootleg mix. About 100 to 120 seconds. Better than Reese Laser. Water drop SFX are a featured motif: close wet drips in the intro hole, drop burst before transitions, rhythmic drip taps in the break. Violent DJ style transitions: tape stop into splash, hard mute into slam, filter whip into the other room. Drop A dark warehouse Reese pump. Drop B brighter festival remix flip with sticky lead. Intro under 6 seconds. DJ tag voice NEW: wet close whisper that turns into a sharp barked last word, intimate then violent. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no western, no gospel, no phone chime, no crow, no breakbeat race, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: remix style rave into festival EDM bootleg hybrid]\n[Tempo: 148 BPM]\n[Duration: 100 to 120 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[Fresh: BETTER than Reese Laser, NOT a clone, feels like a remix mash]\n[MISSION: ahuennye transitions + water drop motif + body pump]\n[CRITICAL: intro under 6 seconds]\n[Water drops FEATURED: close wet drip SFX, obvious, musical]\n[Water map: drips in intro hole, drip burst before each transition, rhythmic drip taps in break]\n[Transitions MUST be violent and obvious: tape stop into splash, hard mute into slam, filter whip room flip]\n[Drop A: dark warehouse, Reese bass morph, four on the floor]\n[Drop B: brighter festival remix flip, sticky lead, different room]\n[Vocal rule: ONLY one line is sung, then pure instrumental plus drop SFX]\n[Vocal lock NEW: wet close whisper that snaps into a sharp bark on the last word]\n[Vocal lock: intimate then violent, short, no melisma]\n[Vocal lock: NOT shadow MC clone, NOT robotic, NOT gravel hype, NOT megaphone, NOT soft cute, NOT default AI]\n[Forbid: soft pop, western, gospel, phone chime, crow, smooth boring blends, long ambient intro]\n\n[INTRO max 6 seconds]\n[kick smash]\n[close wet water drip drip]\n[reverse flash]\n[hole with one loud drip]\n\n[DJ tag]\n[wet close whisper then sharp bark on last word]\n[sing only this one line]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n\n[DROP A dark warehouse remix 16 bars]\n[four on the floor]\n[chest sub]\n[Reese bass morphing dark]\n[tight sidechain]\n[water drip taps ghosted under the hats, quiet but audible]\n[pump hard]\n\n[TRANSITION 1 violent]\n[tape stop]\n[water splash burst]\n[HARD MUTE half a beat]\n[slam into Drop B]\n\n[DROP B festival remix flip 16 bars]\n[different room, brighter]\n[bigger slam]\n[sticky festival lead hook]\n[Reese still under but brighter top]\n[clap stacks]\n[feels like a bootleg remix flip]\n\n[BREAK]\n[drums thin]\n[rhythmic water drip taps as percussion lead]\n[Reese breathes]\n[filter whip up]\n[drip burst]\n\n[TRANSITION 2]\n[filter whip]\n[hard mute one beat]\n[nuclear reentry]\n\n[DROP B2 final remix peak]\n[Drop B maxed]\n[lead denser]\n[Reese nastier]\n[one last drip into the hard stop]\n[hard stop]\n\n[Outro]\n[two slow wet drips]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "drip-bootleg-v2",
+    "title": "Drip Bootleg (v2)",
+    "description": "Remix style rave into festival EDM with water drop motif and violent transitions (v2).",
+    "durationSec": 229,
+    "src": "tracks/drip-bootleg-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "148 bpm",
+      "festival",
+      "remix",
+      "water"
+    ],
+    "cover": "covers/drip-bootleg.svg",
+    "style": "148 BPM remix style hybrid: underground rave mashed into festival EDM like a DJ bootleg mix. About 100 to 120 seconds. Better than Reese Laser. Water drop SFX are a featured motif: close wet drips in the intro hole, drop burst before transitions, rhythmic drip taps in the break. Violent DJ style transitions: tape stop into splash, hard mute into slam, filter whip into the other room. Drop A dark warehouse Reese pump. Drop B brighter festival remix flip with sticky lead. Intro under 6 seconds. DJ tag voice NEW: wet close whisper that turns into a sharp barked last word, intimate then violent. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no western, no gospel, no phone chime, no crow, no breakbeat race, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: remix style rave into festival EDM bootleg hybrid]\n[Tempo: 148 BPM]\n[Duration: 100 to 120 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[Fresh: BETTER than Reese Laser, NOT a clone, feels like a remix mash]\n[MISSION: ahuennye transitions + water drop motif + body pump]\n[CRITICAL: intro under 6 seconds]\n[Water drops FEATURED: close wet drip SFX, obvious, musical]\n[Water map: drips in intro hole, drip burst before each transition, rhythmic drip taps in break]\n[Transitions MUST be violent and obvious: tape stop into splash, hard mute into slam, filter whip room flip]\n[Drop A: dark warehouse, Reese bass morph, four on the floor]\n[Drop B: brighter festival remix flip, sticky lead, different room]\n[Vocal rule: ONLY one line is sung, then pure instrumental plus drop SFX]\n[Vocal lock NEW: wet close whisper that snaps into a sharp bark on the last word]\n[Vocal lock: intimate then violent, short, no melisma]\n[Vocal lock: NOT shadow MC clone, NOT robotic, NOT gravel hype, NOT megaphone, NOT soft cute, NOT default AI]\n[Forbid: soft pop, western, gospel, phone chime, crow, smooth boring blends, long ambient intro]\n\n[INTRO max 6 seconds]\n[kick smash]\n[close wet water drip drip]\n[reverse flash]\n[hole with one loud drip]\n\n[DJ tag]\n[wet close whisper then sharp bark on last word]\n[sing only this one line]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n\n[DROP A dark warehouse remix 16 bars]\n[four on the floor]\n[chest sub]\n[Reese bass morphing dark]\n[tight sidechain]\n[water drip taps ghosted under the hats, quiet but audible]\n[pump hard]\n\n[TRANSITION 1 violent]\n[tape stop]\n[water splash burst]\n[HARD MUTE half a beat]\n[slam into Drop B]\n\n[DROP B festival remix flip 16 bars]\n[different room, brighter]\n[bigger slam]\n[sticky festival lead hook]\n[Reese still under but brighter top]\n[clap stacks]\n[feels like a bootleg remix flip]\n\n[BREAK]\n[drums thin]\n[rhythmic water drip taps as percussion lead]\n[Reese breathes]\n[filter whip up]\n[drip burst]\n\n[TRANSITION 2]\n[filter whip]\n[hard mute one beat]\n[nuclear reentry]\n\n[DROP B2 final remix peak]\n[Drop B maxed]\n[lead denser]\n[Reese nastier]\n[one last drip into the hard stop]\n[hard stop]\n\n[Outro]\n[two slow wet drips]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "drip-bootleg-v3",
+    "title": "Drip Bootleg (v3)",
+    "description": "Remix style rave into festival EDM with water drop motif and violent transitions (v3).",
+    "durationSec": 226,
+    "src": "tracks/drip-bootleg-v3.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "148 bpm",
+      "festival",
+      "remix",
+      "water"
+    ],
+    "cover": "covers/drip-bootleg.svg",
+    "style": "148 BPM remix style hybrid: underground rave mashed into festival EDM like a DJ bootleg mix. About 100 to 120 seconds. Better than Reese Laser. Water drop SFX are a featured motif: close wet drips in the intro hole, drop burst before transitions, rhythmic drip taps in the break. Violent DJ style transitions: tape stop into splash, hard mute into slam, filter whip into the other room. Drop A dark warehouse Reese pump. Drop B brighter festival remix flip with sticky lead. Intro under 6 seconds. DJ tag voice NEW: wet close whisper that turns into a sharp barked last word, intimate then violent. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no western, no gospel, no phone chime, no crow, no breakbeat race, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: remix style rave into festival EDM bootleg hybrid]\n[Tempo: 148 BPM]\n[Duration: 100 to 120 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[Fresh: BETTER than Reese Laser, NOT a clone, feels like a remix mash]\n[MISSION: ahuennye transitions + water drop motif + body pump]\n[CRITICAL: intro under 6 seconds]\n[Water drops FEATURED: close wet drip SFX, obvious, musical]\n[Water map: drips in intro hole, drip burst before each transition, rhythmic drip taps in break]\n[Transitions MUST be violent and obvious: tape stop into splash, hard mute into slam, filter whip room flip]\n[Drop A: dark warehouse, Reese bass morph, four on the floor]\n[Drop B: brighter festival remix flip, sticky lead, different room]\n[Vocal rule: ONLY one line is sung, then pure instrumental plus drop SFX]\n[Vocal lock NEW: wet close whisper that snaps into a sharp bark on the last word]\n[Vocal lock: intimate then violent, short, no melisma]\n[Vocal lock: NOT shadow MC clone, NOT robotic, NOT gravel hype, NOT megaphone, NOT soft cute, NOT default AI]\n[Forbid: soft pop, western, gospel, phone chime, crow, smooth boring blends, long ambient intro]\n\n[INTRO max 6 seconds]\n[kick smash]\n[close wet water drip drip]\n[reverse flash]\n[hole with one loud drip]\n\n[DJ tag]\n[wet close whisper then sharp bark on last word]\n[sing only this one line]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n\n[DROP A dark warehouse remix 16 bars]\n[four on the floor]\n[chest sub]\n[Reese bass morphing dark]\n[tight sidechain]\n[water drip taps ghosted under the hats, quiet but audible]\n[pump hard]\n\n[TRANSITION 1 violent]\n[tape stop]\n[water splash burst]\n[HARD MUTE half a beat]\n[slam into Drop B]\n\n[DROP B festival remix flip 16 bars]\n[different room, brighter]\n[bigger slam]\n[sticky festival lead hook]\n[Reese still under but brighter top]\n[clap stacks]\n[feels like a bootleg remix flip]\n\n[BREAK]\n[drums thin]\n[rhythmic water drip taps as percussion lead]\n[Reese breathes]\n[filter whip up]\n[drip burst]\n\n[TRANSITION 2]\n[filter whip]\n[hard mute one beat]\n[nuclear reentry]\n\n[DROP B2 final remix peak]\n[Drop B maxed]\n[lead denser]\n[Reese nastier]\n[one last drip into the hard stop]\n[hard stop]\n\n[Outro]\n[two slow wet drips]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "drip-bootleg-v4",
+    "title": "Drip Bootleg (v4)",
+    "description": "Remix style rave into festival EDM with water drop motif and violent transitions (v4).",
+    "durationSec": 228,
+    "src": "tracks/drip-bootleg-v4.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "148 bpm",
+      "winter",
+      "bells",
+      "festival"
+    ],
+    "cover": "covers/jingle-knife.svg",
+    "style": "148 BPM winter imba: rave into festival EDM with weaponized jingle bells. About 90 to 110 seconds. NO long build, NO stretch before the drop. Intro max 3 seconds then tag then IMMEDIATE drop. Bells are cold metallic chops not cute Christmas. Drop A dark snow warehouse, ice shatter mute, Drop B brighter freeze festival with jingle hook. DJ tag voice TOTAL NEW freak: nasal cartoon villain through a broken toy speaker, squeaky mid, ugly and memorable, 1 second only, not deep AI man, not radio host, not whisper bark. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no western, no gospel, no phone chime, no crow, no santa cheese, no long intro stretch, no default generic AI vocal.",
+    "prompt": "[Type: winter imba rave into festival EDM, weaponized bells]\n[Tempo: 148 BPM]\n[Duration: 90 to 110 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[CRITICAL TIMING: intro MAX 3 seconds total before drop]\n[CRITICAL: NO stretch, NO long build, NO cinematic waiting, drop ASAP]\n[Fresh: same winter bells idea, FIXED timing, FIXED voice]\n[Bells: cold metallic jingle chops, NOT cute carol, NOT santa]\n[Drop A: dark warehouse Reese pump + bell knives]\n[Transition: ice shatter, mute half beat, slam]\n[Drop B: brighter festival, sticky jingle hook]\n[Vocal rule: ONLY one line, under 1 second feel, then instrumental]\n[Vocal lock FREAK NEW: nasal cartoon villain through broken toy speaker]\n[Vocal lock: squeaky mid pitch, ugly, funny scary, hyper short]\n[Vocal lock: NOT deep neural man, NOT radio host, NOT whisper bark, NOT megaphone, NOT robotic announcer, NOT gravel hype]\n[Vocal lock: NOT default generic AI vocal, NOT smooth baritone, NOT cinematic trailer voice]\n[Forbid: soft pop, western, gospel, phone chime, crow, santa cheese, stretched intro]\n\n[INTRO max 3 seconds ONLY]\n[0:00 kick already]\n[one jingle stab overlapping]\n[tiny hole half a beat MAX]\n[NO extra bars]\n\n[DJ tag INSTANT, under 1 second]\n[nasal cartoon villain through broken toy speaker, squeaky mid, ugly]\n[sing only this one line fast]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n[IMMEDIATE drop with zero gap]\n\n[DROP A dark snow 16 bars]\n[four on the floor NOW]\n[chest sub]\n[Reese dark]\n[jingle chops on offbeats]\n[pump]\n\n[TRANSITION]\n[ice shatter]\n[mute half beat]\n[slam]\n\n[DROP B freeze festival 16 bars]\n[brighter]\n[sticky jingle hook lead]\n[bigger slam]\n[clap stacks]\n\n[BREAK short 4 bars only]\n[bell chops]\n[snare climb]\n[mute gasp]\n\n[DROP B2 final]\n[max]\n[hard stop]\n\n[Outro]\n[one bell]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "jingle-knife",
+    "title": "Jingle Knife",
+    "description": "Winter imba rave EDM with weaponized jingle bells, 3 second intro, toy villain tag.",
+    "durationSec": 148,
+    "src": "tracks/jingle-knife.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "148 bpm",
+      "winter",
+      "bells",
+      "festival"
+    ],
+    "cover": "covers/jingle-knife.svg",
+    "style": "148 BPM winter imba: rave into festival EDM with weaponized jingle bells. About 90 to 110 seconds. NO long build, NO stretch before the drop. Intro max 3 seconds then tag then IMMEDIATE drop. Bells are cold metallic chops not cute Christmas. Drop A dark snow warehouse, ice shatter mute, Drop B brighter freeze festival with jingle hook. DJ tag voice TOTAL NEW freak: nasal cartoon villain through a broken toy speaker, squeaky mid, ugly and memorable, 1 second only, not deep AI man, not radio host, not whisper bark. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no western, no gospel, no phone chime, no crow, no santa cheese, no long intro stretch, no default generic AI vocal.",
+    "prompt": "[Type: winter imba rave into festival EDM, weaponized bells]\n[Tempo: 148 BPM]\n[Duration: 90 to 110 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[CRITICAL TIMING: intro MAX 3 seconds total before drop]\n[CRITICAL: NO stretch, NO long build, NO cinematic waiting, drop ASAP]\n[Fresh: same winter bells idea, FIXED timing, FIXED voice]\n[Bells: cold metallic jingle chops, NOT cute carol, NOT santa]\n[Drop A: dark warehouse Reese pump + bell knives]\n[Transition: ice shatter, mute half beat, slam]\n[Drop B: brighter festival, sticky jingle hook]\n[Vocal rule: ONLY one line, under 1 second feel, then instrumental]\n[Vocal lock FREAK NEW: nasal cartoon villain through broken toy speaker]\n[Vocal lock: squeaky mid pitch, ugly, funny scary, hyper short]\n[Vocal lock: NOT deep neural man, NOT radio host, NOT whisper bark, NOT megaphone, NOT robotic announcer, NOT gravel hype]\n[Vocal lock: NOT default generic AI vocal, NOT smooth baritone, NOT cinematic trailer voice]\n[Forbid: soft pop, western, gospel, phone chime, crow, santa cheese, stretched intro]\n\n[INTRO max 3 seconds ONLY]\n[0:00 kick already]\n[one jingle stab overlapping]\n[tiny hole half a beat MAX]\n[NO extra bars]\n\n[DJ tag INSTANT, under 1 second]\n[nasal cartoon villain through broken toy speaker, squeaky mid, ugly]\n[sing only this one line fast]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n[IMMEDIATE drop with zero gap]\n\n[DROP A dark snow 16 bars]\n[four on the floor NOW]\n[chest sub]\n[Reese dark]\n[jingle chops on offbeats]\n[pump]\n\n[TRANSITION]\n[ice shatter]\n[mute half beat]\n[slam]\n\n[DROP B freeze festival 16 bars]\n[brighter]\n[sticky jingle hook lead]\n[bigger slam]\n[clap stacks]\n\n[BREAK short 4 bars only]\n[bell chops]\n[snare climb]\n[mute gasp]\n\n[DROP B2 final]\n[max]\n[hard stop]\n\n[Outro]\n[one bell]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "jingle-knife-v2",
+    "title": "Jingle Knife (v2)",
+    "description": "Winter imba rave EDM with weaponized jingle bells (v2).",
+    "durationSec": 120,
+    "src": "tracks/jingle-knife-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 149,
+    "tags": [
+      "edm",
+      "rave",
+      "149 bpm",
+      "new year",
+      "festival",
+      "winter"
+    ],
+    "cover": "covers/cork-midnight.svg",
+    "style": "149 BPM New Year imba club weapon. About 90 to 110 seconds. Better than Jingle Knife. Intro max 3 seconds, tag, IMMEDIATE drop, zero stretch. New SFX: champagne cork, firework whistle dive, snow crunch, chopped midnight clock, distorted party horn. Not santa cheese. Drop A dark countdown warehouse: Reese, cork percussion, clock chops. Transition: firework whistle into silence then cork slam. Drop B bright midnight festival flip: sparkle lead, horn stabs, bells only as garnish. DJ tag freak NEW: helium club elf on cheap phone mic, tiny chaotic one second bark, not toy villain, not deep AI man. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no western, no gospel, no ringtone, no crow, no lullaby carol, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: New Year imba rave into festival EDM, customized dual drops]\n[Tempo: 149 BPM]\n[Duration: 90 to 110 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[CRITICAL: intro MAX 3 seconds, tag, IMMEDIATE drop, NO stretch]\n[Fresh: BETTER than Jingle Knife, NEW SFX set, Drop A and Drop B clearly different]\n[NEW SFX set: champagne cork pop, firework whistle dive, snow crunch stomp, chopped midnight clock chime, distorted party horn]\n[NOT santa cheese, NOT soft carol, NOT lullaby bells wallpaper]\n[Drop A identity: dark countdown warehouse, Reese, cork percussion, clock chops]\n[Drop B identity: bright midnight festival flip, sparkle lead, horn stabs, custom fills]\n[Transition: firework whistle dive into silence then cork slam]\n[Vocal rule: ONLY one line, about 1 second, then instrumental]\n[Vocal lock FREAK NEW: helium club elf through cheap phone mic]\n[Vocal lock: tiny, chaotic, barked, ugly cute, hyper short]\n[Vocal lock: NOT toy villain speaker, NOT deep AI man, NOT radio host, NOT whisper bark, NOT megaphone]\n[Forbid: soft pop, western, gospel, ringtone, crow, long build, identical drops]\n\n[INTRO max 3 seconds]\n[kick]\n[champagne cork pop]\n[tiny hole half beat]\n[NO extra bars]\n\n[DJ tag INSTANT]\n[helium club elf through cheap phone mic, tiny chaotic bark]\n[sing only this one line fast]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n[zero gap into drop]\n\n[DROP A dark countdown 16 bars]\n[four on the floor]\n[chest sub]\n[Reese dark]\n[champagne cork pops as offbeat percussion]\n[chopped midnight clock chime stabs]\n[snow crunch under the snare]\n[pump]\n\n[TRANSITION customized]\n[firework whistle dive]\n[full silence half beat]\n[cork slam into Drop B]\n\n[DROP B midnight festival 16 bars]\n[brighter different room]\n[bigger slam]\n[sparkle festival lead hook]\n[distorted party horn stabs answering the lead]\n[bell glitter only as tiny garnish, not the main hook]\n[wider claps]\n[feels like a remix flip of Drop A]\n\n[BREAK 4 bars]\n[clock chime Morse]\n[snow crunch]\n[snare machine gun custom]\n[mute gasp]\n\n[DROP B2 final customized]\n[Drop B maxed]\n[horn + lead denser]\n[one firework whistle into hard stop]\n\n[Outro]\n[one cork pop]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "cork-midnight",
+    "title": "Cork Midnight",
+    "description": "New Year imba dual drop: countdown warehouse corks into midnight festival flip.",
+    "durationSec": 194,
+    "src": "tracks/cork-midnight.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 149,
+    "tags": [
+      "edm",
+      "rave",
+      "149 bpm",
+      "new year",
+      "festival",
+      "winter"
+    ],
+    "cover": "covers/cork-midnight.svg",
+    "style": "149 BPM New Year imba club weapon. About 90 to 110 seconds. Better than Jingle Knife. Intro max 3 seconds, tag, IMMEDIATE drop, zero stretch. New SFX: champagne cork, firework whistle dive, snow crunch, chopped midnight clock, distorted party horn. Not santa cheese. Drop A dark countdown warehouse: Reese, cork percussion, clock chops. Transition: firework whistle into silence then cork slam. Drop B bright midnight festival flip: sparkle lead, horn stabs, bells only as garnish. DJ tag freak NEW: helium club elf on cheap phone mic, tiny chaotic one second bark, not toy villain, not deep AI man. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no western, no gospel, no ringtone, no crow, no lullaby carol, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: New Year imba rave into festival EDM, customized dual drops]\n[Tempo: 149 BPM]\n[Duration: 90 to 110 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[CRITICAL: intro MAX 3 seconds, tag, IMMEDIATE drop, NO stretch]\n[Fresh: BETTER than Jingle Knife, NEW SFX set, Drop A and Drop B clearly different]\n[NEW SFX set: champagne cork pop, firework whistle dive, snow crunch stomp, chopped midnight clock chime, distorted party horn]\n[NOT santa cheese, NOT soft carol, NOT lullaby bells wallpaper]\n[Drop A identity: dark countdown warehouse, Reese, cork percussion, clock chops]\n[Drop B identity: bright midnight festival flip, sparkle lead, horn stabs, custom fills]\n[Transition: firework whistle dive into silence then cork slam]\n[Vocal rule: ONLY one line, about 1 second, then instrumental]\n[Vocal lock FREAK NEW: helium club elf through cheap phone mic]\n[Vocal lock: tiny, chaotic, barked, ugly cute, hyper short]\n[Vocal lock: NOT toy villain speaker, NOT deep AI man, NOT radio host, NOT whisper bark, NOT megaphone]\n[Forbid: soft pop, western, gospel, ringtone, crow, long build, identical drops]\n\n[INTRO max 3 seconds]\n[kick]\n[champagne cork pop]\n[tiny hole half beat]\n[NO extra bars]\n\n[DJ tag INSTANT]\n[helium club elf through cheap phone mic, tiny chaotic bark]\n[sing only this one line fast]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n[zero gap into drop]\n\n[DROP A dark countdown 16 bars]\n[four on the floor]\n[chest sub]\n[Reese dark]\n[champagne cork pops as offbeat percussion]\n[chopped midnight clock chime stabs]\n[snow crunch under the snare]\n[pump]\n\n[TRANSITION customized]\n[firework whistle dive]\n[full silence half beat]\n[cork slam into Drop B]\n\n[DROP B midnight festival 16 bars]\n[brighter different room]\n[bigger slam]\n[sparkle festival lead hook]\n[distorted party horn stabs answering the lead]\n[bell glitter only as tiny garnish, not the main hook]\n[wider claps]\n[feels like a remix flip of Drop A]\n\n[BREAK 4 bars]\n[clock chime Morse]\n[snow crunch]\n[snare machine gun custom]\n[mute gasp]\n\n[DROP B2 final customized]\n[Drop B maxed]\n[horn + lead denser]\n[one firework whistle into hard stop]\n\n[Outro]\n[one cork pop]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "cork-midnight-v2",
+    "title": "Cork Midnight (v2)",
+    "description": "New Year imba dual drop with cork and firework transitions (v2).",
+    "durationSec": 202,
+    "src": "tracks/cork-midnight-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 150,
+    "tags": [
+      "edm",
+      "rave",
+      "150 bpm",
+      "winter",
+      "new year",
+      "festival"
+    ],
+    "cover": "covers/neon-frost.svg",
+    "style": "150 BPM New Year imba club weapon. About 90 to 110 seconds. Better than Cork Midnight. Intro max 3 seconds, tag, IMMEDIATE drop. Brand new SFX pack: glass toast clink, sparkler fizz, sleigh whoosh chop, ski carve scrape, avalanche sub rumble. Not santa cheese. Drop A is black ice warehouse: Reese grind, glass clinks as hats, ski scrapes on fills. Transition: sleigh whoosh into dead mute then avalanche slam. Drop B is neon frost festival flip: wide sparkle lead, sparkler fizz rides, custom glitch snare ladder into final nuke. DJ tag freak NEW: frozen pirate radio skip, raspy and broken, words glitch stutter once, not helium elf, not toy villain, not deep AI man. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no western, no gospel, no ringtone, no crow, no lullaby carol, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: New Year imba rave into festival EDM, new SFX pack, dual drops]\n[Tempo: 150 BPM]\n[Duration: 90 to 110 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[CRITICAL: intro MAX 3 seconds, tag, IMMEDIATE drop, NO stretch]\n[Fresh: BETTER than Cork Midnight, NEW SFX, Drop A and Drop B different rooms]\n[NEW SFX pack: glass toast clink, sparkler fizz, sleigh whoosh chop, ski carve scrape, avalanche sub rumble]\n[NOT cork clone, NOT firework clone, NOT santa cheese]\n[Drop A: black ice warehouse, Reese grind, glass clinks as hats, ski scrapes on fills]\n[Drop B: neon frost festival flip, sparkle lead, sparkler fizz rides, glitch snare ladder]\n[Transition: sleigh whoosh into dead mute then avalanche slam]\n[Vocal rule: ONLY one line, about 1 second, then instrumental]\n[Vocal lock FREAK NEW: frozen pirate radio skip, raspy broken]\n[Vocal lock: one tiny glitch stutter on the tag, hyper short]\n[Vocal lock: NOT helium elf, NOT toy villain, NOT deep AI man, NOT radio host clean, NOT whisper bark]\n[Forbid: soft pop, western, gospel, ringtone, crow, long build, identical drops]\n\n[INTRO max 3 seconds]\n[kick]\n[glass toast clink]\n[tiny hole half beat]\n\n[DJ tag INSTANT]\n[frozen pirate radio skip, raspy broken, one glitch stutter]\n[sing only this one line fast]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n[zero gap into drop]\n\n[DROP A black ice 16 bars]\n[four on the floor]\n[chest sub]\n[Reese grind dark]\n[glass clinks as hat pattern]\n[ski carve scrapes on fills]\n[pump]\n\n[TRANSITION]\n[sleigh whoosh chop]\n[dead mute half beat]\n[avalanche sub rumble slam into Drop B]\n\n[DROP B neon frost 16 bars]\n[brighter different room]\n[bigger slam]\n[wide sparkle festival lead hook]\n[sparkler fizz riding the top]\n[custom glitch snare ladder mid phrase]\n[feels like a remix flip]\n\n[BREAK 4 bars]\n[ski scrape Morse]\n[glass clink]\n[snare ladder]\n[mute gasp]\n\n[DROP B2 final]\n[Drop B maxed]\n[sparkler + lead denser]\n[avalanche hit into hard stop]\n\n[Outro]\n[one glass clink]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "neon-frost",
+    "title": "Neon Frost",
+    "description": "New Year imba: black ice warehouse into neon frost festival with glass, ski, avalanche SFX.",
+    "durationSec": 182,
+    "src": "tracks/neon-frost.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 150,
+    "tags": [
+      "edm",
+      "rave",
+      "150 bpm",
+      "winter",
+      "new year",
+      "festival"
+    ],
+    "cover": "covers/neon-frost.svg",
+    "style": "150 BPM New Year imba club weapon. About 90 to 110 seconds. Better than Cork Midnight. Intro max 3 seconds, tag, IMMEDIATE drop. Brand new SFX pack: glass toast clink, sparkler fizz, sleigh whoosh chop, ski carve scrape, avalanche sub rumble. Not santa cheese. Drop A is black ice warehouse: Reese grind, glass clinks as hats, ski scrapes on fills. Transition: sleigh whoosh into dead mute then avalanche slam. Drop B is neon frost festival flip: wide sparkle lead, sparkler fizz rides, custom glitch snare ladder into final nuke. DJ tag freak NEW: frozen pirate radio skip, raspy and broken, words glitch stutter once, not helium elf, not toy villain, not deep AI man. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no western, no gospel, no ringtone, no crow, no lullaby carol, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: New Year imba rave into festival EDM, new SFX pack, dual drops]\n[Tempo: 150 BPM]\n[Duration: 90 to 110 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[CRITICAL: intro MAX 3 seconds, tag, IMMEDIATE drop, NO stretch]\n[Fresh: BETTER than Cork Midnight, NEW SFX, Drop A and Drop B different rooms]\n[NEW SFX pack: glass toast clink, sparkler fizz, sleigh whoosh chop, ski carve scrape, avalanche sub rumble]\n[NOT cork clone, NOT firework clone, NOT santa cheese]\n[Drop A: black ice warehouse, Reese grind, glass clinks as hats, ski scrapes on fills]\n[Drop B: neon frost festival flip, sparkle lead, sparkler fizz rides, glitch snare ladder]\n[Transition: sleigh whoosh into dead mute then avalanche slam]\n[Vocal rule: ONLY one line, about 1 second, then instrumental]\n[Vocal lock FREAK NEW: frozen pirate radio skip, raspy broken]\n[Vocal lock: one tiny glitch stutter on the tag, hyper short]\n[Vocal lock: NOT helium elf, NOT toy villain, NOT deep AI man, NOT radio host clean, NOT whisper bark]\n[Forbid: soft pop, western, gospel, ringtone, crow, long build, identical drops]\n\n[INTRO max 3 seconds]\n[kick]\n[glass toast clink]\n[tiny hole half beat]\n\n[DJ tag INSTANT]\n[frozen pirate radio skip, raspy broken, one glitch stutter]\n[sing only this one line fast]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n[zero gap into drop]\n\n[DROP A black ice 16 bars]\n[four on the floor]\n[chest sub]\n[Reese grind dark]\n[glass clinks as hat pattern]\n[ski carve scrapes on fills]\n[pump]\n\n[TRANSITION]\n[sleigh whoosh chop]\n[dead mute half beat]\n[avalanche sub rumble slam into Drop B]\n\n[DROP B neon frost 16 bars]\n[brighter different room]\n[bigger slam]\n[wide sparkle festival lead hook]\n[sparkler fizz riding the top]\n[custom glitch snare ladder mid phrase]\n[feels like a remix flip]\n\n[BREAK 4 bars]\n[ski scrape Morse]\n[glass clink]\n[snare ladder]\n[mute gasp]\n\n[DROP B2 final]\n[Drop B maxed]\n[sparkler + lead denser]\n[avalanche hit into hard stop]\n\n[Outro]\n[one glass clink]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "neon-frost-v2",
+    "title": "Neon Frost (v2)",
+    "description": "New Year imba dual drop winter club weapon (v2).",
+    "durationSec": 182,
+    "src": "tracks/neon-frost-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "148 bpm",
+      "new year",
+      "winter",
+      "reindeer"
+    ],
+    "cover": "covers/reindeer-roar.svg",
+    "style": "148 BPM New Year story club weapon. About 90 to 110 seconds. NOT a bell pasted on a normal drop. Winter sounds evolve like a movie: tiny distant sleigh bells, then near metallic jingle knives, then crazy clustered bell rain, then a loud angry reindeer roar before the flip. Intro max 3 seconds. Drop A blizzard warehouse. Transition: reindeer roar into mute into Drop B fireworks festival. Different rooms, different bell behavior each section. DJ tag freak NEW: drunk Santa through a club mic for one second only, rough and wrong, not pirate radio, not helium elf, not deep AI man. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft carol wallpaper, no cute kids choir, no western, no gospel, no ringtone, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: New Year STORY rave into festival EDM, evolving winter SFX]\n[Tempo: 148 BPM]\n[Duration: 90 to 110 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[CRITICAL: intro MAX 3 seconds, IMMEDIATE drop after tag]\n[ANTI CLONE: NOT Neon Frost, NOT Cork Midnight, NOT one lazy bell loop on top]\n[MISSION: winter New Year must be obvious because SFX CHANGE every section]\n[BELL STORY must happen in order]\n[1 intro: one tiny distant sleigh bell]\n[2 Drop A early: near metallic jingle knives on offbeats]\n[3 Drop A late: clustered crazy bell rain for 4 bars]\n[4 transition: LOUD angry reindeer roar, big animal bellow, obvious]\n[5 Drop B: bright firework crackle + sparkling festival lead, bells become fast staccato hook]\n[6 final: reindeer roar echo into hard stop]\n[Also: snow wind bed under Drop A only, champagne fizz under Drop B only]\n[Drop A: dark blizzard warehouse, Reese, four on the floor]\n[Drop B: fireworks festival flip, different brighter room]\n[Vocal rule: ONLY one line, about 1 second]\n[Vocal lock FREAK NEW: drunk Santa through club mic, rough wrong, one second]\n[Vocal lock: NOT pirate radio, NOT helium elf, NOT toy villain, NOT deep AI man]\n[Forbid: soft carol, kids choir, identical bell loop forever, long stretch intro]\n\n[INTRO max 3 seconds]\n[kick]\n[one tiny distant sleigh bell only]\n[half beat hole]\n\n[DJ tag INSTANT]\n[drunk Santa through club mic, rough wrong, hyper short]\n[sing only this one line fast]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n[zero gap]\n\n[DROP A blizzard warehouse bars 1 to 8]\n[four on the floor]\n[chest sub]\n[Reese dark]\n[snow wind bed quiet under]\n[near metallic jingle knives on offbeats, sharp not pretty]\n[pump]\n\n[DROP A bars 9 to 12]\n[same groove]\n[clustered crazy bell rain, denser, chaotic, still rhythmic]\n\n[TRANSITION]\n[STOP the bells]\n[LOUD angry reindeer roar, big bellow, clear animal]\n[mute half beat]\n[slam Drop B]\n\n[DROP B fireworks festival 16 bars]\n[brighter different room]\n[bigger slam]\n[champagne fizz bed]\n[firework crackle accents]\n[bells now fast staccato festival hook, totally different from Drop A knives]\n[sparkle lead answers the bell hook]\n[feels New Year imba not a pasted SFX]\n\n[BREAK 4 bars]\n[solo reindeer snort then short roar]\n[bell Morse taps]\n[snare climb]\n[mute gasp]\n\n[DROP B2 final]\n[Drop B maxed]\n[bell hook + firework denser]\n[final reindeer roar into hard stop]\n\n[Outro]\n[one distant sleigh bell dies]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "reindeer-roar",
+    "title": "Reindeer Roar",
+    "description": "New Year story club: evolving bells into reindeer roar flip festival drop.",
+    "durationSec": 210,
+    "src": "tracks/reindeer-roar.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "148 bpm",
+      "new year",
+      "winter",
+      "reindeer"
+    ],
+    "cover": "covers/reindeer-roar.svg",
+    "style": "148 BPM New Year story club weapon. About 90 to 110 seconds. NOT a bell pasted on a normal drop. Winter sounds evolve like a movie: tiny distant sleigh bells, then near metallic jingle knives, then crazy clustered bell rain, then a loud angry reindeer roar before the flip. Intro max 3 seconds. Drop A blizzard warehouse. Transition: reindeer roar into mute into Drop B fireworks festival. Different rooms, different bell behavior each section. DJ tag freak NEW: drunk Santa through a club mic for one second only, rough and wrong, not pirate radio, not helium elf, not deep AI man. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft carol wallpaper, no cute kids choir, no western, no gospel, no ringtone, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: New Year STORY rave into festival EDM, evolving winter SFX]\n[Tempo: 148 BPM]\n[Duration: 90 to 110 seconds]\n[Quality: studio, pristine, high fidelity]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n[CRITICAL: intro MAX 3 seconds, IMMEDIATE drop after tag]\n[ANTI CLONE: NOT Neon Frost, NOT Cork Midnight, NOT one lazy bell loop on top]\n[MISSION: winter New Year must be obvious because SFX CHANGE every section]\n[BELL STORY must happen in order]\n[1 intro: one tiny distant sleigh bell]\n[2 Drop A early: near metallic jingle knives on offbeats]\n[3 Drop A late: clustered crazy bell rain for 4 bars]\n[4 transition: LOUD angry reindeer roar, big animal bellow, obvious]\n[5 Drop B: bright firework crackle + sparkling festival lead, bells become fast staccato hook]\n[6 final: reindeer roar echo into hard stop]\n[Also: snow wind bed under Drop A only, champagne fizz under Drop B only]\n[Drop A: dark blizzard warehouse, Reese, four on the floor]\n[Drop B: fireworks festival flip, different brighter room]\n[Vocal rule: ONLY one line, about 1 second]\n[Vocal lock FREAK NEW: drunk Santa through club mic, rough wrong, one second]\n[Vocal lock: NOT pirate radio, NOT helium elf, NOT toy villain, NOT deep AI man]\n[Forbid: soft carol, kids choir, identical bell loop forever, long stretch intro]\n\n[INTRO max 3 seconds]\n[kick]\n[one tiny distant sleigh bell only]\n[half beat hole]\n\n[DJ tag INSTANT]\n[drunk Santa through club mic, rough wrong, hyper short]\n[sing only this one line fast]\nDJ Зууббастик\n[after this line: NO MORE VOCALS]\n[zero gap]\n\n[DROP A blizzard warehouse bars 1 to 8]\n[four on the floor]\n[chest sub]\n[Reese dark]\n[snow wind bed quiet under]\n[near metallic jingle knives on offbeats, sharp not pretty]\n[pump]\n\n[DROP A bars 9 to 12]\n[same groove]\n[clustered crazy bell rain, denser, chaotic, still rhythmic]\n\n[TRANSITION]\n[STOP the bells]\n[LOUD angry reindeer roar, big bellow, clear animal]\n[mute half beat]\n[slam Drop B]\n\n[DROP B fireworks festival 16 bars]\n[brighter different room]\n[bigger slam]\n[champagne fizz bed]\n[firework crackle accents]\n[bells now fast staccato festival hook, totally different from Drop A knives]\n[sparkle lead answers the bell hook]\n[feels New Year imba not a pasted SFX]\n\n[BREAK 4 bars]\n[solo reindeer snort then short roar]\n[bell Morse taps]\n[snare climb]\n[mute gasp]\n\n[DROP B2 final]\n[Drop B maxed]\n[bell hook + firework denser]\n[final reindeer roar into hard stop]\n\n[Outro]\n[one distant sleigh bell dies]\n[silence]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "reindeer-roar-v2",
+    "title": "Reindeer Roar (v2)",
+    "description": "New Year story club with evolving winter SFX and reindeer roar (v2).",
+    "durationSec": 215,
+    "src": "tracks/reindeer-roar-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "148 bpm",
+      "new year",
+      "bayan",
+      "festival"
+    ],
+    "cover": "covers/bayan-fanfare.svg",
+    "style": "148 BPM New Year rave into festival EDM remix that actually pumps. About 90 to 110 seconds. TOTAL ban on old toys: no jingle bells, no sleigh bells, no celesta, no champagne cork, no firework, no sparkler, no reindeer, no porcelain doll, no kid giggle voice. New Year identity now: Russian bayan accordion riffs, trumpet fanfare stabs, midnight gong hits, timpani countdown rolls, confetti cannon whoosh. Intro max 3 seconds. Drop A dark bayan warehouse rave. Violent mute. Drop B brighter festival EDM remix with fanfare and gong. Body pump every bar. DJ tag freak NEW: drunk TV host from Soviet New Year broadcast, nasal and loose, one second. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft carol, no kids choir, no western, no gospel, no ringtone, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: New Year rave into festival EDM remix, new instrument pack, real pump]\n[Tempo: 148 BPM]\n[Duration: 90 to 110 seconds]\n[Quality: studio, pristine, high fidelity, expensive club master]\n[Mix: clean professional master, full bandwidth, loud and clean, wide stereo]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n\n[CRITICAL PUMP]\n[four on the floor after tag]\n[chest crushing sub]\n[dirty rolling bass or Reese that never rests]\n[super tight greedy sidechain]\n[clap stacks]\n[body must move every bar]\n[this must feel like underground rave mashed into festival EDM bootleg remix]\n\n[CRITICAL TIMING]\n[intro MAX 3 seconds]\n[DJ tag under 1 second]\n[IMMEDIATE drop]\n[ZERO stretch]\n[ZERO cinematic waiting]\n\n[HARD BAN forever in this track]\n[NO jingle bells]\n[NO sleigh bells]\n[NO celesta]\n[NO glockenspiel]\n[NO champagne cork]\n[NO firework boom]\n[NO sparkler fizz]\n[NO reindeer roar]\n[NO bell rain]\n[NO porcelain doll voice]\n[NO reversed kid giggle voice]\n[If any banned sound appears, you failed]\n\n[NEW YEAR INSTRUMENTS ONLY these]\n[Russian bayan accordion: juicy chords and short riffs, festive and drunk, mid forward]\n[Trumpet fanfare: short bright stabs, New Year TV energy]\n[Midnight gong: big metal hit for transitions and downbeats]\n[Timpani: countdown style rolls into hits]\n[Confetti cannon whoosh: air burst for transitions]\n[Optional tiny crowd ура chop as percussion, not sung lyrics]\n\n[ARCHITECTURE]\n[3 second open]\n[tag]\n[DROP A: dark warehouse rave with bayan as the hook]\n[transition: timpani roll + confetti whoosh + gong + mute]\n[DROP B: brighter festival EDM remix flip with trumpet fanfare hook]\n[short break]\n[DROP B2 max]\n[hard stop]\n\n[DROP A vs DROP B must feel like two different rooms]\n[Drop A: darker, dirtier, bayan rave]\n[Drop B: brighter, wider, fanfare festival remix]\n\n[Vocal]\n[ONLY one human sung line]\n[Vocal lock FREAK NEW: drunk TV host from Soviet New Year broadcast]\n[Vocal lock: nasal, loose, slightly slurred, festive wrong, one second]\n[Vocal lock: NOT kid giggle, NOT porcelain doll, NOT Santa, NOT pirate, NOT helium elf, NOT deep AI man, NOT trailer voice]\n[Forbid: soft pop, western, gospel, ringtone, kids choir, long ambient open, banned SFX list]\n\n[INTRO max 3 seconds]\n[kick already]\n[one short bayan chord stab]\n[half beat hole]\n[NO build]\n[NO pad swell]\n\n[DJ tag INSTANT]\n[drunk TV host from Soviet New Year broadcast, nasal loose festive wrong]\n[sing only this one line fast]\nDJ Зууббастик\n[after this line: NO MORE HUMAN VOCALS]\n[ZERO gap into Drop A]\n\n[DROP A dark bayan warehouse rave 16 bars]\n[pounding four on the floor]\n[chest crushing sub]\n[dirty rolling Reese bass]\n[super tight sidechain]\n[Russian bayan accordion riff as the MAIN hook, juicy and festive]\n[bayan plays short call and response phrases, not wallpaper chords forever]\n[dry claps]\n[optional tiny crowd ура chops on offbeats very quiet]\n[must pump hard]\n[must feel rave]\n\n[TRANSITION violent]\n[timpani countdown roll climbing]\n[confetti cannon whoosh]\n[midnight gong hit]\n[HARD MUTE half beat]\n[nuclear slam into Drop B]\n\n[DROP B festival EDM remix flip 16 bars]\n[brighter different room immediately]\n[bigger slam than Drop A]\n[same pump spine but wider]\n[trumpet fanfare stabs become the new MAIN hook]\n[bayan now only answers quietly between fanfares, not the lead]\n[gong hits every 8 bars]\n[clap stacks wider]\n[feels like a festival bootleg remix of Drop A]\n[must feel EDM mainstage]\n\n[BREAK 4 bars]\n[timpani alone rolling]\n[one bayan stab]\n[one trumpet mute stab]\n[confetti whoosh]\n[mute gasp]\n\n[DROP B2 final]\n[Drop B absolute max]\n[fanfare denser]\n[bayan answers louder]\n[gong on the last hits]\n[final 8 peak]\n[gong + confetti into hard stop]\n\n[Outro]\n[one distant bayan chord dies]\n[silence]\n[end]\n\n[MIX NOTES]\n[Keep bayan and trumpet clearly audible above the bass]\n[Sidechain everything to the kick including bayan]\n[Do not bury New Year instruments under generic EDM lead]\n[No generic festival supersaw replacing the bayan and trumpet]\n[The New Year instruments ARE the leads]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "bayan-fanfare",
+    "title": "Bayan Fanfare",
+    "description": "New Year rave into festival EDM with bayan hook, trumpet fanfare, gong and timpani.",
+    "durationSec": 240,
+    "src": "tracks/bayan-fanfare.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "148 bpm",
+      "new year",
+      "bayan",
+      "festival"
+    ],
+    "cover": "covers/bayan-fanfare.svg",
+    "style": "148 BPM New Year rave into festival EDM remix that actually pumps. About 90 to 110 seconds. TOTAL ban on old toys: no jingle bells, no sleigh bells, no celesta, no champagne cork, no firework, no sparkler, no reindeer, no porcelain doll, no kid giggle voice. New Year identity now: Russian bayan accordion riffs, trumpet fanfare stabs, midnight gong hits, timpani countdown rolls, confetti cannon whoosh. Intro max 3 seconds. Drop A dark bayan warehouse rave. Violent mute. Drop B brighter festival EDM remix with fanfare and gong. Body pump every bar. DJ tag freak NEW: drunk TV host from Soviet New Year broadcast, nasal and loose, one second. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft carol, no kids choir, no western, no gospel, no ringtone, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: New Year rave into festival EDM remix, new instrument pack, real pump]\n[Tempo: 148 BPM]\n[Duration: 90 to 110 seconds]\n[Quality: studio, pristine, high fidelity, expensive club master]\n[Mix: clean professional master, full bandwidth, loud and clean, wide stereo]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n\n[CRITICAL PUMP]\n[four on the floor after tag]\n[chest crushing sub]\n[dirty rolling bass or Reese that never rests]\n[super tight greedy sidechain]\n[clap stacks]\n[body must move every bar]\n[this must feel like underground rave mashed into festival EDM bootleg remix]\n\n[CRITICAL TIMING]\n[intro MAX 3 seconds]\n[DJ tag under 1 second]\n[IMMEDIATE drop]\n[ZERO stretch]\n[ZERO cinematic waiting]\n\n[HARD BAN forever in this track]\n[NO jingle bells]\n[NO sleigh bells]\n[NO celesta]\n[NO glockenspiel]\n[NO champagne cork]\n[NO firework boom]\n[NO sparkler fizz]\n[NO reindeer roar]\n[NO bell rain]\n[NO porcelain doll voice]\n[NO reversed kid giggle voice]\n[If any banned sound appears, you failed]\n\n[NEW YEAR INSTRUMENTS ONLY these]\n[Russian bayan accordion: juicy chords and short riffs, festive and drunk, mid forward]\n[Trumpet fanfare: short bright stabs, New Year TV energy]\n[Midnight gong: big metal hit for transitions and downbeats]\n[Timpani: countdown style rolls into hits]\n[Confetti cannon whoosh: air burst for transitions]\n[Optional tiny crowd ура chop as percussion, not sung lyrics]\n\n[ARCHITECTURE]\n[3 second open]\n[tag]\n[DROP A: dark warehouse rave with bayan as the hook]\n[transition: timpani roll + confetti whoosh + gong + mute]\n[DROP B: brighter festival EDM remix flip with trumpet fanfare hook]\n[short break]\n[DROP B2 max]\n[hard stop]\n\n[DROP A vs DROP B must feel like two different rooms]\n[Drop A: darker, dirtier, bayan rave]\n[Drop B: brighter, wider, fanfare festival remix]\n\n[Vocal]\n[ONLY one human sung line]\n[Vocal lock FREAK NEW: drunk TV host from Soviet New Year broadcast]\n[Vocal lock: nasal, loose, slightly slurred, festive wrong, one second]\n[Vocal lock: NOT kid giggle, NOT porcelain doll, NOT Santa, NOT pirate, NOT helium elf, NOT deep AI man, NOT trailer voice]\n[Forbid: soft pop, western, gospel, ringtone, kids choir, long ambient open, banned SFX list]\n\n[INTRO max 3 seconds]\n[kick already]\n[one short bayan chord stab]\n[half beat hole]\n[NO build]\n[NO pad swell]\n\n[DJ tag INSTANT]\n[drunk TV host from Soviet New Year broadcast, nasal loose festive wrong]\n[sing only this one line fast]\nDJ Зууббастик\n[after this line: NO MORE HUMAN VOCALS]\n[ZERO gap into Drop A]\n\n[DROP A dark bayan warehouse rave 16 bars]\n[pounding four on the floor]\n[chest crushing sub]\n[dirty rolling Reese bass]\n[super tight sidechain]\n[Russian bayan accordion riff as the MAIN hook, juicy and festive]\n[bayan plays short call and response phrases, not wallpaper chords forever]\n[dry claps]\n[optional tiny crowd ура chops on offbeats very quiet]\n[must pump hard]\n[must feel rave]\n\n[TRANSITION violent]\n[timpani countdown roll climbing]\n[confetti cannon whoosh]\n[midnight gong hit]\n[HARD MUTE half beat]\n[nuclear slam into Drop B]\n\n[DROP B festival EDM remix flip 16 bars]\n[brighter different room immediately]\n[bigger slam than Drop A]\n[same pump spine but wider]\n[trumpet fanfare stabs become the new MAIN hook]\n[bayan now only answers quietly between fanfares, not the lead]\n[gong hits every 8 bars]\n[clap stacks wider]\n[feels like a festival bootleg remix of Drop A]\n[must feel EDM mainstage]\n\n[BREAK 4 bars]\n[timpani alone rolling]\n[one bayan stab]\n[one trumpet mute stab]\n[confetti whoosh]\n[mute gasp]\n\n[DROP B2 final]\n[Drop B absolute max]\n[fanfare denser]\n[bayan answers louder]\n[gong on the last hits]\n[final 8 peak]\n[gong + confetti into hard stop]\n\n[Outro]\n[one distant bayan chord dies]\n[silence]\n[end]\n\n[MIX NOTES]\n[Keep bayan and trumpet clearly audible above the bass]\n[Sidechain everything to the kick including bayan]\n[Do not bury New Year instruments under generic EDM lead]\n[No generic festival supersaw replacing the bayan and trumpet]\n[The New Year instruments ARE the leads]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "bayan-fanfare-v2",
+    "title": "Bayan Fanfare (v2)",
+    "description": "New Year rave into festival EDM with bayan and fanfare (v2).",
+    "durationSec": 274,
+    "src": "tracks/bayan-fanfare-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 147,
+    "tags": [
+      "edm",
+      "rave",
+      "147 bpm",
+      "new year",
+      "gusli",
+      "sax"
+    ],
+    "cover": "covers/gusli-sax.svg",
+    "style": "147 BPM New Year rave into festival EDM remix that pumps. About 90 to 110 seconds. Fresh pack, not Bayan Fanfare. Ban old toys: no bayan, no trumpet fanfare, no gong, no timpani, no confetti, no bells, no celesta, no cork, no firework, no reindeer. New Year identity now: gusli pluck hooks, dirty big band sax riffs, TV static stabs like Goluboy ogonyok glitches, bass trombone party slides, balloon rub rhythm. Intro max 3 seconds. Drop A dark gusli warehouse rave. Mute transition with TV static rip. Drop B brighter festival EDM remix with sax as the hook. Body pump every bar. DJ tag freak NEW: old radio aunt wishing Happy New Year too fast, clipped and funny wrong, one second. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft carol, no kids choir, no western, no gospel, no ringtone, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: New Year rave into festival EDM remix, gusli + sax pack, real pump]\n[Tempo: 147 BPM]\n[Duration: 90 to 110 seconds]\n[Quality: studio, pristine, high fidelity, expensive club master]\n[Mix: clean professional master, full bandwidth, loud and clean, wide stereo]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n\n[CRITICAL PUMP]\n[four on the floor after tag]\n[chest crushing sub]\n[dirty rolling Reese bass that never rests]\n[super tight greedy sidechain]\n[clap stacks]\n[body must move every bar]\n[must feel underground rave mashed into festival EDM bootleg remix]\n\n[CRITICAL TIMING]\n[intro MAX 3 seconds]\n[DJ tag under 1 second]\n[IMMEDIATE drop]\n[ZERO stretch]\n\n[HARD BAN this track]\n[NO bayan]\n[NO trumpet fanfare]\n[NO midnight gong]\n[NO timpani]\n[NO confetti cannon]\n[NO jingle bells]\n[NO sleigh bells]\n[NO celesta]\n[NO champagne cork]\n[NO firework]\n[NO sparkler]\n[NO reindeer]\n[NO Soviet TV host voice from previous]\n[If banned sound appears, you failed]\n\n[NEW YEAR INSTRUMENTS ONLY these]\n[Gusli: bright plucked folk strings, short festive hooks, crystal attacks]\n[Dirty big band sax: mid shouty riffs, party and greasy]\n[TV static stabs: Goluboy ogonyok glitch bursts as transitions and offbeat accents]\n[Bass trombone party slides: long funny aggressive slides into downbeats]\n[Balloon rub rhythm: rubbery rhythmic scrapes as hat flavor]\n\n[ARCHITECTURE]\n[3 second open]\n[tag]\n[DROP A: dark warehouse rave, gusli is MAIN hook]\n[transition: TV static rip + trombone slide + mute]\n[DROP B: brighter festival EDM remix, dirty sax is MAIN hook]\n[short break]\n[DROP B2 max]\n[hard stop]\n\n[Drop A vs Drop B = two different rooms]\n[Drop A darker dirtier gusli rave]\n[Drop B brighter wider sax festival remix]\n\n[Vocal]\n[ONLY one human sung line]\n[Vocal lock FREAK NEW: old radio aunt wishing Happy New Year too fast]\n[Vocal lock: clipped, nasal, funny wrong, one second]\n[Vocal lock: NOT Soviet TV host, NOT kid giggle, NOT porcelain doll, NOT Santa, NOT deep AI man]\n[Forbid: soft pop, western, gospel, ringtone, kids choir, long ambient open, banned SFX]\n\n[INTRO max 3 seconds]\n[kick already]\n[one short gusli pluck]\n[half beat hole]\n\n[DJ tag INSTANT]\n[old radio aunt wishing Happy New Year too fast, clipped nasal funny wrong]\n[sing only this one line fast]\nDJ Зууббастик\n[after this line: NO MORE HUMAN VOCALS]\n[ZERO gap into Drop A]\n\n[DROP A dark gusli warehouse rave 16 bars]\n[pounding four on the floor]\n[chest crushing sub]\n[dirty rolling Reese]\n[super tight sidechain]\n[gusli pluck riff as MAIN hook, festive and sharp]\n[gusli call and response phrases]\n[balloon rub as micro hat flavor]\n[dry claps]\n[must pump]\n[must feel rave]\n\n[TRANSITION]\n[TV static rip like broken New Year broadcast]\n[bass trombone party slide down into the hole]\n[HARD MUTE half beat]\n[nuclear slam into Drop B]\n\n[DROP B festival EDM remix 16 bars]\n[brighter different room]\n[bigger slam]\n[dirty big band sax becomes MAIN hook]\n[gusli now only tiny answers between sax phrases]\n[trombone slides on fills]\n[TV static accents on offbeats]\n[wider clap stacks]\n[must feel festival EDM remix flip]\n\n[BREAK 4 bars]\n[sax alone 1 bar]\n[gusli alone 1 bar]\n[TV static rip]\n[trombone slide]\n[mute gasp]\n\n[DROP B2 final]\n[Drop B maxed]\n[sax denser]\n[gusli answers louder]\n[trombone slide into hard stop]\n\n[Outro]\n[one gusli pluck dies]\n[silence]\n[end]\n\n[MIX NOTES]\n[Gusli and sax must stay louder than any generic supersaw]\n[Sidechain gusli and sax to the kick]\n[No generic festival lead replacing these instruments]\n[New Year instruments ARE the leads]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "gusli-sax",
+    "title": "Gusli Sax",
+    "description": "New Year rave into festival EDM with gusli hook flipping to dirty sax remix.",
+    "durationSec": 231,
+    "src": "tracks/gusli-sax.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 147,
+    "tags": [
+      "edm",
+      "rave",
+      "147 bpm",
+      "new year",
+      "gusli",
+      "sax"
+    ],
+    "cover": "covers/gusli-sax.svg",
+    "style": "147 BPM New Year rave into festival EDM remix that pumps. About 90 to 110 seconds. Fresh pack, not Bayan Fanfare. Ban old toys: no bayan, no trumpet fanfare, no gong, no timpani, no confetti, no bells, no celesta, no cork, no firework, no reindeer. New Year identity now: gusli pluck hooks, dirty big band sax riffs, TV static stabs like Goluboy ogonyok glitches, bass trombone party slides, balloon rub rhythm. Intro max 3 seconds. Drop A dark gusli warehouse rave. Mute transition with TV static rip. Drop B brighter festival EDM remix with sax as the hook. Body pump every bar. DJ tag freak NEW: old radio aunt wishing Happy New Year too fast, clipped and funny wrong, one second. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft carol, no kids choir, no western, no gospel, no ringtone, no long intro, no default generic AI vocal.",
+    "prompt": "[Type: New Year rave into festival EDM remix, gusli + sax pack, real pump]\n[Tempo: 147 BPM]\n[Duration: 90 to 110 seconds]\n[Quality: studio, pristine, high fidelity, expensive club master]\n[Mix: clean professional master, full bandwidth, loud and clean, wide stereo]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n\n[CRITICAL PUMP]\n[four on the floor after tag]\n[chest crushing sub]\n[dirty rolling Reese bass that never rests]\n[super tight greedy sidechain]\n[clap stacks]\n[body must move every bar]\n[must feel underground rave mashed into festival EDM bootleg remix]\n\n[CRITICAL TIMING]\n[intro MAX 3 seconds]\n[DJ tag under 1 second]\n[IMMEDIATE drop]\n[ZERO stretch]\n\n[HARD BAN this track]\n[NO bayan]\n[NO trumpet fanfare]\n[NO midnight gong]\n[NO timpani]\n[NO confetti cannon]\n[NO jingle bells]\n[NO sleigh bells]\n[NO celesta]\n[NO champagne cork]\n[NO firework]\n[NO sparkler]\n[NO reindeer]\n[NO Soviet TV host voice from previous]\n[If banned sound appears, you failed]\n\n[NEW YEAR INSTRUMENTS ONLY these]\n[Gusli: bright plucked folk strings, short festive hooks, crystal attacks]\n[Dirty big band sax: mid shouty riffs, party and greasy]\n[TV static stabs: Goluboy ogonyok glitch bursts as transitions and offbeat accents]\n[Bass trombone party slides: long funny aggressive slides into downbeats]\n[Balloon rub rhythm: rubbery rhythmic scrapes as hat flavor]\n\n[ARCHITECTURE]\n[3 second open]\n[tag]\n[DROP A: dark warehouse rave, gusli is MAIN hook]\n[transition: TV static rip + trombone slide + mute]\n[DROP B: brighter festival EDM remix, dirty sax is MAIN hook]\n[short break]\n[DROP B2 max]\n[hard stop]\n\n[Drop A vs Drop B = two different rooms]\n[Drop A darker dirtier gusli rave]\n[Drop B brighter wider sax festival remix]\n\n[Vocal]\n[ONLY one human sung line]\n[Vocal lock FREAK NEW: old radio aunt wishing Happy New Year too fast]\n[Vocal lock: clipped, nasal, funny wrong, one second]\n[Vocal lock: NOT Soviet TV host, NOT kid giggle, NOT porcelain doll, NOT Santa, NOT deep AI man]\n[Forbid: soft pop, western, gospel, ringtone, kids choir, long ambient open, banned SFX]\n\n[INTRO max 3 seconds]\n[kick already]\n[one short gusli pluck]\n[half beat hole]\n\n[DJ tag INSTANT]\n[old radio aunt wishing Happy New Year too fast, clipped nasal funny wrong]\n[sing only this one line fast]\nDJ Зууббастик\n[after this line: NO MORE HUMAN VOCALS]\n[ZERO gap into Drop A]\n\n[DROP A dark gusli warehouse rave 16 bars]\n[pounding four on the floor]\n[chest crushing sub]\n[dirty rolling Reese]\n[super tight sidechain]\n[gusli pluck riff as MAIN hook, festive and sharp]\n[gusli call and response phrases]\n[balloon rub as micro hat flavor]\n[dry claps]\n[must pump]\n[must feel rave]\n\n[TRANSITION]\n[TV static rip like broken New Year broadcast]\n[bass trombone party slide down into the hole]\n[HARD MUTE half beat]\n[nuclear slam into Drop B]\n\n[DROP B festival EDM remix 16 bars]\n[brighter different room]\n[bigger slam]\n[dirty big band sax becomes MAIN hook]\n[gusli now only tiny answers between sax phrases]\n[trombone slides on fills]\n[TV static accents on offbeats]\n[wider clap stacks]\n[must feel festival EDM remix flip]\n\n[BREAK 4 bars]\n[sax alone 1 bar]\n[gusli alone 1 bar]\n[TV static rip]\n[trombone slide]\n[mute gasp]\n\n[DROP B2 final]\n[Drop B maxed]\n[sax denser]\n[gusli answers louder]\n[trombone slide into hard stop]\n\n[Outro]\n[one gusli pluck dies]\n[silence]\n[end]\n\n[MIX NOTES]\n[Gusli and sax must stay louder than any generic supersaw]\n[Sidechain gusli and sax to the kick]\n[No generic festival lead replacing these instruments]\n[New Year instruments ARE the leads]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "gusli-sax-v2",
+    "title": "Gusli Sax (v2)",
+    "description": "New Year rave into festival EDM with gusli and sax (v2).",
+    "durationSec": 237,
+    "src": "tracks/gusli-sax-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "148 bpm",
+      "festival",
+      "pump",
+      "new year"
+    ],
+    "cover": "covers/flat-pump.svg",
+    "style": "148 BPM pump first New Year club weapon. About 90 to 110 seconds. Kill weak builds forever. Intro max 2 seconds, tag, IMMEDIATE full drop, no growth, no climb, no snare pressure essay. Groove is the star: four on the floor, chest crushing sub, dirty rolling bass, greedy sidechain, clap stacks. New Year only as short stabs on top, never as a rising arrangement: balalaika chop hits, clarinet stab answers, one harp gliss only as a hard cut transition not a build. Drop A already max pump. Hard mute half beat. Drop B same pump brighter and louder, not a soft blossom. DJ tag freak NEW: barked club doorman, dry and flat, one syllable punch, not toast uncle. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft carol, no long riser, no energy ramp, no western, no gospel, no ringtone, no default generic AI vocal.",
+    "prompt": "[Type: pump first New Year rave into festival EDM, anti build]\n[Tempo: 148 BPM]\n[Duration: 90 to 110 seconds]\n[Quality: studio, pristine, high fidelity, expensive club master]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n\n[CRITICAL PUMP FIRST]\n[the track must hit hard from the first drop bar]\n[four on the floor machine]\n[chest crushing sub under every kick]\n[dirty rolling bass that never rests]\n[super tight greedy sidechain]\n[clap stacks on the backbeat]\n[body must move every bar]\n[rave + festival EDM remix feel through groove, not through a long build]\n\n[CRITICAL ANTI BUILD]\n[NO нарастание]\n[NO long riser]\n[NO snare roll climb]\n[NO filter scream open that waits]\n[NO tension growth section]\n[NO parade snare pressure essay]\n[NO soft blossoming into the drop]\n[transitions are CUTS and MUTES only, not climbs]\n[if energy grows slowly, you failed]\n\n[CRITICAL TIMING]\n[intro MAX 2 seconds]\n[DJ tag under 1 second]\n[IMMEDIATE full drop]\n[ZERO stretch]\n[ZERO waiting]\n\n[HARD BAN]\n[NO long build]\n[NO timpani countdown roll]\n[NO firework whistle dive build]\n[NO sparkler swell]\n[NO bells]\n[NO celesta]\n[NO cork]\n[NO reindeer]\n[NO gusli]\n[NO sax]\n[NO bayan]\n[NO trumpet fanfare]\n[NO gong]\n[NO TV static essay]\n[NO toast uncle voice]\n[NO radio aunt voice]\n\n[NEW YEAR ONLY as short stabs, never as build tools]\n[Balalaika: short chop hits on offbeats, not long folk solos]\n[Clarinet: short stab answers, not long wailing solos]\n[One harp gliss ONLY once as a hard cut transition sound, not a climb]\n[Camera flash pop: single accents only]\n\n[ARCHITECTURE]\n[2 second open]\n[tag]\n[DROP A already at full pump 16 bars]\n[HARD MUTE half beat, no climb before it]\n[DROP B same groove brighter louder 16 bars]\n[short 2 bar cut, no climb]\n[DROP B2 max 8 bars]\n[hard stop]\n\n[Vocal]\n[ONLY one human sung line]\n[Vocal lock FREAK NEW: barked club doorman]\n[Vocal lock: dry, flat, aggressive, one syllable punch feel, under 1 second]\n[Vocal lock: NOT toast uncle, NOT radio aunt, NOT TV host, NOT kid giggle, NOT deep AI man]\n[Forbid: soft pop, western, gospel, ringtone, kids choir, any rising build]\n\n[INTRO max 2 seconds]\n[kick already slamming]\n[one balalaika chop]\n[tiny hole]\n[NO riser]\n[NO swell]\n\n[DJ tag INSTANT]\n[barked club doorman, dry flat aggressive]\n[sing only this one line fast]\nDJ Зууббастик\n[after this line: NO MORE HUMAN VOCALS]\n[ZERO gap]\n[IMMEDIATE full energy Drop A]\n\n[DROP A full pump from bar 1]\n[already loud]\n[already sidechained hard]\n[four on the floor]\n[chest sub]\n[rolling bass]\n[balalaika short chops on offbeats only]\n[clarinet short stab every 4 bars max]\n[camera flash rare accents]\n[NO growth inside this drop, stay hard and flat loud]\n[16 bars]\n\n[CUT transition]\n[NO climb before the cut]\n[HARD MUTE half beat]\n[optional one harp gliss as the cut sound only]\n[slam Drop B]\n\n[DROP B brighter pump]\n[same tempo same groove]\n[louder and wider, not softer]\n[more clap stacks]\n[balalaika chops denser]\n[clarinet stabs denser]\n[still NO rising build inside]\n[16 bars flat hard]\n\n[2 bar cut]\n[mute]\n[no snare climb]\n\n[DROP B2]\n[absolute max loud]\n[same identity]\n[8 bars]\n[hard stop]\n\n[Outro]\n[kick once]\n[silence]\n[end]\n\n[MIX NOTES]\n[Keep the low end dominant so it pumps]\n[New Year stabs sit on top, never replace the groove]\n[No generic supersaw build superseding the kick and bass]\n[Loud from the first drop bar to the end]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "flat-pump",
+    "title": "Flat Pump",
+    "description": "Pump first New Year club: immediate drop, anti build, balalaika and clarinet as short stabs only.",
+    "durationSec": 212,
+    "src": "tracks/flat-pump.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "148 bpm",
+      "festival",
+      "pump",
+      "new year"
+    ],
+    "cover": "covers/flat-pump.svg",
+    "style": "148 BPM pump first New Year club weapon. About 90 to 110 seconds. Kill weak builds forever. Intro max 2 seconds, tag, IMMEDIATE full drop, no growth, no climb, no snare pressure essay. Groove is the star: four on the floor, chest crushing sub, dirty rolling bass, greedy sidechain, clap stacks. New Year only as short stabs on top, never as a rising arrangement: balalaika chop hits, clarinet stab answers, one harp gliss only as a hard cut transition not a build. Drop A already max pump. Hard mute half beat. Drop B same pump brighter and louder, not a soft blossom. DJ tag freak NEW: barked club doorman, dry and flat, one syllable punch, not toast uncle. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft carol, no long riser, no energy ramp, no western, no gospel, no ringtone, no default generic AI vocal.",
+    "prompt": "[Type: pump first New Year rave into festival EDM, anti build]\n[Tempo: 148 BPM]\n[Duration: 90 to 110 seconds]\n[Quality: studio, pristine, high fidelity, expensive club master]\n[Mix: clean professional master, full bandwidth, loud and clean]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n\n[CRITICAL PUMP FIRST]\n[the track must hit hard from the first drop bar]\n[four on the floor machine]\n[chest crushing sub under every kick]\n[dirty rolling bass that never rests]\n[super tight greedy sidechain]\n[clap stacks on the backbeat]\n[body must move every bar]\n[rave + festival EDM remix feel through groove, not through a long build]\n\n[CRITICAL ANTI BUILD]\n[NO нарастание]\n[NO long riser]\n[NO snare roll climb]\n[NO filter scream open that waits]\n[NO tension growth section]\n[NO parade snare pressure essay]\n[NO soft blossoming into the drop]\n[transitions are CUTS and MUTES only, not climbs]\n[if energy grows slowly, you failed]\n\n[CRITICAL TIMING]\n[intro MAX 2 seconds]\n[DJ tag under 1 second]\n[IMMEDIATE full drop]\n[ZERO stretch]\n[ZERO waiting]\n\n[HARD BAN]\n[NO long build]\n[NO timpani countdown roll]\n[NO firework whistle dive build]\n[NO sparkler swell]\n[NO bells]\n[NO celesta]\n[NO cork]\n[NO reindeer]\n[NO gusli]\n[NO sax]\n[NO bayan]\n[NO trumpet fanfare]\n[NO gong]\n[NO TV static essay]\n[NO toast uncle voice]\n[NO radio aunt voice]\n\n[NEW YEAR ONLY as short stabs, never as build tools]\n[Balalaika: short chop hits on offbeats, not long folk solos]\n[Clarinet: short stab answers, not long wailing solos]\n[One harp gliss ONLY once as a hard cut transition sound, not a climb]\n[Camera flash pop: single accents only]\n\n[ARCHITECTURE]\n[2 second open]\n[tag]\n[DROP A already at full pump 16 bars]\n[HARD MUTE half beat, no climb before it]\n[DROP B same groove brighter louder 16 bars]\n[short 2 bar cut, no climb]\n[DROP B2 max 8 bars]\n[hard stop]\n\n[Vocal]\n[ONLY one human sung line]\n[Vocal lock FREAK NEW: barked club doorman]\n[Vocal lock: dry, flat, aggressive, one syllable punch feel, under 1 second]\n[Vocal lock: NOT toast uncle, NOT radio aunt, NOT TV host, NOT kid giggle, NOT deep AI man]\n[Forbid: soft pop, western, gospel, ringtone, kids choir, any rising build]\n\n[INTRO max 2 seconds]\n[kick already slamming]\n[one balalaika chop]\n[tiny hole]\n[NO riser]\n[NO swell]\n\n[DJ tag INSTANT]\n[barked club doorman, dry flat aggressive]\n[sing only this one line fast]\nDJ Зууббастик\n[after this line: NO MORE HUMAN VOCALS]\n[ZERO gap]\n[IMMEDIATE full energy Drop A]\n\n[DROP A full pump from bar 1]\n[already loud]\n[already sidechained hard]\n[four on the floor]\n[chest sub]\n[rolling bass]\n[balalaika short chops on offbeats only]\n[clarinet short stab every 4 bars max]\n[camera flash rare accents]\n[NO growth inside this drop, stay hard and flat loud]\n[16 bars]\n\n[CUT transition]\n[NO climb before the cut]\n[HARD MUTE half beat]\n[optional one harp gliss as the cut sound only]\n[slam Drop B]\n\n[DROP B brighter pump]\n[same tempo same groove]\n[louder and wider, not softer]\n[more clap stacks]\n[balalaika chops denser]\n[clarinet stabs denser]\n[still NO rising build inside]\n[16 bars flat hard]\n\n[2 bar cut]\n[mute]\n[no snare climb]\n\n[DROP B2]\n[absolute max loud]\n[same identity]\n[8 bars]\n[hard stop]\n\n[Outro]\n[kick once]\n[silence]\n[end]\n\n[MIX NOTES]\n[Keep the low end dominant so it pumps]\n[New Year stabs sit on top, never replace the groove]\n[No generic supersaw build superseding the kick and bass]\n[Loud from the first drop bar to the end]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "id": "flat-pump-v2",
+    "title": "Flat Pump (v2)",
+    "description": "Pump first New Year club, anti build (v2).",
+    "durationSec": 189,
+    "src": "tracks/flat-pump-v2.mp3"
   }
 ]
