@@ -417,9 +417,9 @@ export class BeatMotion {
       return;
     }
 
-    // Cap visual/analyser work ~30fps — scroll stays smoother
+    // ~60fps while playing — side-viz stays smooth; scroll still freezes via setSuspended
     const nowFrame = performance.now();
-    if (nowFrame - this.lastApplyAt < 32) return;
+    if (nowFrame - this.lastApplyAt < 16) return;
     this.lastApplyAt = nowFrame;
 
     let { bass, mid, voice, energy, onset, bassHit, alive } = this.read();
@@ -445,15 +445,16 @@ export class BeatMotion {
       ({ bass, mid, voice, energy, onset, bassHit } = this.fallback());
     }
 
-    this.envBass = this.follow(this.envBass, bass, 0.55, 0.12);
-    this.envMid = this.follow(this.envMid, mid, 0.4, 0.1);
-    this.envVoice = this.follow(this.envVoice, voice, 0.35, 0.08);
-    this.envEnergy = this.follow(this.envEnergy, energy, 0.45, 0.14);
+    // Faster envelopes (~2x response) so viz doesn't sit on stepped frames
+    this.envBass = this.follow(this.envBass, bass, 0.75, 0.22);
+    this.envMid = this.follow(this.envMid, mid, 0.65, 0.18);
+    this.envVoice = this.follow(this.envVoice, voice, 0.55, 0.16);
+    this.envEnergy = this.follow(this.envEnergy, energy, 0.7, 0.24);
 
     if (onset > 0.1) {
-      this.kick = Math.min(1, Math.max(this.kick, onset * 1.2));
+      this.kick = Math.min(1, Math.max(this.kick, onset * 1.35));
     }
-    this.kick *= 0.82;
+    this.kick *= 0.68;
 
     this.updateGrid(performance.now(), bassHit);
 

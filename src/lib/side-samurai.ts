@@ -23,7 +23,6 @@ export class SideSamurai {
     this.frames.forEach((el) => {
       el.decoding = "async";
       el.classList.remove("is-on");
-      el.style.visibility = "hidden";
       el.style.opacity = "0";
     });
     this.lastBeat = -1;
@@ -47,13 +46,16 @@ export class SideSamurai {
   private onTick(t: TempoTick): void {
     if (!this.playing || this.frames.length < 2) return;
 
-    const nod = Math.pow(1 - t.phase, 2);
+    // 2x bob + pose rate vs one-step-per-beat (was too flipbook)
+    const phase2 = (t.beats * 2) % 1;
+    const nod = Math.pow(1 - phase2, 2);
     this.writeMotion(nod);
 
     if (t.time <= 0) return;
-    if (t.beatIndex !== this.lastBeat) {
+    const halfBeat = Math.floor(t.beats * 2);
+    if (halfBeat !== this.lastBeat) {
       if (this.lastBeat >= 0) this.step();
-      this.lastBeat = t.beatIndex;
+      this.lastBeat = halfBeat;
     }
   }
 
@@ -65,7 +67,6 @@ export class SideSamurai {
   private clear(): void {
     this.frames.forEach((el) => {
       el.classList.remove("is-on");
-      el.style.visibility = "hidden";
       el.style.opacity = "0";
     });
   }
@@ -90,7 +91,6 @@ export class SideSamurai {
       const el = this.frames[k]!;
       const on = k === this.index;
       el.classList.toggle("is-on", on);
-      el.style.visibility = on ? "visible" : "hidden";
       el.style.opacity = on ? "1" : "0";
     }
     this.stage?.style.setProperty("--samurai-pose", String(this.index));
