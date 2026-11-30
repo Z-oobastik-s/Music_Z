@@ -6219,5 +6219,776 @@
     "description": "Big room EDM rave New Year: tubular bells vs Phrygian brass, ice crack trailer.",
     "durationSec": 218,
     "src": "tracks/ice-bell-rave.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 140,
+    "tags": [
+      "edm",
+      "rave",
+      "new year",
+      "140 bpm",
+      "club",
+      "glock"
+    ],
+    "cover": "covers/spark-glock.svg",
+    "style": "145 BPM EDM rave New Year peak club weapon, 110 to 140 seconds. ZERO lyrical. Same NY club vibe, NEW notes: NO Spark Glock Mixolydian G A B D E, NO Dorian saw A G E D C, NO sparkler glass clink. NEW DNA: music box plays Lydian F G A B C sharp, acid rave lead answers harmonic minor E F G A B flat. Trailer 8 to 11s: bottle rocket scream, confetti cannon boom, clock chime cluster, braam, DETONATE. Drop: four on the floor, rolling bass, big sidechain, open hats, music box vs acid call and answer, Lydian then harmonic minor every 8 bars. Peak 2: violin NY motif D E F sharp A then rave stab smash on low E. Rapper adlibs. Spice: bottle rocket + confetti cannon. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no gospel, no western, no ballad, no cute carol, no real artist names, no meow, no Hot Mouth, no Spark Glock clone, no Ice Bell clone.",
+    "prompt": "[Type: 145 BPM EDM rave New Year peak club, new notes same vibe]\n[Tempo: 145 BPM after impact]\n[Duration: 110 to 140 seconds]\n[Quality: studio, pristine, high fidelity, expensive cinema then festival club master]\n[Mix: huge trailer then loud EDM rave club smash, full bandwidth]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n\n[KILL PREVIOUS MELODIES]\n[NOT Spark Glock: G A B D E / A G E D C]\n[NOT Ice Bell: C D E G A / F sharp Phrygian brass]\n[NOT cork jingle 150 world]\n[If melody sounds like the last track, FAIL]\n\n[NEW NOTE DNA]\n[Hook 1: music box Lydian F G A B C sharp, magical NY sparkle]\n[Hook 2: acid rave lead harmonic minor E F G A B flat, mean descent]\n[Every 8 bars SWAP leader]\n[Mode flip: 8 bars Lydian celebration, 8 bars harmonic minor night]\n[Peak 2 NEW: violin motif D E F sharp A upward, then rave stab smash on low E]\n[Bass rolling rave eighths, follows flips]\n[EDM + rave locked: four on the floor, big sidechain, open hats, offbeat claps, acid thicker on minor bars]\n\n[NEW YEAR VIBE]\n[Peak time club NY midnight]\n[Festive and violent]\n[FORBIDDEN: soft carol, cute Christmas, USSR TV NY]\n\n[TRAILER 8 to 11 seconds NEW]\n[Bottle rocket scream]\n[Confetti cannon boom]\n[Clock chime cluster dissonant]\n[Silence hole]\n[Huge braam]\n[DETONATE into music box Lydian]\n[FORBIDDEN: sparkler glass trailer, ice crack trailer]\n\n[VOCAL: RAPPER ADLIBS]\n[Only after drop]\n[Hype grit close mic]\n[ONLY DJ tag + adlibs below]\n[NEVER neural gloss, NEVER USSR croon, NEVER real artist names]\n[CRITICAL: sing ONLY the bare lines below, as written]\n[SIGNATURE SPICE: bottle rocket in trailer, confetti cannon in drop]\n\n[TRAILER OPEN]\n[bottle rocket scream]\n[confetti cannon boom]\n[clock chime cluster]\n[silence]\n[BRAAM]\n[DETONATE]\n\n[DROP A]\n[four on the floor + rolling bass + music box F G A B C sharp]\n[acid harmonic minor answer E F G A B flat]\n[mode flip every 8 bars]\n[confetti cannon once]\n\n[DJ tag]\nDJ Зууббастик\n\n[no singing stretch]\n\n[ADLIB HIT 1]\nYeah\nAyy ayy\nSkrrt\nWoah\n\n[confetti cannon]\n\n[DROP B Peak 2]\n[violin D E F sharp A]\n[rave stab smash on low E]\n[extra sub]\n[new hat pattern]\n[NO Drop A music box copy]\n[NO Spark Glock DNA]\n\n[ADLIB HIT 2]\nLets go\nUh huh\nPull up\nBrr okay\n\n[confetti cannon]\n\n[OUTRO]\n[bottle rocket ghost]\n[one music box F]\n[two hard kicks]\n[hard cut]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "Yeah",
+      "Ayy ayy",
+      "Skrrt",
+      "Woah",
+      "Lets go",
+      "Uh huh",
+      "Pull up",
+      "Brr okay"
+    ],
+    "id": "spark-glock",
+    "title": "Spark Glock",
+    "description": "140 BPM NY EDM rave: glock Mixolydian vs Dorian saw, sparkler trailer.",
+    "durationSec": 214,
+    "src": "tracks/spark-glock.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 140,
+    "tags": [
+      "edm",
+      "rave",
+      "new year",
+      "140 bpm",
+      "club",
+      "glock"
+    ],
+    "cover": "covers/spark-glock.svg",
+    "style": "145 BPM EDM rave New Year peak club weapon, 110 to 140 seconds. ZERO lyrical. Same NY club vibe, NEW notes: NO Spark Glock Mixolydian G A B D E, NO Dorian saw A G E D C, NO sparkler glass clink. NEW DNA: music box plays Lydian F G A B C sharp, acid rave lead answers harmonic minor E F G A B flat. Trailer 8 to 11s: bottle rocket scream, confetti cannon boom, clock chime cluster, braam, DETONATE. Drop: four on the floor, rolling bass, big sidechain, open hats, music box vs acid call and answer, Lydian then harmonic minor every 8 bars. Peak 2: violin NY motif D E F sharp A then rave stab smash on low E. Rapper adlibs. Spice: bottle rocket + confetti cannon. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no gospel, no western, no ballad, no cute carol, no real artist names, no meow, no Hot Mouth, no Spark Glock clone, no Ice Bell clone.",
+    "prompt": "[Type: 145 BPM EDM rave New Year peak club, new notes same vibe]\n[Tempo: 145 BPM after impact]\n[Duration: 110 to 140 seconds]\n[Quality: studio, pristine, high fidelity, expensive cinema then festival club master]\n[Mix: huge trailer then loud EDM rave club smash, full bandwidth]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n\n[KILL PREVIOUS MELODIES]\n[NOT Spark Glock: G A B D E / A G E D C]\n[NOT Ice Bell: C D E G A / F sharp Phrygian brass]\n[NOT cork jingle 150 world]\n[If melody sounds like the last track, FAIL]\n\n[NEW NOTE DNA]\n[Hook 1: music box Lydian F G A B C sharp, magical NY sparkle]\n[Hook 2: acid rave lead harmonic minor E F G A B flat, mean descent]\n[Every 8 bars SWAP leader]\n[Mode flip: 8 bars Lydian celebration, 8 bars harmonic minor night]\n[Peak 2 NEW: violin motif D E F sharp A upward, then rave stab smash on low E]\n[Bass rolling rave eighths, follows flips]\n[EDM + rave locked: four on the floor, big sidechain, open hats, offbeat claps, acid thicker on minor bars]\n\n[NEW YEAR VIBE]\n[Peak time club NY midnight]\n[Festive and violent]\n[FORBIDDEN: soft carol, cute Christmas, USSR TV NY]\n\n[TRAILER 8 to 11 seconds NEW]\n[Bottle rocket scream]\n[Confetti cannon boom]\n[Clock chime cluster dissonant]\n[Silence hole]\n[Huge braam]\n[DETONATE into music box Lydian]\n[FORBIDDEN: sparkler glass trailer, ice crack trailer]\n\n[VOCAL: RAPPER ADLIBS]\n[Only after drop]\n[Hype grit close mic]\n[ONLY DJ tag + adlibs below]\n[NEVER neural gloss, NEVER USSR croon, NEVER real artist names]\n[CRITICAL: sing ONLY the bare lines below, as written]\n[SIGNATURE SPICE: bottle rocket in trailer, confetti cannon in drop]\n\n[TRAILER OPEN]\n[bottle rocket scream]\n[confetti cannon boom]\n[clock chime cluster]\n[silence]\n[BRAAM]\n[DETONATE]\n\n[DROP A]\n[four on the floor + rolling bass + music box F G A B C sharp]\n[acid harmonic minor answer E F G A B flat]\n[mode flip every 8 bars]\n[confetti cannon once]\n\n[DJ tag]\nDJ Зууббастик\n\n[no singing stretch]\n\n[ADLIB HIT 1]\nYeah\nAyy ayy\nSkrrt\nWoah\n\n[confetti cannon]\n\n[DROP B Peak 2]\n[violin D E F sharp A]\n[rave stab smash on low E]\n[extra sub]\n[new hat pattern]\n[NO Drop A music box copy]\n[NO Spark Glock DNA]\n\n[ADLIB HIT 2]\nLets go\nUh huh\nPull up\nBrr okay\n\n[confetti cannon]\n\n[OUTRO]\n[bottle rocket ghost]\n[one music box F]\n[two hard kicks]\n[hard cut]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "Yeah",
+      "Ayy ayy",
+      "Skrrt",
+      "Woah",
+      "Lets go",
+      "Uh huh",
+      "Pull up",
+      "Brr okay"
+    ],
+    "id": "spark-glock-v2",
+    "title": "Spark Glock (v2)",
+    "description": "140 BPM NY EDM rave glock Mixolydian hybrid (v2).",
+    "durationSec": 189,
+    "src": "tracks/spark-glock-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 145,
+    "tags": [
+      "edm",
+      "rave",
+      "new year",
+      "145 bpm",
+      "club"
+    ],
+    "cover": "covers/lydian-box.svg",
+    "style": "138 BPM EDM rave New Year peak club weapon, 110 to 140 seconds. ZERO lyrical. Fresh NY club energy, new notes: harp plays bright major pentatonic A B C sharp E F sharp, Reese rave bass growls a dark Locrian answer B C D E F. Trailer 8 to 11s: champagne glass shatter, skyrocket whistle, midnight gong hit, braam, DETONATE. Drop: four on the floor, rolling bass, big sidechain, open hats, harp vs Reese call and answer, major pentatonic then Locrian every 8 bars. Peak 2: gated vocal chop melody on E G A then supersaw smash on low B. Rapper adlibs. Spice: glass shatter + skyrocket whistle. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no gospel, no western, no ballad, no cute carol, no real artist names, no meow.",
+    "prompt": "[Type: 138 BPM EDM rave New Year peak club]\n[Tempo: 138 BPM after impact]\n[Duration: 110 to 140 seconds]\n[Quality: studio, pristine, high fidelity, expensive cinema then festival club master]\n[Mix: huge trailer then loud EDM rave club smash, full bandwidth]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n\n[AVOID THESE OLD NOTE PATTERNS]\n[Do not use music box Lydian F G A B C sharp with harmonic minor E F G A B flat]\n[Do not use glock G A B D E with Dorian saw A G E D C]\n[Do not use tubular bells C D E G A with Phrygian brass]\n[Do not use bottle rocket and confetti cannon as main spices]\n[Build only the new motifs below]\n\n[NEW NOTES]\n[Hook 1: harp bright major pentatonic A B C sharp E F sharp, NY sparkle]\n[Hook 2: Reese rave growl Locrian B C D E F, dark club answer]\n[Every 8 bars SWAP leader]\n[Mode flip: 8 bars major pentatonic celebration, 8 bars Locrian night]\n[Peak 2: gated vocal chop melody E G A, then supersaw smash on low B]\n[Bass rolling rave eighths, follows flips]\n[EDM + rave locked: four on the floor, big sidechain, open hats, offbeat claps, acid on Locrian bars]\n\n[NEW YEAR VIBE]\n[Peak time club NY midnight]\n[Festive and violent]\n[FORBIDDEN: soft carol, cute Christmas, USSR TV NY]\n\n[TRAILER 8 to 11 seconds]\n[Champagne glass shatter]\n[Skyrocket whistle]\n[Midnight gong hit]\n[Silence hole]\n[Huge braam]\n[DETONATE into harp pentatonic]\n[Do not open with bottle rocket confetti or music box trailer]\n\n[VOCAL: RAPPER ADLIBS]\n[Only after drop]\n[Hype grit close mic]\n[ONLY DJ tag + adlibs below]\n[NEVER glossy neural singer, NEVER USSR crooner]\n[NEVER name any real artist or producer]\n[CRITICAL: sing ONLY the bare lines below, as written]\n[SIGNATURE SPICE: glass shatter in trailer, skyrocket whistle in drop]\n\n[TRAILER OPEN]\n[champagne glass shatter]\n[skyrocket whistle]\n[midnight gong]\n[silence]\n[BRAAM]\n[DETONATE]\n\n[DROP A]\n[four on the floor + rolling bass + harp A B C sharp E F sharp]\n[Reese Locrian answer B C D E F]\n[mode flip every 8 bars]\n[skyrocket whistle once]\n\n[DJ tag]\nDJ Зууббастик\n\n[no singing stretch]\n\n[ADLIB HIT 1]\nYeah\nAyy ayy\nSkrrt\nWoah\n\n[skyrocket whistle]\n\n[DROP B Peak 2]\n[gated vocal chop melody E G A]\n[supersaw smash on low B]\n[extra sub]\n[new hat pattern]\n[Do not repeat Drop A harp climb]\n\n[ADLIB HIT 2]\nLets go\nUh huh\nPull up\nBrr okay\n\n[skyrocket whistle]\n\n[OUTRO]\n[glass shatter ghost]\n[one harp A]\n[two hard kicks]\n[hard cut]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "Yeah",
+      "Ayy ayy",
+      "Skrrt",
+      "Woah",
+      "Lets go",
+      "Uh huh",
+      "Pull up",
+      "Brr okay"
+    ],
+    "id": "lydian-box",
+    "title": "Lydian Box",
+    "description": "145 BPM NY EDM rave: music box Lydian vs harmonic minor acid, confetti trailer.",
+    "durationSec": 237,
+    "src": "tracks/lydian-box.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 145,
+    "tags": [
+      "edm",
+      "rave",
+      "new year",
+      "145 bpm",
+      "club"
+    ],
+    "cover": "covers/lydian-box.svg",
+    "style": "138 BPM EDM rave New Year peak club weapon, 110 to 140 seconds. ZERO lyrical. Fresh NY club energy, new notes: harp plays bright major pentatonic A B C sharp E F sharp, Reese rave bass growls a dark Locrian answer B C D E F. Trailer 8 to 11s: champagne glass shatter, skyrocket whistle, midnight gong hit, braam, DETONATE. Drop: four on the floor, rolling bass, big sidechain, open hats, harp vs Reese call and answer, major pentatonic then Locrian every 8 bars. Peak 2: gated vocal chop melody on E G A then supersaw smash on low B. Rapper adlibs. Spice: glass shatter + skyrocket whistle. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no gospel, no western, no ballad, no cute carol, no real artist names, no meow.",
+    "prompt": "[Type: 138 BPM EDM rave New Year peak club]\n[Tempo: 138 BPM after impact]\n[Duration: 110 to 140 seconds]\n[Quality: studio, pristine, high fidelity, expensive cinema then festival club master]\n[Mix: huge trailer then loud EDM rave club smash, full bandwidth]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n\n[AVOID THESE OLD NOTE PATTERNS]\n[Do not use music box Lydian F G A B C sharp with harmonic minor E F G A B flat]\n[Do not use glock G A B D E with Dorian saw A G E D C]\n[Do not use tubular bells C D E G A with Phrygian brass]\n[Do not use bottle rocket and confetti cannon as main spices]\n[Build only the new motifs below]\n\n[NEW NOTES]\n[Hook 1: harp bright major pentatonic A B C sharp E F sharp, NY sparkle]\n[Hook 2: Reese rave growl Locrian B C D E F, dark club answer]\n[Every 8 bars SWAP leader]\n[Mode flip: 8 bars major pentatonic celebration, 8 bars Locrian night]\n[Peak 2: gated vocal chop melody E G A, then supersaw smash on low B]\n[Bass rolling rave eighths, follows flips]\n[EDM + rave locked: four on the floor, big sidechain, open hats, offbeat claps, acid on Locrian bars]\n\n[NEW YEAR VIBE]\n[Peak time club NY midnight]\n[Festive and violent]\n[FORBIDDEN: soft carol, cute Christmas, USSR TV NY]\n\n[TRAILER 8 to 11 seconds]\n[Champagne glass shatter]\n[Skyrocket whistle]\n[Midnight gong hit]\n[Silence hole]\n[Huge braam]\n[DETONATE into harp pentatonic]\n[Do not open with bottle rocket confetti or music box trailer]\n\n[VOCAL: RAPPER ADLIBS]\n[Only after drop]\n[Hype grit close mic]\n[ONLY DJ tag + adlibs below]\n[NEVER glossy neural singer, NEVER USSR crooner]\n[NEVER name any real artist or producer]\n[CRITICAL: sing ONLY the bare lines below, as written]\n[SIGNATURE SPICE: glass shatter in trailer, skyrocket whistle in drop]\n\n[TRAILER OPEN]\n[champagne glass shatter]\n[skyrocket whistle]\n[midnight gong]\n[silence]\n[BRAAM]\n[DETONATE]\n\n[DROP A]\n[four on the floor + rolling bass + harp A B C sharp E F sharp]\n[Reese Locrian answer B C D E F]\n[mode flip every 8 bars]\n[skyrocket whistle once]\n\n[DJ tag]\nDJ Зууббастик\n\n[no singing stretch]\n\n[ADLIB HIT 1]\nYeah\nAyy ayy\nSkrrt\nWoah\n\n[skyrocket whistle]\n\n[DROP B Peak 2]\n[gated vocal chop melody E G A]\n[supersaw smash on low B]\n[extra sub]\n[new hat pattern]\n[Do not repeat Drop A harp climb]\n\n[ADLIB HIT 2]\nLets go\nUh huh\nPull up\nBrr okay\n\n[skyrocket whistle]\n\n[OUTRO]\n[glass shatter ghost]\n[one harp A]\n[two hard kicks]\n[hard cut]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "Yeah",
+      "Ayy ayy",
+      "Skrrt",
+      "Woah",
+      "Lets go",
+      "Uh huh",
+      "Pull up",
+      "Brr okay"
+    ],
+    "id": "lydian-box-v2",
+    "title": "Lydian Box (v2)",
+    "description": "145 BPM NY EDM rave music box Lydian hybrid (v2).",
+    "durationSec": 213,
+    "src": "tracks/lydian-box-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 138,
+    "tags": [
+      "edm",
+      "rave",
+      "new year",
+      "138 bpm",
+      "club"
+    ],
+    "cover": "covers/shatter-harp.svg",
+    "style": "142 BPM New Year midnight club weapon: EDM + rave + hard trance cross, 110 to 140 seconds. ZERO lyrical. MUST feel December 31 midnight party, NOT a national holiday parade. Countdown clock to twelve, champagne pop, firework blooms, snow hush, then DETONATE. Groove: four on the floor rave kick, rolling bass, big sidechain, open hats, PLUS hard trance gated supersaw steppers and trance snare rolls into peaks. New notes: peppermint pluck plays Mixolydian C D E F G, hard trance saw answers Aeolian A G F E D. Peak 2: frozen vocal chop on G B D then rave kick reentry smash. Rapper adlibs. Spice: champagne pop + countdown tick cluster. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no gospel, no western, no ballad, no cute carol, no parade brass anthem, no real artist names, no meow.",
+    "prompt": "[Type: New Year midnight EDM rave hard trance cross]\n[Tempo: 142 BPM after impact]\n[Duration: 110 to 140 seconds]\n[Quality: studio, pristine, high fidelity, expensive cinema then festival club master]\n[Mix: huge midnight trailer then loud EDM rave trance club smash, full bandwidth]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n\n[CRITICAL: REAL NEW YEAR NOT NATIONAL HOLIDAY]\n[Must feel December 31 midnight countdown party]\n[Champagne, fireworks, clock striking twelve, winter night club]\n[FORBIDDEN: parade fanfare, patriotic march, anthem brass, military drums, civic holiday energy]\n[FORBIDDEN: soft living room carol, USSR TV toast cheese]\n[If it sounds like a national day festival instead of New Year midnight, FAIL]\n\n[STYLE CROSS]\n[EDM + rave body stays mandatory: four on the floor, rolling bass, big sidechain, open hats, offbeat claps]\n[ADD hard trance: gated supersaw steppers, trance snare energy into peaks, wide euphoric but still violent]\n[Cross must slap in a club at midnight]\n[FORBIDDEN: pure soft trance ballad, pure trap beat]\n\n[AVOID THESE OLD NOTE PATTERNS]\n[Do not use harp A B C sharp E F sharp with Locrian Reese B C D E F]\n[Do not use music box Lydian F G A B C sharp with harmonic minor acid]\n[Do not use glock G A B D E with Dorian saw]\n[Build only the new motifs below]\n\n[NEW NOTES]\n[Hook 1: peppermint pluck Mixolydian C D E F G, sparkling midnight candy feel]\n[Hook 2: hard trance saw Aeolian A G F E D, gated stepper answer]\n[Every 8 bars SWAP leader]\n[Mode flip: 8 bars Mixolydian party, 8 bars Aeolian night]\n[Peak 2: frozen vocal chop melody G B D, then rave kick reentry smash on low C]\n[Bass rolling rave eighths, thicker on Aeolian bars]\n[Hard trance snare lift only for 1 or 2 bars before Peak 2, then back to rave kick]\n\n[TRAILER 8 to 11 seconds: MIDNIGHT NEW YEAR]\n[Countdown tick cluster like seconds to twelve]\n[Snow hush noise]\n[Champagne pop]\n[Firework bloom whoosh]\n[Clock strike suggestion]\n[Silence hole]\n[Huge braam]\n[DETONATE into peppermint Mixolydian hook]\n[Do not open with glass shatter harp trailer or bottle rocket confetti parade]\n\n[VOCAL: RAPPER ADLIBS]\n[Only after drop]\n[Hype grit close mic]\n[ONLY DJ tag + adlibs below]\n[NEVER glossy neural singer, NEVER USSR crooner]\n[NEVER name any real artist or producer]\n[CRITICAL: sing ONLY the bare lines below, as written]\n[SIGNATURE SPICE: champagne pop in trailer, countdown tick accents in drop]\n\n[TRAILER OPEN]\n[countdown tick cluster]\n[snow hush]\n[champagne pop]\n[firework bloom]\n[clock hint]\n[silence]\n[BRAAM]\n[DETONATE]\n\n[DROP A]\n[four on the floor + rolling bass + peppermint C D E F G]\n[hard trance saw Aeolian answer A G F E D gated]\n[mode flip every 8 bars]\n[countdown tick once]\n\n[DJ tag]\nDJ Зууббастик\n\n[no singing stretch]\n\n[ADLIB HIT 1]\nYeah\nAyy ayy\nSkrrt\nWoah\n\n[countdown tick]\n\n[DROP B Peak 2]\n[short trance snare lift]\n[frozen vocal chop G B D]\n[rave kick reentry smash on low C]\n[extra sub]\n[new hat pattern]\n[Do not repeat Drop A peppermint climb]\n\n[ADLIB HIT 2]\nLets go\nUh huh\nPull up\nBrr okay\n\n[champagne pop]\n\n[OUTRO]\n[firework ghost]\n[one countdown tick]\n[two hard kicks]\n[hard cut]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "Yeah",
+      "Ayy ayy",
+      "Skrrt",
+      "Woah",
+      "Lets go",
+      "Uh huh",
+      "Pull up",
+      "Brr okay"
+    ],
+    "id": "shatter-harp",
+    "title": "Shatter Harp",
+    "description": "138 BPM NY EDM rave: harp pentatonic vs Locrian Reese, glass shatter trailer.",
+    "durationSec": 217,
+    "src": "tracks/shatter-harp.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 138,
+    "tags": [
+      "edm",
+      "rave",
+      "new year",
+      "138 bpm",
+      "club"
+    ],
+    "cover": "covers/shatter-harp.svg",
+    "style": "142 BPM New Year midnight club weapon: EDM + rave + hard trance cross, 110 to 140 seconds. ZERO lyrical. MUST feel December 31 midnight party, NOT a national holiday parade. Countdown clock to twelve, champagne pop, firework blooms, snow hush, then DETONATE. Groove: four on the floor rave kick, rolling bass, big sidechain, open hats, PLUS hard trance gated supersaw steppers and trance snare rolls into peaks. New notes: peppermint pluck plays Mixolydian C D E F G, hard trance saw answers Aeolian A G F E D. Peak 2: frozen vocal chop on G B D then rave kick reentry smash. Rapper adlibs. Spice: champagne pop + countdown tick cluster. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no gospel, no western, no ballad, no cute carol, no parade brass anthem, no real artist names, no meow.",
+    "prompt": "[Type: New Year midnight EDM rave hard trance cross]\n[Tempo: 142 BPM after impact]\n[Duration: 110 to 140 seconds]\n[Quality: studio, pristine, high fidelity, expensive cinema then festival club master]\n[Mix: huge midnight trailer then loud EDM rave trance club smash, full bandwidth]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n\n[CRITICAL: REAL NEW YEAR NOT NATIONAL HOLIDAY]\n[Must feel December 31 midnight countdown party]\n[Champagne, fireworks, clock striking twelve, winter night club]\n[FORBIDDEN: parade fanfare, patriotic march, anthem brass, military drums, civic holiday energy]\n[FORBIDDEN: soft living room carol, USSR TV toast cheese]\n[If it sounds like a national day festival instead of New Year midnight, FAIL]\n\n[STYLE CROSS]\n[EDM + rave body stays mandatory: four on the floor, rolling bass, big sidechain, open hats, offbeat claps]\n[ADD hard trance: gated supersaw steppers, trance snare energy into peaks, wide euphoric but still violent]\n[Cross must slap in a club at midnight]\n[FORBIDDEN: pure soft trance ballad, pure trap beat]\n\n[AVOID THESE OLD NOTE PATTERNS]\n[Do not use harp A B C sharp E F sharp with Locrian Reese B C D E F]\n[Do not use music box Lydian F G A B C sharp with harmonic minor acid]\n[Do not use glock G A B D E with Dorian saw]\n[Build only the new motifs below]\n\n[NEW NOTES]\n[Hook 1: peppermint pluck Mixolydian C D E F G, sparkling midnight candy feel]\n[Hook 2: hard trance saw Aeolian A G F E D, gated stepper answer]\n[Every 8 bars SWAP leader]\n[Mode flip: 8 bars Mixolydian party, 8 bars Aeolian night]\n[Peak 2: frozen vocal chop melody G B D, then rave kick reentry smash on low C]\n[Bass rolling rave eighths, thicker on Aeolian bars]\n[Hard trance snare lift only for 1 or 2 bars before Peak 2, then back to rave kick]\n\n[TRAILER 8 to 11 seconds: MIDNIGHT NEW YEAR]\n[Countdown tick cluster like seconds to twelve]\n[Snow hush noise]\n[Champagne pop]\n[Firework bloom whoosh]\n[Clock strike suggestion]\n[Silence hole]\n[Huge braam]\n[DETONATE into peppermint Mixolydian hook]\n[Do not open with glass shatter harp trailer or bottle rocket confetti parade]\n\n[VOCAL: RAPPER ADLIBS]\n[Only after drop]\n[Hype grit close mic]\n[ONLY DJ tag + adlibs below]\n[NEVER glossy neural singer, NEVER USSR crooner]\n[NEVER name any real artist or producer]\n[CRITICAL: sing ONLY the bare lines below, as written]\n[SIGNATURE SPICE: champagne pop in trailer, countdown tick accents in drop]\n\n[TRAILER OPEN]\n[countdown tick cluster]\n[snow hush]\n[champagne pop]\n[firework bloom]\n[clock hint]\n[silence]\n[BRAAM]\n[DETONATE]\n\n[DROP A]\n[four on the floor + rolling bass + peppermint C D E F G]\n[hard trance saw Aeolian answer A G F E D gated]\n[mode flip every 8 bars]\n[countdown tick once]\n\n[DJ tag]\nDJ Зууббастик\n\n[no singing stretch]\n\n[ADLIB HIT 1]\nYeah\nAyy ayy\nSkrrt\nWoah\n\n[countdown tick]\n\n[DROP B Peak 2]\n[short trance snare lift]\n[frozen vocal chop G B D]\n[rave kick reentry smash on low C]\n[extra sub]\n[new hat pattern]\n[Do not repeat Drop A peppermint climb]\n\n[ADLIB HIT 2]\nLets go\nUh huh\nPull up\nBrr okay\n\n[champagne pop]\n\n[OUTRO]\n[firework ghost]\n[one countdown tick]\n[two hard kicks]\n[hard cut]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "Yeah",
+      "Ayy ayy",
+      "Skrrt",
+      "Woah",
+      "Lets go",
+      "Uh huh",
+      "Pull up",
+      "Brr okay"
+    ],
+    "id": "shatter-harp-v2",
+    "title": "Shatter Harp (v2)",
+    "description": "138 BPM NY EDM rave harp Locrian hybrid (v2).",
+    "durationSec": 219,
+    "src": "tracks/shatter-harp-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 142,
+    "tags": [
+      "edm",
+      "rave",
+      "hard trance",
+      "new year",
+      "142 bpm",
+      "club"
+    ],
+    "cover": "covers/midnight-peppermint.svg",
+    "style": "140 BPM December 31 midnight club banger. Equal three way mix: EDM + classic rave + hard trance, all loud and obvious. 110 to 140 seconds. ZERO lyrical soft song. New Year must be impossible to miss: countdown ticks 10 to 1 as percussion, champagne pops on downbeats, firework cracks in the stereo, sleigh bells as hi hats, clock strikes twelve before the smash. NOT a national parade. Hard trance gated supersaw is a MAIN hook for whole drop, rave kick and rolling bass never leave, EDM festival sidechain huge. New notes: bell tree plays D F sharp A C, trance saw answers B A G F sharp E. Peak 2: champagne cork rhythm + new hook C E G B. Rapper adlibs. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no gospel, no western, no ballad, no cute carol, no parade anthem, no real artist names, no meow.",
+    "prompt": "[Type: December 31 midnight, equal EDM rave hard trance mix]\n[Tempo: 140 BPM]\n[Duration: 110 to 140 seconds]\n[Quality: studio, pristine, high fidelity, expensive festival club master]\n[Mix: loud clear NY SFX + loud EDM rave trance, full bandwidth]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n\n[CRITICAL NEW YEAR OBVIOUS]\n[Listener must KNOW it is New Year in first 5 seconds]\n[REQUIRED throughout track: countdown ticks as percussion]\n[REQUIRED: champagne pops on accents]\n[REQUIRED: firework cracks left and right]\n[REQUIRED: sleigh bells acting as hi hats, festive but aggressive]\n[REQUIRED: clock strikes twelve once before first full smash]\n[FORBIDDEN: vague winter only, patriotic parade, civic holiday, military brass anthem]\n[FORBIDDEN: soft home carol, TV toast cheese]\n[If New Year is subtle or missing, FAIL]\n\n[CRITICAL THREE WAY MIX ALL LOUD]\n[1 EDM: festival sidechain pump, wide stereo smash, clap stacks]\n[2 rave: four on the floor chest kick, rolling dirty bass, open rave hats]\n[3 hard trance: gated supersaw stepper as MAIN audible hook the whole drop, trance snare lift into Peak 2]\n[All three must be heard together, not a hint of trance under plain EDM]\n[If hard trance gated saw is quiet or missing, FAIL]\n[If rave kick and bass disappear, FAIL]\n\n[AVOID OLD NOTE PATTERNS]\n[Do not use peppermint C D E F G with Aeolian A G F E D]\n[Do not use harp pentatonic with Locrian Reese]\n[Do not use music box Lydian with harmonic minor acid]\n[Use only motifs below]\n\n[NEW NOTES]\n[Main trance hook: gated supersaw on B A G F sharp E, stepper rhythm]\n[NY sparkle answer: bell tree D F sharp A C, short shiny hits between saw steps]\n[Every 8 bars swap who is louder]\n[Peak 2 new hook: C E G B rising on supersaw, champagne corks on offbeats]\n[Bass: rolling rave under kick always]\n\n[TRAILER 10 to 12 seconds OBVIOUS NY]\n[Countdown ticks: 10 9 8 7 as dry clicks]\n[Snow wash]\n[Champagne pop]\n[Firework crack]\n[Sleigh bell shake]\n[Clock strikes twelve]\n[Silence hole]\n[Huge braam]\n[DETONATE into gated trance saw + rave kick together]\n\n[VOCAL: RAPPER ADLIBS]\n[Only after drop]\n[Hype grit close mic]\n[ONLY DJ tag + adlibs below]\n[NEVER glossy neural singer, NEVER USSR crooner]\n[NEVER name any real artist or producer]\n[CRITICAL: sing ONLY the bare lines below, as written]\n[SIGNATURE SPICE: countdown ticks + champagne pop + firework crack, all three used]\n\n[TRAILER OPEN]\n[tick 10]\n[tick 9]\n[tick 8]\n[tick 7]\n[champagne pop]\n[firework crack]\n[sleigh shake]\n[clock twelve]\n[silence]\n[BRAAM]\n[DETONATE]\n\n[DROP A full three way mix]\n[rave kick + rolling bass + EDM sidechain]\n[MAIN gated trance saw B A G F sharp E]\n[bell tree D F sharp A C answers]\n[sleigh bells as hats]\n[countdown tick accents]\n[champagne pop accents]\n\n[DJ tag]\nDJ Зууббастик\n\n[no singing stretch]\n\n[ADLIB HIT 1]\nYeah\nAyy ayy\nSkrrt\nWoah\n\n[firework crack]\n\n[DROP B Peak 2]\n[trance snare lift 1 bar]\n[new hook C E G B]\n[champagne corks on offbeats]\n[wider EDM smash]\n[rave kick heavier]\n[Do not only repeat Drop A saw line]\n\n[ADLIB HIT 2]\nLets go\nUh huh\nPull up\nBrr okay\n\n[countdown tick]\n[champagne pop]\n\n[OUTRO]\n[firework ghost]\n[one clock tick]\n[two hard kicks]\n[hard cut]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "Yeah",
+      "Ayy ayy",
+      "Skrrt",
+      "Woah",
+      "Lets go",
+      "Uh huh",
+      "Pull up",
+      "Brr okay"
+    ],
+    "id": "midnight-peppermint",
+    "title": "Midnight Peppermint",
+    "description": "NY midnight EDM rave hard trance cross, countdown champagne fireworks.",
+    "durationSec": 263,
+    "src": "tracks/midnight-peppermint.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 150,
+    "tags": [
+      "edm",
+      "rave",
+      "new year",
+      "150 bpm",
+      "neon",
+      "club"
+    ],
+    "cover": "covers/neon-crystal.svg",
+    "style": "152 BPM modern neon New Year club EDM rave. 110 to 140 seconds. ZERO lyrical. Neon midnight club December 31, NOT grandma bayan folk. Forbidden accordion, bayan, folk reed, chanson, village wedding. NY: shutter flash, champagne cork kick layer, rooftop firework whoosh. Groove pumps hard: four on the floor, deep sidechain, rolling bass, offbeat claps. NEW drop: vocal formant lead plays E G B D C syncopated modern, never folk. Peak 2: reverse snare into wide supersaw A C E G F sharp still swinging. Cold open 2 bars flash then PUMP. Rapper adlibs. Spice: shutter flash + firework whoosh. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no gospel, no western, no ballad, no cute carol, no parade anthem, no real artist names, no meow, no skull hammer without swing.",
+    "prompt": "[Type: neon New Year EDM rave pump, new drop identity]\n[Tempo: 152 BPM]\n[Duration: 110 to 140 seconds]\n[Quality: studio, pristine, high fidelity, expensive club master]\n[Mix: loud groovy modern club, full bandwidth]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n\n[NEW YEAR NEON CLUB]\n[Modern nightclub December 31]\n[Shutter flash, champagne cork as kick layer, rooftop firework whoosh]\n[FORBIDDEN: bayan, accordion, folk reed, grandma party, village wedding, chanson]\n[FORBIDDEN: parade anthem, patriotic march]\n[If it sounds folk or bayan, FAIL]\n\n[PUMP FIRST]\n[Deep sidechain breathing]\n[Rolling bass]\n[Four on the floor]\n[Body must move]\n[FORBIDDEN: skull only hammer with no swing]\n\n[AVOID OLD DROP MOTIFS]\n[Do not use crystal lead C E G B A]\n[Do not use supersaw F A C E D]\n[Do not use hoover chromatic main drop]\n[Use only motifs below]\n\n[NEW NOTES]\n[Drop lead: vocal formant synth E G B D C, syncopated, modern club]\n[Bass: D A E G rolling under sidechain]\n[Peak 2: wide supersaw A C E G F sharp short punches]\n[Keep EDM + rave: open hats, offbeat claps, festival sidechain]\n\n[FORM]\n[2 bars: shutter flash + kick]\n[PUMP DROP full]\n[8 bar ride keep groove]\n[Peak 2 reverse snare then new supersaw]\n[Hard cut]\n\n[VOCAL]\n[DJ tag on drop]\n[Rapper adlibs on pump]\n[Hype grit close mic]\n[NEVER glossy neural singer, NEVER USSR crooner]\n[NEVER name any real artist or producer]\n[CRITICAL: sing ONLY the bare lines below, as written]\n[SIGNATURE SPICE: shutter flash + firework whoosh]\n\n[TEASE 2 bars]\n[shutter flash]\n[kick]\n\n[PUMP DROP]\n[sidechain full]\n[bass D A E G]\n[formant lead E G B D C]\n[claps]\n[hats]\n[cork kick layer]\n[firework whoosh spice]\n\n[DJ tag]\nDJ Зууббастик\n\n[DROP keep pumping]\n[no singing stretch]\n\n[ADLIB HIT]\nYeah\nAyy ayy\nSkrrt\nWoah\n\n[8 bar ride]\n\n[PEAK 2]\n[reverse snare]\n[supersaw A C E G F sharp]\n[wider]\n[extra sub]\n[keep swing]\n[shutter flash]\n\n[ADLIB HIT 2]\nLets go\nUh huh\nPull up\nBrr okay\n\n[OUTRO]\n[firework whoosh]\n[two kicks]\n[hard cut]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "Yeah",
+      "Ayy ayy",
+      "Skrrt",
+      "Woah",
+      "Lets go",
+      "Uh huh",
+      "Pull up",
+      "Brr okay"
+    ],
+    "id": "neon-crystal",
+    "title": "Neon Crystal",
+    "description": "Modern neon NY club EDM rave pump, crystal lead, champagne laser.",
+    "durationSec": 208,
+    "src": "tracks/neon-crystal.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 150,
+    "tags": [
+      "edm",
+      "rave",
+      "new year",
+      "150 bpm",
+      "neon",
+      "club"
+    ],
+    "cover": "covers/neon-crystal.svg",
+    "style": "152 BPM modern neon New Year club EDM rave. 110 to 140 seconds. ZERO lyrical. Neon midnight club December 31, NOT grandma bayan folk. Forbidden accordion, bayan, folk reed, chanson, village wedding. NY: shutter flash, champagne cork kick layer, rooftop firework whoosh. Groove pumps hard: four on the floor, deep sidechain, rolling bass, offbeat claps. NEW drop: vocal formant lead plays E G B D C syncopated modern, never folk. Peak 2: reverse snare into wide supersaw A C E G F sharp still swinging. Cold open 2 bars flash then PUMP. Rapper adlibs. Spice: shutter flash + firework whoosh. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no gospel, no western, no ballad, no cute carol, no parade anthem, no real artist names, no meow, no skull hammer without swing.",
+    "prompt": "[Type: neon New Year EDM rave pump, new drop identity]\n[Tempo: 152 BPM]\n[Duration: 110 to 140 seconds]\n[Quality: studio, pristine, high fidelity, expensive club master]\n[Mix: loud groovy modern club, full bandwidth]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n\n[NEW YEAR NEON CLUB]\n[Modern nightclub December 31]\n[Shutter flash, champagne cork as kick layer, rooftop firework whoosh]\n[FORBIDDEN: bayan, accordion, folk reed, grandma party, village wedding, chanson]\n[FORBIDDEN: parade anthem, patriotic march]\n[If it sounds folk or bayan, FAIL]\n\n[PUMP FIRST]\n[Deep sidechain breathing]\n[Rolling bass]\n[Four on the floor]\n[Body must move]\n[FORBIDDEN: skull only hammer with no swing]\n\n[AVOID OLD DROP MOTIFS]\n[Do not use crystal lead C E G B A]\n[Do not use supersaw F A C E D]\n[Do not use hoover chromatic main drop]\n[Use only motifs below]\n\n[NEW NOTES]\n[Drop lead: vocal formant synth E G B D C, syncopated, modern club]\n[Bass: D A E G rolling under sidechain]\n[Peak 2: wide supersaw A C E G F sharp short punches]\n[Keep EDM + rave: open hats, offbeat claps, festival sidechain]\n\n[FORM]\n[2 bars: shutter flash + kick]\n[PUMP DROP full]\n[8 bar ride keep groove]\n[Peak 2 reverse snare then new supersaw]\n[Hard cut]\n\n[VOCAL]\n[DJ tag on drop]\n[Rapper adlibs on pump]\n[Hype grit close mic]\n[NEVER glossy neural singer, NEVER USSR crooner]\n[NEVER name any real artist or producer]\n[CRITICAL: sing ONLY the bare lines below, as written]\n[SIGNATURE SPICE: shutter flash + firework whoosh]\n\n[TEASE 2 bars]\n[shutter flash]\n[kick]\n\n[PUMP DROP]\n[sidechain full]\n[bass D A E G]\n[formant lead E G B D C]\n[claps]\n[hats]\n[cork kick layer]\n[firework whoosh spice]\n\n[DJ tag]\nDJ Зууббастик\n\n[DROP keep pumping]\n[no singing stretch]\n\n[ADLIB HIT]\nYeah\nAyy ayy\nSkrrt\nWoah\n\n[8 bar ride]\n\n[PEAK 2]\n[reverse snare]\n[supersaw A C E G F sharp]\n[wider]\n[extra sub]\n[keep swing]\n[shutter flash]\n\n[ADLIB HIT 2]\nLets go\nUh huh\nPull up\nBrr okay\n\n[OUTRO]\n[firework whoosh]\n[two kicks]\n[hard cut]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "Yeah",
+      "Ayy ayy",
+      "Skrrt",
+      "Woah",
+      "Lets go",
+      "Uh huh",
+      "Pull up",
+      "Brr okay"
+    ],
+    "id": "neon-crystal-v2",
+    "title": "Neon Crystal (v2)",
+    "description": "Modern neon NY club EDM rave pump (v2).",
+    "durationSec": 206,
+    "src": "tracks/neon-crystal-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 136,
+    "tags": [
+      "edm",
+      "rave",
+      "techno",
+      "new year",
+      "136 bpm",
+      "club"
+    ],
+    "cover": "covers/peak-stabs.svg",
+    "style": "138 BPM New Year club freak: EDM + rave + techno with WOW moments. 110 to 140 seconds. ZERO lyrical. Not ordinary loop music. Hook is pitched champagne corks as tonal melody C E G then A, weird and memorable. Techno drive under: hypnotic kick, offbeat hats, rolling bass. EDM sidechain huge. Signature trick: full mute for one beat then triple kick reentry, then 2 bars EVERYTHING REVERSED, then forward smash harder. Peak 2 left ear plays B D F sharp while right ear plays A C E, then both unite. NY neon obvious. Forbidden bayan folk, forbidden plain F sharp C F stab loop as only idea. Rapper adlibs. Spice: pitched cork melody + mute fakeout. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no gospel, no western, no ballad, no cute carol, no parade, no real artist names, no meow.",
+    "prompt": "[Type: New Year EDM rave techno with wow tricks]\n[Tempo: 138 BPM]\n[Duration: 110 to 140 seconds]\n[Quality: studio, pristine, high fidelity, expensive club master]\n[Mix: loud clear stereo tricks, full bandwidth]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n\n[CRITICAL: NOT ORDINARY]\n[Must have memorable wow moments people notice first listen]\n[REQUIRED trick 1: pitched champagne corks as tonal melody]\n[REQUIRED trick 2: full mute one beat then triple kick reentry]\n[REQUIRED trick 3: two bars full reverse then forward smash]\n[REQUIRED trick 4: Peak 2 split stereo different notes then unite]\n[If it is a plain techno loop with no tricks, FAIL]\n\n[EDM + RAVE + TECHNO]\n[Techno: hypnotic kick, offbeat open hats, rolling bass]\n[EDM: deep sidechain pump, clap walls on peaks]\n[Rave: acid flick under the roll]\n[All audible, groove must pump]\n\n[NEW YEAR]\n[Pitched corks, firework bloom, laser zap]\n[Modern neon midnight club]\n[FORBIDDEN: bayan, accordion, folk, grandma party, parade anthem]\n\n[KILL ORDINARY MOTIFS]\n[Do not use only F sharp C F techno stabs as the whole song]\n[Do not use piano Dm walk]\n[Do not use ascending 5 note arpeggio climbs]\n[Use the cork melody and stereo split below]\n\n[NEW NOTES]\n[Cork melody pitched: C E G then A, short pops in rhythm]\n[Bass roll: G D A E]\n[Acid flick: B A G]\n[Peak 2 LEFT: B D F sharp]\n[Peak 2 RIGHT: A C E]\n[After unite: both play G B D together loud]\n\n[FORM]\n[0:00 cork melody + techno pump already]\n[Fakeout mute one beat + triple kick]\n[Keep pumping]\n[2 bars FULL REVERSE]\n[Forward smash bigger]\n[Peak 2 stereo split then unite]\n[Hard cut]\n\n[VOCAL]\n[DJ tag after first triple kick reentry]\n[Rapper adlibs after reverse smash]\n[Hype grit close mic]\n[NEVER glossy neural singer, NEVER USSR crooner]\n[NEVER name any real artist or producer]\n[CRITICAL: sing ONLY the bare lines below, as written]\n[SIGNATURE SPICE: pitched cork melody + mute fakeout]\n\n[0:00]\n[techno kick]\n[hats offbeat]\n[bass G D A E]\n[cork melody C E G A]\n[laser zap]\n[acid B A G]\n\n[FAKEOUT]\n[FULL MUTE one beat]\n[triple kick reentry]\n[sidechain huge]\n\n[DJ tag]\nDJ Зууббастик\n\n[keep pumping]\n[firework bloom]\n[no singing stretch]\n\n[REVERSE 2 bars]\n[entire groove reversed]\n[then FORWARD smash harder]\n[clap walls]\n\n[ADLIB HIT]\nYeah\nAyy ayy\nSkrrt\nWoah\nLets go\n\n[PEAK 2]\n[LEFT B D F sharp]\n[RIGHT A C E]\n[then UNITE G B D]\n[extra sub]\n[keep swing]\n\n[ADLIB HIT 2]\nUh huh\nPull up\nBrr okay\n\n[OUTRO]\n[one cork C]\n[mute flick]\n[two kicks]\n[hard cut]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "Yeah",
+      "Ayy ayy",
+      "Skrrt",
+      "Woah",
+      "Lets go",
+      "Uh huh",
+      "Pull up",
+      "Brr okay"
+    ],
+    "id": "peak-stabs",
+    "title": "Peak Stabs",
+    "description": "NY EDM rave peak techno hybrid, techno stabs into EDM supersaw peaks.",
+    "durationSec": 263,
+    "src": "tracks/peak-stabs.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 138,
+    "tags": [
+      "edm",
+      "rave",
+      "techno",
+      "new year",
+      "138 bpm",
+      "club"
+    ],
+    "cover": "covers/cork-split.svg",
+    "style": "122 BPM New Year afterparty into 155 BPM EDM rave explosion. 110 to 140 seconds. ZERO lyrical. TOTAL sonic reset from previous: NO pitched corks, NO mute fakeout, NO reverse bars, NO stereo split leads, NO laser zap, NO techno F sharp stabs, NO champagne fizz loop. NEW world: start as dusty garage shuffle with rubber 808 tones and brushed hats, NY spice is soda can crack and camera motor burst. Then tempo JUMP to 155 and the floor becomes fat festival EDM rave: four on the floor, huge sidechain, rolling bass, vocoder chord stabs B flat D F A. Peak melody is a single note glissando siren from high C down to E, ugly and fun. Pump the body. Forbidden bayan folk. Rapper adlibs only after the tempo jump. Spice: soda can crack + camera motor. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no gospel, no western, no ballad, no cute carol, no parade, no real artist names, no meow.",
+    "prompt": "[Type: New Year garage shuffle into 155 EDM rave, total sonic reset]\n[Tempo: start 122 BPM then JUMP to 155 BPM]\n[Duration: 110 to 140 seconds]\n[Quality: studio, pristine, high fidelity, expensive club master]\n[Mix: dusty then huge festival, full bandwidth]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n\n[TOTAL BAN FROM PREVIOUS SONIC WORLD]\n[NO pitched champagne cork melody]\n[NO full mute one beat triple kick fakeout]\n[NO two bars full reverse]\n[NO left right different note split]\n[NO laser zap]\n[NO champagne fizz as main spice]\n[NO dry techno stabs F sharp C F]\n[NO acid line B A G as before]\n[NO vinyl scratch flick main identity]\n[If any of those return, FAIL]\n\n[NEW WORLD SECTION A 122 BPM]\n[Dusty garage shuffle groove]\n[Skipping kick feel]\n[Brushed hats]\n[Rubber 808 tonal hits on G and D only]\n[Soda can crack percussion]\n[Camera motor burst]\n[About 20 to 30 seconds]\n[NY afterparty vibe, modern, not grandma]\n[FORBIDDEN: bayan, accordion, folk]\n\n[TEMPO JUMP]\n[Hard cut into 155 BPM]\n[No slow transition]\n[IMMEDIATE festival EDM rave body]\n\n[NEW WORLD SECTION B 155 BPM]\n[Four on the floor chest kick]\n[Huge EDM sidechain]\n[Rolling rave bass on E B A F]\n[Vocoder chord stabs B flat D F A, short and modern]\n[Open rave hats]\n[Clap stacks]\n[Must pump and feel like EDM rave]\n[Peak: single note siren glissando high C down to E, rude]\n[Camera motor burst accents]\n\n[FORM]\n[A garage 122]\n[hard JUMP]\n[B EDM rave 155]\n[Peak siren gliss]\n[Hard cut]\n[No dread trailer]\n[No cork reverse stereo bag of tricks]\n\n[VOCAL]\n[DJ tag right after tempo jump]\n[Rapper adlibs in 155 section]\n[Hype grit close mic]\n[NEVER glossy neural singer, NEVER USSR crooner]\n[NEVER name any real artist or producer]\n[CRITICAL: sing ONLY the bare lines below, as written]\n[SIGNATURE SPICE: soda can crack + camera motor burst]\n\n[SECTION A 122]\n[shuffle kick]\n[brushed hats]\n[808 G D]\n[soda can crack]\n[camera motor]\n[no singing]\n\n[HARD JUMP to 155]\n[kick wall]\n[sidechain]\n[bass E B A F]\n[vocoder B flat D F A]\n\n[DJ tag]\nDJ Зууббастик\n\n[155 PUMP]\n[no singing stretch]\n[soda can crack accents]\n\n[ADLIB HIT]\nYeah\nAyy ayy\nSkrrt\nWoah\n\n[PEAK]\n[siren gliss high C down to E]\n[extra sub]\n[clap walls]\n[camera motor]\n\n[ADLIB HIT 2]\nLets go\nUh huh\nPull up\nBrr okay\n\n[OUTRO]\n[one vocoder stab]\n[soda crack]\n[two kicks]\n[hard cut]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "Yeah",
+      "Ayy ayy",
+      "Skrrt",
+      "Woah",
+      "Lets go",
+      "Uh huh",
+      "Pull up",
+      "Brr okay"
+    ],
+    "id": "cork-split",
+    "title": "Cork Split",
+    "description": "NY EDM rave techno: pitched corks, mute fakeout, reverse, stereo split.",
+    "durationSec": 222,
+    "src": "tracks/cork-split.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "bpm": 138,
+    "tags": [
+      "edm",
+      "rave",
+      "techno",
+      "new year",
+      "138 bpm",
+      "club"
+    ],
+    "cover": "covers/cork-split.svg",
+    "style": "122 BPM New Year afterparty into 155 BPM EDM rave explosion. 110 to 140 seconds. ZERO lyrical. TOTAL sonic reset from previous: NO pitched corks, NO mute fakeout, NO reverse bars, NO stereo split leads, NO laser zap, NO techno F sharp stabs, NO champagne fizz loop. NEW world: start as dusty garage shuffle with rubber 808 tones and brushed hats, NY spice is soda can crack and camera motor burst. Then tempo JUMP to 155 and the floor becomes fat festival EDM rave: four on the floor, huge sidechain, rolling bass, vocoder chord stabs B flat D F A. Peak melody is a single note glissando siren from high C down to E, ugly and fun. Pump the body. Forbidden bayan folk. Rapper adlibs only after the tempo jump. Spice: soda can crack + camera motor. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No soft pop, no gospel, no western, no ballad, no cute carol, no parade, no real artist names, no meow.",
+    "prompt": "[Type: New Year garage shuffle into 155 EDM rave, total sonic reset]\n[Tempo: start 122 BPM then JUMP to 155 BPM]\n[Duration: 110 to 140 seconds]\n[Quality: studio, pristine, high fidelity, expensive club master]\n[Mix: dusty then huge festival, full bandwidth]\n[Avoid noise: no hiss, no mud, no artifacts, no lo fi dirt, no clipping]\n\n[TOTAL BAN FROM PREVIOUS SONIC WORLD]\n[NO pitched champagne cork melody]\n[NO full mute one beat triple kick fakeout]\n[NO two bars full reverse]\n[NO left right different note split]\n[NO laser zap]\n[NO champagne fizz as main spice]\n[NO dry techno stabs F sharp C F]\n[NO acid line B A G as before]\n[NO vinyl scratch flick main identity]\n[If any of those return, FAIL]\n\n[NEW WORLD SECTION A 122 BPM]\n[Dusty garage shuffle groove]\n[Skipping kick feel]\n[Brushed hats]\n[Rubber 808 tonal hits on G and D only]\n[Soda can crack percussion]\n[Camera motor burst]\n[About 20 to 30 seconds]\n[NY afterparty vibe, modern, not grandma]\n[FORBIDDEN: bayan, accordion, folk]\n\n[TEMPO JUMP]\n[Hard cut into 155 BPM]\n[No slow transition]\n[IMMEDIATE festival EDM rave body]\n\n[NEW WORLD SECTION B 155 BPM]\n[Four on the floor chest kick]\n[Huge EDM sidechain]\n[Rolling rave bass on E B A F]\n[Vocoder chord stabs B flat D F A, short and modern]\n[Open rave hats]\n[Clap stacks]\n[Must pump and feel like EDM rave]\n[Peak: single note siren glissando high C down to E, rude]\n[Camera motor burst accents]\n\n[FORM]\n[A garage 122]\n[hard JUMP]\n[B EDM rave 155]\n[Peak siren gliss]\n[Hard cut]\n[No dread trailer]\n[No cork reverse stereo bag of tricks]\n\n[VOCAL]\n[DJ tag right after tempo jump]\n[Rapper adlibs in 155 section]\n[Hype grit close mic]\n[NEVER glossy neural singer, NEVER USSR crooner]\n[NEVER name any real artist or producer]\n[CRITICAL: sing ONLY the bare lines below, as written]\n[SIGNATURE SPICE: soda can crack + camera motor burst]\n\n[SECTION A 122]\n[shuffle kick]\n[brushed hats]\n[808 G D]\n[soda can crack]\n[camera motor]\n[no singing]\n\n[HARD JUMP to 155]\n[kick wall]\n[sidechain]\n[bass E B A F]\n[vocoder B flat D F A]\n\n[DJ tag]\nDJ Зууббастик\n\n[155 PUMP]\n[no singing stretch]\n[soda can crack accents]\n\n[ADLIB HIT]\nYeah\nAyy ayy\nSkrrt\nWoah\n\n[PEAK]\n[siren gliss high C down to E]\n[extra sub]\n[clap walls]\n[camera motor]\n\n[ADLIB HIT 2]\nLets go\nUh huh\nPull up\nBrr okay\n\n[OUTRO]\n[one vocoder stab]\n[soda crack]\n[two kicks]\n[hard cut]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "Yeah",
+      "Ayy ayy",
+      "Skrrt",
+      "Woah",
+      "Lets go",
+      "Uh huh",
+      "Pull up",
+      "Brr okay"
+    ],
+    "id": "cork-split-v2",
+    "title": "Cork Split (v2)",
+    "description": "NY EDM rave techno cork split tricks (v2).",
+    "durationSec": 232,
+    "src": "tracks/cork-split-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Bass house bounce with crow calls, dark violin stabs, syncopated groove.",
+    "durationSec": 222,
+    "bpm": 126,
+    "tags": [
+      "bass house",
+      "edm",
+      "crow",
+      "violin",
+      "126 bpm",
+      "club"
+    ],
+    "cover": "covers/crow-bounce.svg",
+    "style": "The track must have a noticeable bass groove and rhythmic bounce. Do not make it sound like hard techno, industrial techno or a kick only track. The bassline must carry the rhythm. Use syncopation, swing, offbeat bass notes, fills and clear drop to breakdown contrast.",
+    "prompt": "[Intro]\n[One loud, clear crow call]\n[Second crow call, closer and more aggressive]\n[Short dark violin stab]\n[Male shouted DJ tag]\nДиджей Зууббастик\n\n[Immediate Bass House Drop]\n[Groovy syncopated bassline]\n[Deep bouncing sub bass]\n[Catchy EDM synth hook]\n[Audible crow calls answering the bass rhythm]\n[Short violin stabs between the beats]\n\n[Breakdown]\n[Remove the kick]\n[Leave a filtered bass pulse, distant crow calls and tense violin]\n[Build suspense with rising noise and fast snare rolls]\n\n[Build Up]\n[The bass returns gradually]\n[More crow calls]\n[Violin riser]\n[Short vocal chop]\n[Explosive transition]\n\n[Second Drop]\n[Heavier bouncing bass groove]\n[Wide EDM lead synth]\n[Syncopated drums and strong sidechain pumping]\n[Prominent crow calls as rhythmic fills]\n[Dark violin accents]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Final Drop]\n[Biggest bass house drop]\n[Catchy repeating synth hook]\n[Deep groovy bass]\n[Crow calls clearly audible before every fourth bar]\n[Hard final impact]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "crow-bounce",
+    "title": "Crow Bounce",
+    "src": "tracks/crow-bounce.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Melodic EDM with piano, violin, euphoric supersaw and crow calls.",
+    "durationSec": 145,
+    "bpm": 128,
+    "tags": [
+      "melodic edm",
+      "edm",
+      "crow",
+      "violin",
+      "piano",
+      "128 bpm"
+    ],
+    "cover": "covers/crow-melody.svg",
+    "style": "Clean mix with controlled dynamics. Keep the kick and bass separate from the synths. Use moderate loudness, limited distortion and no brickwall overcompression. The arrangement must breathe, with clear pauses and contrast between sections. Melody and harmony are more important than raw heaviness.",
+    "prompt": "[Intro]\n[One clear crow call in the distance]\n[Soft piano chords and atmospheric pad]\n[Short clean violin phrase]\n[The main four note synth melody slowly appears]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Melodic EDM Drop]\n[Bright repeating synth hook]\n[Wide euphoric supersaw chords]\n[Clean sidechained bass and controlled punchy kick]\n[The melody must be the main focus]\n[One short crow call at the end of every eight bars]\n\n[Breakdown]\n[Remove the kick and heavy bass]\n[Keep piano chords, soft pad and the main melody played quietly]\n[Subtle violin harmony]\n[One distant crow call]\n[Emotional and spacious atmosphere]\n\n[Build Up]\n[Bring back the pluck melody]\n[Add snare roll, rising synth and violin lift]\n[Increase energy gradually without distortion]\n[Short silence before the drop]\n\n[Second Melodic Drop]\n[Full euphoric synth melody]\n[Stronger clean bass and punchy drums]\n[Wide layered chords]\n[Short crow call before the main hook]\n[Catchy, emotional and highly danceable]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Final Drop]\n[Biggest but cleanest drop]\n[Main ascending four note melody fully developed]\n[Bright supersaw lead, warm chords and powerful controlled bass]\n[One dramatic violin accent]\n[End with the melody echoing out]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "crow-melody",
+    "title": "Crow Melody",
+    "src": "tracks/crow-melody.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Instrumental NY rave club: chopped sleigh bells, hoover, fireworks, dancefloor bass.",
+    "durationSec": 160,
+    "bpm": 140,
+    "tags": [
+      "edm",
+      "rave",
+      "new year",
+      "hoover",
+      "140 bpm",
+      "club"
+    ],
+    "cover": "covers/sleigh-rave.svg",
+    "style": "This is an instrumental rave club track, not a Christmas song. Holiday sounds must be used as chopped rhythmic samples inside an aggressive EDM arrangement. No verses, no chorus, no sung melody, no sentimental harmony, no acoustic instruments and no soft festive atmosphere. Prioritize bass groove, rave synth movement, club drums and dancefloor impact.",
+    "prompt": "[Instrumental Intro]\n[Short chopped sleigh bells]\n[Snow sparkle FX]\n[Dark rave riser]\n[Club crowd tension]\n\n[DJ Shout]\nДиджей Зууббастик!\n\n[Immediate Rave Drop]\n[Driving bass groove]\n[Hard clean kick]\n[Sharp rave stabs]\n[Hoover synth]\n[Rhythmic jingle bell chops]\n[Firework impact]\n\n[Short Breakdown]\n[Filtered bass]\n[Chopped bells]\n[Distant crowd noise]\n[Fast snare roll]\n[Rapid riser]\n[No singing]\n\n[Build Up]\n[Increasing rave stabs]\n[Reindeer bell rhythm]\n[Pitch riser]\n[Short silence before the drop]\n\n[Main EDM Rave Drop]\n[Maximum club energy]\n[Heavy rolling bassline]\n[Bright supersaw hook]\n[Aggressive hoover synth]\n[Festival rave stabs]\n[Firework impacts]\n[No vocals except short DJ shout]\n\n[DJ Shout]\nДиджей Зууббастик!\n\n[Final Rave Drop]\n[Biggest dancefloor drop]\n[Driving bass, rave synths and chopped sleigh bells]\n[Fast energetic fills]\n[Hard final impact]",
+    "lyrics": [
+      "Диджей Зууббастик!"
+    ],
+    "id": "sleigh-rave",
+    "title": "Sleigh Rave",
+    "src": "tracks/sleigh-rave.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Instrumental NY rave club: chopped sleigh bells, hoover, fireworks, dancefloor bass.",
+    "durationSec": 167,
+    "bpm": 140,
+    "tags": [
+      "edm",
+      "rave",
+      "new year",
+      "hoover",
+      "140 bpm",
+      "club"
+    ],
+    "cover": "covers/sleigh-rave.svg",
+    "style": "This is an instrumental rave club track, not a Christmas song. Holiday sounds must be used as chopped rhythmic samples inside an aggressive EDM arrangement. No verses, no chorus, no sung melody, no sentimental harmony, no acoustic instruments and no soft festive atmosphere. Prioritize bass groove, rave synth movement, club drums and dancefloor impact.",
+    "prompt": "[Instrumental Intro]\n[Short chopped sleigh bells]\n[Snow sparkle FX]\n[Dark rave riser]\n[Club crowd tension]\n\n[DJ Shout]\nДиджей Зууббастик!\n\n[Immediate Rave Drop]\n[Driving bass groove]\n[Hard clean kick]\n[Sharp rave stabs]\n[Hoover synth]\n[Rhythmic jingle bell chops]\n[Firework impact]\n\n[Short Breakdown]\n[Filtered bass]\n[Chopped bells]\n[Distant crowd noise]\n[Fast snare roll]\n[Rapid riser]\n[No singing]\n\n[Build Up]\n[Increasing rave stabs]\n[Reindeer bell rhythm]\n[Pitch riser]\n[Short silence before the drop]\n\n[Main EDM Rave Drop]\n[Maximum club energy]\n[Heavy rolling bassline]\n[Bright supersaw hook]\n[Aggressive hoover synth]\n[Festival rave stabs]\n[Firework impacts]\n[No vocals except short DJ shout]\n\n[DJ Shout]\nДиджей Зууббастик!\n\n[Final Rave Drop]\n[Biggest dancefloor drop]\n[Driving bass, rave synths and chopped sleigh bells]\n[Fast energetic fills]\n[Hard final impact]",
+    "lyrics": [
+      "Диджей Зууббастик!"
+    ],
+    "id": "sleigh-rave-v2",
+    "title": "Sleigh Rave (v2)",
+    "src": "tracks/sleigh-rave-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Adult midnight club rave: dark bass groove, hypnotic stabs, serious countdown.",
+    "durationSec": 197,
+    "bpm": 128,
+    "tags": [
+      "edm",
+      "rave",
+      "club",
+      "midnight",
+      "new year",
+      "128 bpm"
+    ],
+    "cover": "covers/midnight-club.svg",
+    "style": "Absolutely no childish festive feeling. No Christmas bells, no sleigh bells, no happy holiday melody, no music box sounds, no playful synths, no singalong chorus, no cheerful crowd chants, no family party atmosphere. This is an adult midnight club rave, dark, stylish, hypnotic, powerful and expensive sounding. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping.",
+    "prompt": "[Dark Midnight Intro]\n[Low clock pulse]\n[Cold city ambience]\n[Metallic impact]\n[Deep filtered bass]\n[No melody, no singing]\n\n[DJ Tag]\nДиджей Зууббастик\n\n[Immediate Club Drop]\n[Groovy rolling bassline]\n[Syncopated EDM bass]\n[Tight punchy kick]\n[Dark rave stabs]\n[Metallic synth pulses]\n[Controlled distorted lead]\n[Distant fireworks, subtle and cinematic]\n\n[Breakdown]\n[Kick disappears]\n[Filtered bass and cold atmosphere]\n[Low clock pulse]\n[Short serious countdown]\nТри...\nДва...\nОдин...\n\n[Build Up]\n[Dark snare roll]\n[Rising bass tension]\n[Metallic impacts]\n[Increasing club energy]\n[Short silence before the drop]\n\n[Main Rave Drop]\n[Full rolling bass groove]\n[Heavy but clean drums]\n[Hypnotic dark synth hook]\n[Sharp rave stabs]\n[Wide EDM lead]\n[Distant fireworks at the drop]\n[No singing]\n\n[Final Drop]\n[Biggest and darkest club drop]\n[Moving bassline, powerful kick and wide rave synths]\n[Adult New Year Eve nightclub atmosphere]\n[Hard final impact]",
+    "lyrics": [
+      "Диджей Зууббастик",
+      "Три...",
+      "Два...",
+      "Один..."
+    ],
+    "id": "midnight-club",
+    "title": "Midnight Club",
+    "src": "tracks/midnight-club.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Adult midnight club rave: dark bass groove, hypnotic stabs, serious countdown.",
+    "durationSec": 188,
+    "bpm": 128,
+    "tags": [
+      "edm",
+      "rave",
+      "club",
+      "midnight",
+      "new year",
+      "128 bpm"
+    ],
+    "cover": "covers/midnight-club.svg",
+    "style": "Absolutely no childish festive feeling. No Christmas bells, no sleigh bells, no happy holiday melody, no music box sounds, no playful synths, no singalong chorus, no cheerful crowd chants, no family party atmosphere. This is an adult midnight club rave, dark, stylish, hypnotic, powerful and expensive sounding. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping.",
+    "prompt": "[Dark Midnight Intro]\n[Low clock pulse]\n[Cold city ambience]\n[Metallic impact]\n[Deep filtered bass]\n[No melody, no singing]\n\n[DJ Tag]\nДиджей Зууббастик\n\n[Immediate Club Drop]\n[Groovy rolling bassline]\n[Syncopated EDM bass]\n[Tight punchy kick]\n[Dark rave stabs]\n[Metallic synth pulses]\n[Controlled distorted lead]\n[Distant fireworks, subtle and cinematic]\n\n[Breakdown]\n[Kick disappears]\n[Filtered bass and cold atmosphere]\n[Low clock pulse]\n[Short serious countdown]\nТри...\nДва...\nОдин...\n\n[Build Up]\n[Dark snare roll]\n[Rising bass tension]\n[Metallic impacts]\n[Increasing club energy]\n[Short silence before the drop]\n\n[Main Rave Drop]\n[Full rolling bass groove]\n[Heavy but clean drums]\n[Hypnotic dark synth hook]\n[Sharp rave stabs]\n[Wide EDM lead]\n[Distant fireworks at the drop]\n[No singing]\n\n[Final Drop]\n[Biggest and darkest club drop]\n[Moving bassline, powerful kick and wide rave synths]\n[Adult New Year Eve nightclub atmosphere]\n[Hard final impact]",
+    "lyrics": [
+      "Диджей Зууббастик",
+      "Три...",
+      "Два...",
+      "Один..."
+    ],
+    "id": "midnight-club-v2",
+    "title": "Midnight Club (v2)",
+    "src": "tracks/midnight-club-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Sleek 2 a.m. electro rave: sliding bass, acid, countdown, distant fireworks.",
+    "durationSec": 175,
+    "bpm": 128,
+    "tags": [
+      "electro",
+      "edm",
+      "rave",
+      "midnight",
+      "acid",
+      "128 bpm"
+    ],
+    "cover": "covers/midnight-electro.svg",
+    "style": "Prioritize groove, bass movement and rhythmic tension over melody. The bassline must slide, syncopate and answer the drums. Keep the arrangement sleek and spacious, with short memorable hooks instead of long melodic passages. Make it feel like a sophisticated 2 a.m. club record, not a holiday anthem. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping.",
+    "prompt": "[Midnight Electro Intro]\n[Filtered electro bass groove]\n[Deep clock ticks]\n[Cold rooftop city ambience]\n[Short dark vocal chop]\n[Metallic impact]\n[No singing]\n\n[DJ Tag]\nДиджей Зууббастик\n\n[Immediate Electro Rave Drop]\n[Sliding syncopated bassline]\n[Tight punchy kick]\n[Shuffled hi-hats and crisp claps]\n[Acid synth movement]\n[Short metallic rave stabs]\n[Dark futuristic vocal chops]\n[Subtle distant fireworks]\n\n[Stripped Breakdown]\n[Remove the kick]\n[Keep only resonant acid bass and clock pulse]\n[Cold atmospheric noise]\n[Glass impact]\n[Minimal tension]\n\n[Countdown Build]\n[Low male spoken countdown, restrained and serious]\nТри...\nДва...\nОдин...\n\n[Main Drop]\n[Full rolling electro bass]\n[Wide futuristic synth hook]\n[Acid fills and metallic rave stabs]\n[Strong sidechain movement]\n[Sharp percussion]\n[Fireworks far in the background]\n[No vocals except short chops]\n\n[DJ Tag]\nДиджей Зууббастик\n\n[Final Drop]\n[Heavier bass and wider synths]\n[Luxury midnight club atmosphere]\n[Hypnotic electro groove]\n[Controlled distortion]\n[Massive sub impact and hard ending]",
+    "lyrics": [
+      "Диджей Зууббастик",
+      "Три...",
+      "Два...",
+      "Один..."
+    ],
+    "id": "midnight-electro",
+    "title": "Midnight Electro",
+    "src": "tracks/midnight-electro.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Sleek 2 a.m. electro rave: sliding bass, acid, countdown, distant fireworks.",
+    "durationSec": 173,
+    "bpm": 128,
+    "tags": [
+      "electro",
+      "edm",
+      "rave",
+      "midnight",
+      "acid",
+      "128 bpm"
+    ],
+    "cover": "covers/midnight-electro.svg",
+    "style": "Prioritize groove, bass movement and rhythmic tension over melody. The bassline must slide, syncopate and answer the drums. Keep the arrangement sleek and spacious, with short memorable hooks instead of long melodic passages. Make it feel like a sophisticated 2 a.m. club record, not a holiday anthem. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping.",
+    "prompt": "[Midnight Electro Intro]\n[Filtered electro bass groove]\n[Deep clock ticks]\n[Cold rooftop city ambience]\n[Short dark vocal chop]\n[Metallic impact]\n[No singing]\n\n[DJ Tag]\nДиджей Зууббастик\n\n[Immediate Electro Rave Drop]\n[Sliding syncopated bassline]\n[Tight punchy kick]\n[Shuffled hi-hats and crisp claps]\n[Acid synth movement]\n[Short metallic rave stabs]\n[Dark futuristic vocal chops]\n[Subtle distant fireworks]\n\n[Stripped Breakdown]\n[Remove the kick]\n[Keep only resonant acid bass and clock pulse]\n[Cold atmospheric noise]\n[Glass impact]\n[Minimal tension]\n\n[Countdown Build]\n[Low male spoken countdown, restrained and serious]\nТри...\nДва...\nОдин...\n\n[Main Drop]\n[Full rolling electro bass]\n[Wide futuristic synth hook]\n[Acid fills and metallic rave stabs]\n[Strong sidechain movement]\n[Sharp percussion]\n[Fireworks far in the background]\n[No vocals except short chops]\n\n[DJ Tag]\nДиджей Зууббастик\n\n[Final Drop]\n[Heavier bass and wider synths]\n[Luxury midnight club atmosphere]\n[Hypnotic electro groove]\n[Controlled distortion]\n[Massive sub impact and hard ending]",
+    "lyrics": [
+      "Диджей Зууббастик",
+      "Три...",
+      "Два...",
+      "Один..."
+    ],
+    "id": "midnight-electro-v2",
+    "title": "Midnight Electro (v2)",
+    "src": "tracks/midnight-electro-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Drop from 0:00: bass house groove, no intro, rhythmic synth stabs, distant fireworks.",
+    "durationSec": 64,
+    "bpm": 126,
+    "tags": [
+      "bass house",
+      "edm",
+      "rave",
+      "instant drop",
+      "126 bpm",
+      "club"
+    ],
+    "cover": "covers/zero-drop.svg",
+    "style": "The song must begin at maximum energy with the complete drop already active at 0:00. Do not create an intro, riser, atmospheric opening, piano opening, countdown or buildup before the first drop. No gradual arrangement: start with the finished club groove immediately. Use no prominent chord progression and no sentimental lead melody. The hook must be rhythmic, short, modern and percussive, built from bass movement and synth stabs rather than a singable tune. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping.",
+    "prompt": "[DROP FROM 0:00]\n[No intro]\n[No buildup]\n[Full kick, bass and groove immediately]\n[Modern EDM bass house drop]\n[Syncopated rolling bassline]\n[Clean sub bass]\n[Wide rhythmic synth hook]\n[Fast hi-hats]\n[Crisp claps]\n[Shuffled percussion]\n[Strong sidechain pumping]\n[Subtle distant fireworks]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[CONTINUOUS GROOVE]\n[Keep the main drop energy]\n[Groovy moving bass]\n[Short rave stabs]\n[Simple futuristic synth riff]\n[No sung melody]\n[No emotional chords]\n\n[VERY SHORT CUTDOWN]\n[Only a few beats]\n[Brief filtered bass pause]\n[No breakdown]\n[No buildup]\n[No countdown]\n\n[DROP RETURNS IMMEDIATELY]\n[Full drums return]\n[Heavier bass groove]\n[Wider clean EDM synth hook]\n[Fast percussion fills]\n[Controlled powerful mix]\n\n[FINAL DROP]\n[Maximum groove and club energy]\n[Clean punchy kick]\n[Moving bassline]\n[Modern EDM rave hook]\n[Distant firework impact]\n[Hard clean ending]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "zero-drop",
+    "title": "Zero Drop",
+    "src": "tracks/zero-drop.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "EDM rave from 0:00 with distorted sax, thunder, crow calls and glitch transitions.",
+    "durationSec": 215,
+    "bpm": 146,
+    "tags": [
+      "edm",
+      "rave",
+      "saxophone",
+      "thunder",
+      "crow",
+      "146 bpm"
+    ],
+    "cover": "covers/storm-sax.svg",
+    "style": "Full length 2:30 to 3:00 modern EDM rave club track, 146 BPM. Start with a complete high energy drop at 0:00: punchy kick, groovy rolling bassline, clean sub bass, fast hi-hats, crisp claps, strong sidechain and a wide modern EDM synth hook. Add a bold distorted saxophone riff and short brass stabs as the main character, cool and aggressive, not jazzy or retro. Use dark thunder, lightning cracks, raven and crow calls as recognizable cinematic sound effects in transitions, fills and before drops. Include creative DJ style transitions: thunder impacts, reversed effects, tape stops, glitch cuts, snare fills, bass sweeps and sudden one beat silences. Full EDM arrangement with an extended first drop, short breakdown, energetic build up, bigger second drop and final drop. Clean spacious mix, controlled distortion, powerful groove, clear kick bass separation. One short Russian DJ shout: Диджей Зууббастик. No verses, no pop chorus, no sad melody, no Christmas music, no slow intro. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping.",
+    "prompt": "[DROP FROM 0:00]\n[No intro and no gradual buildup]\n[Full modern EDM rave energy immediately]\n[Groovy rolling bassline]\n[Clean sub bass and punchy kick]\n[Fast hi-hats, crisp claps and shuffled percussion]\n[Wide supersaw synth hook]\n[Strong sidechain pumping]\n[Short aggressive saxophone riff]\n[Deep thunder impact at the end of the first phrase]\n\n[DJ SHOUT]\nДиджей Зууббастик\n\n[EXTENDED FIRST DROP]\n[Keep the full club groove]\n[Saxophone riff answers the main synth hook]\n[Short brass stabs between bass phrases]\n[Recognizable crow and raven calls used as rhythmic fills]\n[Do not reduce the energy]\n[Add small drum fills and bass variations]\n\n[TRANSITION 1]\n[Sudden one beat silence]\n[Reversed thunder]\n[Glitch cut]\n[Lightning crack]\n[Immediate bass return]\n\n[SHORT BREAKDOWN]\n[Remove the kick for only 4 to 8 bars]\n[Filtered bass pulse]\n[Distant storm and rain atmosphere]\n[One clear raven call]\n[Low saxophone note with delay]\n[Keep the mood intense, not sad]\n[No lyrics]\n\n[BUILD UP]\n[Fast snare roll]\n[Rising distorted saxophone pitch]\n[Thunder getting closer]\n[Rapid synth stabs]\n[Reverse cymbal]\n[Short silence before the drop]\n\n[SECOND EDM RAVE DROP]\n[Full kick and rolling bass return]\n[Heavier clean bass groove]\n[Wide supersaw lead]\n[Aggressive saxophone hook]\n[Sharp rave stabs]\n[Fast percussion fills]\n[Crow calls placed before major transitions]\n[Massive thunder and lightning impact]\n[Keep the mix clean and spacious]\n\n[TRANSITION 2]\n[Tape stop]\n[Low thunder rumble]\n[Glitch burst]\n[One isolated crow call]\n[Instant restart with full bass]\n\n[FINAL DROP]\n[Biggest and most energetic section]\n[Complete EDM and rave sound]\n[Moving bassline]\n[Powerful clean kick]\n[Wide synth hook]\n[Bold saxophone riff]\n[Brass stabs and rave effects]\n[Thunder impacts and distant fireworks]\n[Creative fills and sudden transitions]\n[Hard clean ending]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "storm-sax",
+    "title": "Storm Sax",
+    "src": "tracks/storm-sax.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "EDM rave from 0:00 with distorted sax, thunder, crow calls and glitch transitions.",
+    "durationSec": 204,
+    "bpm": 146,
+    "tags": [
+      "edm",
+      "rave",
+      "saxophone",
+      "thunder",
+      "crow",
+      "146 bpm"
+    ],
+    "cover": "covers/storm-sax.svg",
+    "style": "Full length 2:30 to 3:00 modern EDM rave club track, 146 BPM. Start with a complete high energy drop at 0:00: punchy kick, groovy rolling bassline, clean sub bass, fast hi-hats, crisp claps, strong sidechain and a wide modern EDM synth hook. Add a bold distorted saxophone riff and short brass stabs as the main character, cool and aggressive, not jazzy or retro. Use dark thunder, lightning cracks, raven and crow calls as recognizable cinematic sound effects in transitions, fills and before drops. Include creative DJ style transitions: thunder impacts, reversed effects, tape stops, glitch cuts, snare fills, bass sweeps and sudden one beat silences. Full EDM arrangement with an extended first drop, short breakdown, energetic build up, bigger second drop and final drop. Clean spacious mix, controlled distortion, powerful groove, clear kick bass separation. One short Russian DJ shout: Диджей Зууббастик. No verses, no pop chorus, no sad melody, no Christmas music, no slow intro. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping.",
+    "prompt": "[DROP FROM 0:00]\n[No intro and no gradual buildup]\n[Full modern EDM rave energy immediately]\n[Groovy rolling bassline]\n[Clean sub bass and punchy kick]\n[Fast hi-hats, crisp claps and shuffled percussion]\n[Wide supersaw synth hook]\n[Strong sidechain pumping]\n[Short aggressive saxophone riff]\n[Deep thunder impact at the end of the first phrase]\n\n[DJ SHOUT]\nДиджей Зууббастик\n\n[EXTENDED FIRST DROP]\n[Keep the full club groove]\n[Saxophone riff answers the main synth hook]\n[Short brass stabs between bass phrases]\n[Recognizable crow and raven calls used as rhythmic fills]\n[Do not reduce the energy]\n[Add small drum fills and bass variations]\n\n[TRANSITION 1]\n[Sudden one beat silence]\n[Reversed thunder]\n[Glitch cut]\n[Lightning crack]\n[Immediate bass return]\n\n[SHORT BREAKDOWN]\n[Remove the kick for only 4 to 8 bars]\n[Filtered bass pulse]\n[Distant storm and rain atmosphere]\n[One clear raven call]\n[Low saxophone note with delay]\n[Keep the mood intense, not sad]\n[No lyrics]\n\n[BUILD UP]\n[Fast snare roll]\n[Rising distorted saxophone pitch]\n[Thunder getting closer]\n[Rapid synth stabs]\n[Reverse cymbal]\n[Short silence before the drop]\n\n[SECOND EDM RAVE DROP]\n[Full kick and rolling bass return]\n[Heavier clean bass groove]\n[Wide supersaw lead]\n[Aggressive saxophone hook]\n[Sharp rave stabs]\n[Fast percussion fills]\n[Crow calls placed before major transitions]\n[Massive thunder and lightning impact]\n[Keep the mix clean and spacious]\n\n[TRANSITION 2]\n[Tape stop]\n[Low thunder rumble]\n[Glitch burst]\n[One isolated crow call]\n[Instant restart with full bass]\n\n[FINAL DROP]\n[Biggest and most energetic section]\n[Complete EDM and rave sound]\n[Moving bassline]\n[Powerful clean kick]\n[Wide synth hook]\n[Bold saxophone riff]\n[Brass stabs and rave effects]\n[Thunder impacts and distant fireworks]\n[Creative fills and sudden transitions]\n[Hard clean ending]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "storm-sax-v2",
+    "title": "Storm Sax (v2)",
+    "src": "tracks/storm-sax-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Instant 150 BPM EDM rave with loud dry crow and raven calls in the foreground.",
+    "durationSec": 178,
+    "bpm": 150,
+    "tags": [
+      "edm",
+      "rave",
+      "crow",
+      "raven",
+      "150 bpm",
+      "instant drop"
+    ],
+    "cover": "covers/crow-rave.svg",
+    "style": "Instant drop EDM rave, 150 BPM, modern, aggressive and clean. Start at 0:00 with full kick, groovy rolling bass, fast drums and a catchy rhythmic synth hook. Use strong sidechain, clean sub bass, bright rave stabs, hoover synths and energetic fills. Modern EDM drop, not techno, pop or slow house. The hook is a short futuristic synth riff, not a sad melody. Add LOUD, CLEAR, REAL crow and raven calls as foreground samples: one isolated call before the drop, another in the transition, and several recognizable calls in the breakdown. Keep the calls dry, close, unmistakable and louder than the ambience. Add short thunder cracks and storm impacts only in transitions. Full 2:30 to 3:00 arrangement: instant first drop, extended groove, short breakdown, fast build, bigger final drop. Clean spacious mix, controlled distortion. No trumpet, saxophone, brass, piano, Christmas melody, verses or countdown. One short Russian DJ shout: Диджей Зууббастик. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping.",
+    "prompt": "[INSTRUMENTAL EDM RAVE]\n[DROP STARTS AT 0:00]\n[No intro and no gradual buildup]\n[Full kick, rolling bass and fast drums immediately]\n[Groovy syncopated bass]\n[Short futuristic synth hook]\n[Bright rave stabs and hoover synth]\n[Clean spacious mix]\n\n[LOUD REAL CROW CALL]\n[One dry close up crow call, clearly audible]\n\nДиджей Зууббастик\n\n[EXTENDED DROP]\n[Keep the full groove]\n[Fast EDM drums]\n[Moving bassline]\n[Short synth riff variations]\n[One loud recognizable raven call]\n[Another clear crow call answering it]\n\n[SHORT BREAKDOWN]\n[Only 4 bars]\n[Kick removed]\n[Filtered bass]\n[Three loud dry crow and raven calls in the foreground]\n[Storm rumble]\n[Lightning crack]\n[No singing, no melody, no spoken words]\n\n[FAST RETURN]\n[Immediate full kick and bass]\n[Short rave fills]\n[Sharp synth stabs]\n[No long buildup]\n\n[FINAL DROP]\n[Biggest clean EDM rave section]\n[Fast drums and groovy bass]\n[Wide synth hook]\n[Several clear crow calls before transitions]\n[Short thunder impacts]\n[Hard clean ending]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "crow-rave",
+    "title": "Crow Rave",
+    "src": "tracks/crow-rave.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Instant 150 BPM EDM rave with loud dry crow and raven calls in the foreground.",
+    "durationSec": 168,
+    "bpm": 150,
+    "tags": [
+      "edm",
+      "rave",
+      "crow",
+      "raven",
+      "150 bpm",
+      "instant drop"
+    ],
+    "cover": "covers/crow-rave.svg",
+    "style": "Instant drop EDM rave, 150 BPM, modern, aggressive and clean. Start at 0:00 with full kick, groovy rolling bass, fast drums and a catchy rhythmic synth hook. Use strong sidechain, clean sub bass, bright rave stabs, hoover synths and energetic fills. Modern EDM drop, not techno, pop or slow house. The hook is a short futuristic synth riff, not a sad melody. Add LOUD, CLEAR, REAL crow and raven calls as foreground samples: one isolated call before the drop, another in the transition, and several recognizable calls in the breakdown. Keep the calls dry, close, unmistakable and louder than the ambience. Add short thunder cracks and storm impacts only in transitions. Full 2:30 to 3:00 arrangement: instant first drop, extended groove, short breakdown, fast build, bigger final drop. Clean spacious mix, controlled distortion. No trumpet, saxophone, brass, piano, Christmas melody, verses or countdown. One short Russian DJ shout: Диджей Зууббастик. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping.",
+    "prompt": "[INSTRUMENTAL EDM RAVE]\n[DROP STARTS AT 0:00]\n[No intro and no gradual buildup]\n[Full kick, rolling bass and fast drums immediately]\n[Groovy syncopated bass]\n[Short futuristic synth hook]\n[Bright rave stabs and hoover synth]\n[Clean spacious mix]\n\n[LOUD REAL CROW CALL]\n[One dry close up crow call, clearly audible]\n\nДиджей Зууббастик\n\n[EXTENDED DROP]\n[Keep the full groove]\n[Fast EDM drums]\n[Moving bassline]\n[Short synth riff variations]\n[One loud recognizable raven call]\n[Another clear crow call answering it]\n\n[SHORT BREAKDOWN]\n[Only 4 bars]\n[Kick removed]\n[Filtered bass]\n[Three loud dry crow and raven calls in the foreground]\n[Storm rumble]\n[Lightning crack]\n[No singing, no melody, no spoken words]\n\n[FAST RETURN]\n[Immediate full kick and bass]\n[Short rave fills]\n[Sharp synth stabs]\n[No long buildup]\n\n[FINAL DROP]\n[Biggest clean EDM rave section]\n[Fast drums and groovy bass]\n[Wide synth hook]\n[Several clear crow calls before transitions]\n[Short thunder impacts]\n[Hard clean ending]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "crow-rave-v2",
+    "title": "Crow Rave (v2)",
+    "src": "tracks/crow-rave-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "EDM rave with hard cuts, crow calls, and one isolated 8 bar guitar solo only.",
+    "durationSec": 219,
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "bass house",
+      "guitar solo",
+      "148 bpm",
+      "glitch"
+    ],
+    "cover": "covers/solo-cut.svg",
+    "style": "Modern 2026 EDM rave and bass house, 148 BPM, full club track. Start immediately with a powerful EDM drop: deep groovy bassline, punchy kick, fast drums, crisp claps, dark rhythmic synth stabs, strong sidechain and clean modern sound. Keep the EDM sections dominant, energetic and danceable, with short bass hooks instead of long melodies. Use sharp DJ transitions: sudden hard cuts, one beat silence, vinyl skip, tape stop, glitch rewind, reverse impact, thunder crack and loud recognizable crow calls. Include one brief isolated instrumental guitar solo in the middle only, then remove it completely. The guitar must never appear in the intro, EDM drops, transitions or finale. Clean spacious mix, controlled distortion, no retro sound, no game like melody, no pop chorus, no sad mood. One short Russian DJ shout: Диджей Зууббастик. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping.",
+    "prompt": "[EDM DROP START]\n[Start immediately with the complete EDM drop]\n[No intro, no buildup]\n[Deep groovy bassline]\n[Punchy kick]\n[Fast drums and crisp claps]\n[Dark rhythmic synth stabs]\n[Strong sidechain]\n[Modern clean EDM sound]\n[No guitar anywhere in this section]\n\n[DJ SHOUT]\nДиджей Зууббастик\n\n[EDM GROOVE]\n[Continue the EDM section]\n[Add bass variations and rhythmic percussion fills]\n[One loud dry crow call]\n[Short thunder crack]\n[No guitar]\n[No rock instruments]\n\n[HARD TRANSITION]\n[Everything stops suddenly]\n[Vinyl skip]\n[Tape stop]\n[Glitch rewind]\n[One full beat of silence]\n\n[ISOLATED GUITAR SOLO 8 BARS ONLY]\n[This is the only guitar section in the entire track]\n[Electric guitar alone in the foreground]\n[No EDM drums]\n[No electronic bass]\n[No synths]\n[No guitar before this point]\n[No guitar after this point]\n[Short expressive lead guitar phrase]\n[Clean memorable melody with bends and vibrato]\n[Modern adult guitar tone]\n[No shredding]\n[No random noise]\n[End with one sustained note]\n\n[HARD CUT BACK TO EDM]\n[Cut the guitar immediately]\n[No guitar tail]\n[Thunder impact]\n[Reverse impact]\n[One beat of silence]\n\n[EDM DROP 2]\n[Return to full EDM]\n[No guitar]\n[Deep moving bass]\n[Fast punchy drums]\n[Dark synth hook]\n[Sharp rave stabs]\n[Clean sidechain groove]\n[Make this drop bigger than the first]\n\n[VINYL MALFUNCTION]\n[EDM bass repeats like a stuck record]\n[Short scratch]\n[Tape stop]\n[Glitch cut]\n[No guitar]\n[One loud crow call]\n\n[FINAL EDM DROP]\n[Full EDM rave only]\n[No guitar]\n[No rock instruments]\n[No metal instruments]\n[Maximum bass groove and club energy]\n[Fast drums]\n[Modern rhythmic synth hook]\n[Thunder impact]\n[Hard clean ending]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "solo-cut",
+    "title": "Solo Cut",
+    "src": "tracks/solo-cut.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "EDM rave with hard cuts, crow calls, and one isolated 8 bar guitar solo only.",
+    "durationSec": 197,
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "bass house",
+      "guitar solo",
+      "148 bpm",
+      "glitch"
+    ],
+    "cover": "covers/solo-cut.svg",
+    "style": "Modern 2026 EDM rave and bass house, 148 BPM, full club track. Start immediately with a powerful EDM drop: deep groovy bassline, punchy kick, fast drums, crisp claps, dark rhythmic synth stabs, strong sidechain and clean modern sound. Keep the EDM sections dominant, energetic and danceable, with short bass hooks instead of long melodies. Use sharp DJ transitions: sudden hard cuts, one beat silence, vinyl skip, tape stop, glitch rewind, reverse impact, thunder crack and loud recognizable crow calls. Include one brief isolated instrumental guitar solo in the middle only, then remove it completely. The guitar must never appear in the intro, EDM drops, transitions or finale. Clean spacious mix, controlled distortion, no retro sound, no game like melody, no pop chorus, no sad mood. One short Russian DJ shout: Диджей Зууббастик. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping.",
+    "prompt": "[EDM DROP START]\n[Start immediately with the complete EDM drop]\n[No intro, no buildup]\n[Deep groovy bassline]\n[Punchy kick]\n[Fast drums and crisp claps]\n[Dark rhythmic synth stabs]\n[Strong sidechain]\n[Modern clean EDM sound]\n[No guitar anywhere in this section]\n\n[DJ SHOUT]\nДиджей Зууббастик\n\n[EDM GROOVE]\n[Continue the EDM section]\n[Add bass variations and rhythmic percussion fills]\n[One loud dry crow call]\n[Short thunder crack]\n[No guitar]\n[No rock instruments]\n\n[HARD TRANSITION]\n[Everything stops suddenly]\n[Vinyl skip]\n[Tape stop]\n[Glitch rewind]\n[One full beat of silence]\n\n[ISOLATED GUITAR SOLO 8 BARS ONLY]\n[This is the only guitar section in the entire track]\n[Electric guitar alone in the foreground]\n[No EDM drums]\n[No electronic bass]\n[No synths]\n[No guitar before this point]\n[No guitar after this point]\n[Short expressive lead guitar phrase]\n[Clean memorable melody with bends and vibrato]\n[Modern adult guitar tone]\n[No shredding]\n[No random noise]\n[End with one sustained note]\n\n[HARD CUT BACK TO EDM]\n[Cut the guitar immediately]\n[No guitar tail]\n[Thunder impact]\n[Reverse impact]\n[One beat of silence]\n\n[EDM DROP 2]\n[Return to full EDM]\n[No guitar]\n[Deep moving bass]\n[Fast punchy drums]\n[Dark synth hook]\n[Sharp rave stabs]\n[Clean sidechain groove]\n[Make this drop bigger than the first]\n\n[VINYL MALFUNCTION]\n[EDM bass repeats like a stuck record]\n[Short scratch]\n[Tape stop]\n[Glitch cut]\n[No guitar]\n[One loud crow call]\n\n[FINAL EDM DROP]\n[Full EDM rave only]\n[No guitar]\n[No rock instruments]\n[No metal instruments]\n[Maximum bass groove and club energy]\n[Fast drums]\n[Modern rhythmic synth hook]\n[Thunder impact]\n[Hard clean ending]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "solo-cut-v2",
+    "title": "Solo Cut (v2)",
+    "src": "tracks/solo-cut-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "EDM rave with drum mute, vinyl glitch, crow calls, and one isolated guitar solo.",
+    "durationSec": 214,
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "bass house",
+      "guitar solo",
+      "148 bpm",
+      "vinyl"
+    ],
+    "cover": "covers/mute-solo.svg",
+    "style": "Modern 2026 EDM rave and bass house, 148 BPM, full club track. Start immediately with a powerful EDM drop: deep groovy bassline, punchy kick, fast drums, crisp claps, dark rhythmic synth stabs, strong sidechain and clean modern production. Keep EDM dominant, energetic and danceable, with short rhythmic bass hooks instead of long melodies. Use varied club transitions: sudden drum mute, one beat silence, vinyl skip, bass rewind, tape stop, glitch cut, reverse impact, thunder crack and loud recognizable crow calls. Include only one brief isolated guitar solo in the middle, then remove it completely. No guitar in the intro, EDM drops, transitions or finale. Clean spacious mix, controlled distortion, no retro sound, no game like melody, no pop chorus, no sad mood. One short Russian DJ shout: Диджей Зууббастик. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping.",
+    "prompt": "[EDM DROP START]\n[Start immediately with the complete EDM drop]\n[No intro and no buildup]\n[Deep groovy bassline]\n[Punchy kick]\n[Fast drums and crisp claps]\n[Dark rhythmic synth stabs]\n[Strong sidechain pumping]\n[Modern clean EDM sound]\n[No guitar]\n\n[DJ SHOUT]\nДиджей Зууббастик\n\n[EDM GROOVE FIRST MOVEMENT]\n[Keep the groove driving]\n[Use short bass hooks and rhythmic synth stabs]\n[Add active hi hat and percussion variations]\n[One loud dry recognizable crow call]\n[Short thunder crack at the end of the phrase]\n[No guitar]\n\n[TRANSITION DRUM MUTE]\n[Remove the kick and snare suddenly]\n[Leave only the bass for two beats]\n[Cut the bass]\n[One beat of complete silence]\n[Reverse impact]\n[The full EDM groove returns immediately]\n[No guitar]\n\n[EDM DROP SECOND MOVEMENT]\n[Return with a different bass rhythm]\n[Use a new short synth stab pattern]\n[Keep the same tempo and club energy]\n[Add a fast percussion fill]\n[Add a bass rewind effect]\n[One crow call immediately before the next transition]\n[No guitar]\n\n[TRANSITION VINYL MALFUNCTION]\n[The last bass hit repeats like a stuck record]\n[Short vinyl scratch]\n[Pitch drops quickly]\n[Tape stop]\n[Glitch fragments]\n[Thunder impact]\n[One beat of silence]\n\n[ISOLATED GUITAR SOLO 8 BARS ONLY]\n[This is the only guitar section in the entire track]\n[Electric guitar alone in the foreground]\n[No EDM drums]\n[No electronic bass]\n[No synths]\n[No guitar before this section]\n[Short expressive lead guitar melody]\n[Clear memorable phrase with bends and vibrato]\n[Modern adult guitar tone]\n[No shredding]\n[No random noise]\n[End with one sustained note]\n\n[HARD CUT BACK TO EDM]\n[Cut the guitar immediately]\n[No guitar tail]\n[Reverse guitar hit]\n[Thunder crack]\n[One beat of silence]\n\n[EDM DROP FINAL RETURN]\n[Full EDM returns instantly]\n[No guitar]\n[Deep moving bass]\n[Fast punchy drums]\n[New rhythmic synth hook]\n[Sharp rave stabs]\n[Clean powerful sidechain groove]\n[Make this section wider and more energetic]\n[Use one loud crow call before the final impact]\n\n[FINAL EDM DROP]\n[EDM only]\n[No guitar]\n[No rock instruments]\n[No metal instruments]\n[Maximum club energy]\n[Groovy bass variations]\n[Fast percussion fills]\n[Short vinyl rewind]\n[Thunder impact]\n[Hard clean ending]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "mute-solo",
+    "title": "Mute Solo",
+    "src": "tracks/mute-solo.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "EDM rave with drum mute, vinyl glitch, crow calls, and one isolated guitar solo.",
+    "durationSec": 207,
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "bass house",
+      "guitar solo",
+      "148 bpm",
+      "vinyl"
+    ],
+    "cover": "covers/mute-solo.svg",
+    "style": "Modern 2026 EDM rave and bass house, 148 BPM, full club track. Start immediately with a powerful EDM drop: deep groovy bassline, punchy kick, fast drums, crisp claps, dark rhythmic synth stabs, strong sidechain and clean modern production. Keep EDM dominant, energetic and danceable, with short rhythmic bass hooks instead of long melodies. Use varied club transitions: sudden drum mute, one beat silence, vinyl skip, bass rewind, tape stop, glitch cut, reverse impact, thunder crack and loud recognizable crow calls. Include only one brief isolated guitar solo in the middle, then remove it completely. No guitar in the intro, EDM drops, transitions or finale. Clean spacious mix, controlled distortion, no retro sound, no game like melody, no pop chorus, no sad mood. One short Russian DJ shout: Диджей Зууббастик. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping.",
+    "prompt": "[EDM DROP START]\n[Start immediately with the complete EDM drop]\n[No intro and no buildup]\n[Deep groovy bassline]\n[Punchy kick]\n[Fast drums and crisp claps]\n[Dark rhythmic synth stabs]\n[Strong sidechain pumping]\n[Modern clean EDM sound]\n[No guitar]\n\n[DJ SHOUT]\nДиджей Зууббастик\n\n[EDM GROOVE FIRST MOVEMENT]\n[Keep the groove driving]\n[Use short bass hooks and rhythmic synth stabs]\n[Add active hi hat and percussion variations]\n[One loud dry recognizable crow call]\n[Short thunder crack at the end of the phrase]\n[No guitar]\n\n[TRANSITION DRUM MUTE]\n[Remove the kick and snare suddenly]\n[Leave only the bass for two beats]\n[Cut the bass]\n[One beat of complete silence]\n[Reverse impact]\n[The full EDM groove returns immediately]\n[No guitar]\n\n[EDM DROP SECOND MOVEMENT]\n[Return with a different bass rhythm]\n[Use a new short synth stab pattern]\n[Keep the same tempo and club energy]\n[Add a fast percussion fill]\n[Add a bass rewind effect]\n[One crow call immediately before the next transition]\n[No guitar]\n\n[TRANSITION VINYL MALFUNCTION]\n[The last bass hit repeats like a stuck record]\n[Short vinyl scratch]\n[Pitch drops quickly]\n[Tape stop]\n[Glitch fragments]\n[Thunder impact]\n[One beat of silence]\n\n[ISOLATED GUITAR SOLO 8 BARS ONLY]\n[This is the only guitar section in the entire track]\n[Electric guitar alone in the foreground]\n[No EDM drums]\n[No electronic bass]\n[No synths]\n[No guitar before this section]\n[Short expressive lead guitar melody]\n[Clear memorable phrase with bends and vibrato]\n[Modern adult guitar tone]\n[No shredding]\n[No random noise]\n[End with one sustained note]\n\n[HARD CUT BACK TO EDM]\n[Cut the guitar immediately]\n[No guitar tail]\n[Reverse guitar hit]\n[Thunder crack]\n[One beat of silence]\n\n[EDM DROP FINAL RETURN]\n[Full EDM returns instantly]\n[No guitar]\n[Deep moving bass]\n[Fast punchy drums]\n[New rhythmic synth hook]\n[Sharp rave stabs]\n[Clean powerful sidechain groove]\n[Make this section wider and more energetic]\n[Use one loud crow call before the final impact]\n\n[FINAL EDM DROP]\n[EDM only]\n[No guitar]\n[No rock instruments]\n[No metal instruments]\n[Maximum club energy]\n[Groovy bass variations]\n[Fast percussion fills]\n[Short vinyl rewind]\n[Thunder impact]\n[Hard clean ending]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "mute-solo-v2",
+    "title": "Mute Solo (v2)",
+    "src": "tracks/mute-solo-v2.mp3"
   }
 ]

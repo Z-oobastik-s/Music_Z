@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="#1c1030"/>
+      <stop offset="55%" stop-color="#0a0614"/>
+      <stop offset="100%" stop-color="#020106"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <rect x="80" y="200" width="28" height="280" rx="4" fill="#ff2d55"/>
+  <rect x="130" y="160" width="28" height="320" rx="4" fill="#7b5cff"/>
+  <rect x="180" y="240" width="28" height="240" rx="4" fill="#ff2d55" opacity="0.85"/>
+  <rect x="230" y="120" width="28" height="360" rx="4" fill="#7b5cff"/>
+  <rect x="280" y="180" width="28" height="300" rx="4" fill="#ff2d55"/>
+  <rect x="330" y="140" width="28" height="340" rx="4" fill="#7b5cff" opacity="0.9"/>
+  <rect x="380" y="220" width="28" height="260" rx="4" fill="#ff2d55"/>
+  <rect x="430" y="100" width="28" height="380" rx="4" fill="#7b5cff"/>
+  <rect x="480" y="190" width="28" height="290" rx="4" fill="#ff2d55" opacity="0.8"/>
+  <rect x="530" y="150" width="28" height="330" rx="4" fill="#7b5cff"/>
+  <text x="320" y="560" text-anchor="middle" fill="#ffffff" font-family="Arial Black, sans-serif" font-size="72" opacity="0.9">0:00</text>
+</svg>
