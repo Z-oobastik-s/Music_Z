@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="85%">
+      <stop offset="0%" stop-color="#221018"/>
+      <stop offset="50%" stop-color="#0c0810"/>
+      <stop offset="100%" stop-color="#020104"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff3355"/>
+      <stop offset="100%" stop-color="#6a40ff" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <rect x="70" y="360" width="20" height="200" rx="3" fill="url(#bar)"/>
+  <rect x="110" y="300" width="20" height="260" rx="3" fill="url(#bar)"/>
+  <rect x="150" y="260" width="20" height="300" rx="3" fill="url(#bar)"/>
+  <rect x="190" y="320" width="20" height="240" rx="3" fill="url(#bar)"/>
+  <rect x="230" y="240" width="20" height="320" rx="3" fill="url(#bar)"/>
+  <rect x="270" y="290" width="20" height="270" rx="3" fill="url(#bar)"/>
+  <rect x="310" y="220" width="20" height="340" rx="3" fill="url(#bar)"/>
+  <rect x="350" y="280" width="20" height="280" rx="3" fill="url(#bar)"/>
+  <rect x="390" y="250" width="20" height="310" rx="3" fill="url(#bar)"/>
+  <ellipse cx="480" cy="160" rx="70" ry="32" fill="#1a1218"/>
+  <ellipse cx="510" cy="145" rx="28" ry="16" fill="#120e14"/>
+  <circle cx="460" cy="152" r="5" fill="#ffcc33"/>
+  <path d="M540 145 L585 120 L555 170 Z" fill="#2a2028"/>
+  <ellipse cx="160" cy="180" rx="50" ry="24" fill="#181218"/>
+  <circle cx="145" cy="174" r="4" fill="#ffcc33" opacity="0.85"/>
+  <path d="M205 175 L240 155 L220 195 Z" fill="#241c28"/>
+  <path d="M400 80 L360 140 L390 140 L340 210" fill="none" stroke="#c8d0e0" stroke-width="4" opacity="0.5"/>
+</svg>
