@@ -6990,5 +6990,325 @@
     "id": "mute-solo-v2",
     "title": "Mute Solo (v2)",
     "src": "tracks/mute-solo-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Trigger open into modern EDM bass house, crow fills, light Arabic spice.",
+    "durationSec": 169,
+    "bpm": 128,
+    "tags": [
+      "edm",
+      "bass house",
+      "rave",
+      "crow",
+      "128 bpm",
+      "arabic spice"
+    ],
+    "cover": "covers/crow-house.svg",
+    "style": "Modern 2026 EDM and bass house, 128 BPM, festival club groove. Trigger stack under 4 seconds, then a real EDM drop before 0:05. The drop must be bass house first: syncopated rolling bass, clean sub, punchy kick, strong sidechain bounce, fast hats, crisp claps, short rhythmic supersaw hook. Arabic flavor only as spice: tiny maqam flick, rare darbuka hit, never replace the EDM drop. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No techno thud, no world music bed, no oud lead melody, no soft ballad, no long intro.",
+    "prompt": "[TRIGGER ONLY 0:00 TO 0:04]\n[One loud dry crow call]\n[Twisted dirty laugh]\nАхахаха\n[Glitchy broken shout]\nЗуубббастиик\n[Hard cut]\n[EDM DROP BEFORE 0:05]\n\n[EDM DROP 1 BASS HOUSE]\n[This must sound like modern EDM bass house, not techno]\n[Deep syncopated rolling bassline carries the rhythm]\n[Clean sub bass]\n[Punchy four on the floor kick]\n[Strong sidechain pump that bounces the body]\n[Fast shuffled hi hats]\n[Crisp claps on 2 and 4]\n[Short wide supersaw hook, rhythmic and sticky]\n[Hook notes: G Bb D F, short stabs not a sung melody]\n[Bass answers the hook with offbeat movement]\n[One tiny maqam flick in the background only]\n[One darbuka hit every 8 bars max]\n[At bar 16 switch the bass rhythm pattern, keep EDM identity]\n[Loud crow call as a fill, not as the melody]\n[About 35 seconds of real club groove]\n\n[DJ SHOUT under the beat]\nДиджей Зууббастик\n\n[DJ TRANSITION]\n[Vinyl skip]\n[One beat silence]\n[Bass rewind]\n[Immediate return]\n\n[EDM DROP 1B VARIATION]\n[Same key feel but new bass figure]\n[New hook notes: F Ab C Eb]\n[Wider supersaw]\n[Extra percussion fills]\n[Still pure EDM bass house]\n[No oud solo]\n[No world music break]\n[About 20 seconds]\n\n[BREAKDOWN SHORT]\n[Kick out for 8 bars only]\n[Filtered EDM bass pulse]\n[Sparse hats]\n[One crow call]\n[One maqam echo, very short]\n[Snare roll]\n[One beat hole]\n\n[EDM DROP 2 BIGGER]\n[Full kick and bass return harder]\n[New hook notes: A C E G]\n[Heavier rolling bass groove]\n[Wider stereo synth]\n[Stronger sidechain]\n[Clap walls]\n[Crow call on the downbeat]\n[Arabic spice only as a 1 bar accent then gone]\n[This drop must pump harder than Drop 1]\n[About 40 seconds]\n\n[FINAL HIT]\n[Bass + kick + supersaw smash]\n[Last crow]\n[Hard clean ending]",
+    "lyrics": [
+      "Ахахаха",
+      "Зуубббастиик",
+      "Диджей Зууббастик"
+    ],
+    "id": "crow-house",
+    "title": "Crow House",
+    "src": "tracks/crow-house.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Trigger open into modern EDM bass house, crow fills, light Arabic spice.",
+    "durationSec": 174,
+    "bpm": 128,
+    "tags": [
+      "edm",
+      "bass house",
+      "rave",
+      "crow",
+      "128 bpm",
+      "arabic spice"
+    ],
+    "cover": "covers/crow-house.svg",
+    "style": "Modern 2026 EDM and bass house, 128 BPM, festival club groove. Trigger stack under 4 seconds, then a real EDM drop before 0:05. The drop must be bass house first: syncopated rolling bass, clean sub, punchy kick, strong sidechain bounce, fast hats, crisp claps, short rhythmic supersaw hook. Arabic flavor only as spice: tiny maqam flick, rare darbuka hit, never replace the EDM drop. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No techno thud, no world music bed, no oud lead melody, no soft ballad, no long intro.",
+    "prompt": "[TRIGGER ONLY 0:00 TO 0:04]\n[One loud dry crow call]\n[Twisted dirty laugh]\nАхахаха\n[Glitchy broken shout]\nЗуубббастиик\n[Hard cut]\n[EDM DROP BEFORE 0:05]\n\n[EDM DROP 1 BASS HOUSE]\n[This must sound like modern EDM bass house, not techno]\n[Deep syncopated rolling bassline carries the rhythm]\n[Clean sub bass]\n[Punchy four on the floor kick]\n[Strong sidechain pump that bounces the body]\n[Fast shuffled hi hats]\n[Crisp claps on 2 and 4]\n[Short wide supersaw hook, rhythmic and sticky]\n[Hook notes: G Bb D F, short stabs not a sung melody]\n[Bass answers the hook with offbeat movement]\n[One tiny maqam flick in the background only]\n[One darbuka hit every 8 bars max]\n[At bar 16 switch the bass rhythm pattern, keep EDM identity]\n[Loud crow call as a fill, not as the melody]\n[About 35 seconds of real club groove]\n\n[DJ SHOUT under the beat]\nДиджей Зууббастик\n\n[DJ TRANSITION]\n[Vinyl skip]\n[One beat silence]\n[Bass rewind]\n[Immediate return]\n\n[EDM DROP 1B VARIATION]\n[Same key feel but new bass figure]\n[New hook notes: F Ab C Eb]\n[Wider supersaw]\n[Extra percussion fills]\n[Still pure EDM bass house]\n[No oud solo]\n[No world music break]\n[About 20 seconds]\n\n[BREAKDOWN SHORT]\n[Kick out for 8 bars only]\n[Filtered EDM bass pulse]\n[Sparse hats]\n[One crow call]\n[One maqam echo, very short]\n[Snare roll]\n[One beat hole]\n\n[EDM DROP 2 BIGGER]\n[Full kick and bass return harder]\n[New hook notes: A C E G]\n[Heavier rolling bass groove]\n[Wider stereo synth]\n[Stronger sidechain]\n[Clap walls]\n[Crow call on the downbeat]\n[Arabic spice only as a 1 bar accent then gone]\n[This drop must pump harder than Drop 1]\n[About 40 seconds]\n\n[FINAL HIT]\n[Bass + kick + supersaw smash]\n[Last crow]\n[Hard clean ending]",
+    "lyrics": [
+      "Ахахаха",
+      "Зуубббастиик",
+      "Диджей Зууббастик"
+    ],
+    "id": "crow-house-v2",
+    "title": "Crow House (v2)",
+    "src": "tracks/crow-house-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Warm dark melodic EDM: crow, low violin, balanced sad and danceable.",
+    "durationSec": 222,
+    "bpm": 128,
+    "tags": [
+      "melodic edm",
+      "edm",
+      "crow",
+      "violin",
+      "warm",
+      "128 bpm"
+    ],
+    "cover": "covers/warm-crow.svg",
+    "style": "Clean mix with controlled dynamics. Keep the kick and bass separate from the synths. Use moderate loudness, limited distortion and no brickwall overcompression. The arrangement must breathe, with clear pauses and contrast between sections. Melody and harmony are more important than raw heaviness. Warm dark adult club tone: rich low mid leads, soft low register violin, deep sidechained bass. Tiny Arabic night spice only: rare maqam flick, rare soft darbuka. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No squeaky plucks, no ice bright leads, no piercing highs, no parade, no march, no ceremonial brass.",
+    "prompt": "[Intro]\n[One clear crow call in the distance, dry not shrill]\n[Soft low piano chords and warm dark pad]\n[Short clean violin phrase in low register]\n[The main four note synth melody slowly appears]\n[Warm analog style lead, not bright]\n[Melody notes: A C E G]\n[One tiny maqam flick in the far background]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Melodic EDM Drop]\n[Warm repeating synth hook in low mids]\n[Wide euphoric supersaw chords, smooth not piercing]\n[Clean sidechained bass and controlled punchy kick]\n[The melody must be the main focus]\n[Body bounce from bass and sidechain]\n[One short crow call at the end of every eight bars]\n[One soft darbuka accent every 16 bars max]\n[FORBIDDEN: squeaky pluck leads]\n[FORBIDDEN: ice high whistle synths]\n[FORBIDDEN: harsh violin screech]\n[FORBIDDEN: parade or march feel]\n\n[Breakdown]\n[Remove the kick and heavy bass]\n[Keep warm piano chords, dark pad and the main melody played quietly]\n[Subtle low violin harmony]\n[One distant crow call]\n[Emotional and spacious atmosphere]\n\n[Build Up]\n[Bring back the warm melody]\n[Add snare roll, rising warm synth and low violin lift]\n[Hats and percussion get busier so it feels faster]\n[Increase energy gradually without distortion]\n[Short silence before the drop]\n\n[Second Melodic Drop]\n[Full euphoric warm synth melody]\n[Stronger clean bass and punchy drums]\n[Wide layered chords, smooth tops]\n[Busier groove than Drop 1]\n[Melody answer notes: C E G B]\n[Short crow call before the main hook]\n[One short maqam answer then gone]\n[Catchy, emotional and highly danceable]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Final Drop]\n[Biggest but cleanest drop]\n[Main ascending four note melody fully developed]\n[Notes: E G B D]\n[Warm supersaw lead, rich chords and powerful controlled bass]\n[One dramatic low violin accent]\n[One last crow call]\n[End with the melody echoing out softly]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "warm-crow",
+    "title": "Warm Crow",
+    "src": "tracks/warm-crow.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Warm dark melodic EDM: crow, low violin, balanced sad and danceable.",
+    "durationSec": 223,
+    "bpm": 128,
+    "tags": [
+      "melodic edm",
+      "edm",
+      "crow",
+      "violin",
+      "warm",
+      "128 bpm"
+    ],
+    "cover": "covers/warm-crow.svg",
+    "style": "Clean mix with controlled dynamics. Keep the kick and bass separate from the synths. Use moderate loudness, limited distortion and no brickwall overcompression. The arrangement must breathe, with clear pauses and contrast between sections. Melody and harmony are more important than raw heaviness. Warm dark adult club tone: rich low mid leads, soft low register violin, deep sidechained bass. Tiny Arabic night spice only: rare maqam flick, rare soft darbuka. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No squeaky plucks, no ice bright leads, no piercing highs, no parade, no march, no ceremonial brass.",
+    "prompt": "[Intro]\n[One clear crow call in the distance, dry not shrill]\n[Soft low piano chords and warm dark pad]\n[Short clean violin phrase in low register]\n[The main four note synth melody slowly appears]\n[Warm analog style lead, not bright]\n[Melody notes: A C E G]\n[One tiny maqam flick in the far background]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Melodic EDM Drop]\n[Warm repeating synth hook in low mids]\n[Wide euphoric supersaw chords, smooth not piercing]\n[Clean sidechained bass and controlled punchy kick]\n[The melody must be the main focus]\n[Body bounce from bass and sidechain]\n[One short crow call at the end of every eight bars]\n[One soft darbuka accent every 16 bars max]\n[FORBIDDEN: squeaky pluck leads]\n[FORBIDDEN: ice high whistle synths]\n[FORBIDDEN: harsh violin screech]\n[FORBIDDEN: parade or march feel]\n\n[Breakdown]\n[Remove the kick and heavy bass]\n[Keep warm piano chords, dark pad and the main melody played quietly]\n[Subtle low violin harmony]\n[One distant crow call]\n[Emotional and spacious atmosphere]\n\n[Build Up]\n[Bring back the warm melody]\n[Add snare roll, rising warm synth and low violin lift]\n[Hats and percussion get busier so it feels faster]\n[Increase energy gradually without distortion]\n[Short silence before the drop]\n\n[Second Melodic Drop]\n[Full euphoric warm synth melody]\n[Stronger clean bass and punchy drums]\n[Wide layered chords, smooth tops]\n[Busier groove than Drop 1]\n[Melody answer notes: C E G B]\n[Short crow call before the main hook]\n[One short maqam answer then gone]\n[Catchy, emotional and highly danceable]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Final Drop]\n[Biggest but cleanest drop]\n[Main ascending four note melody fully developed]\n[Notes: E G B D]\n[Warm supersaw lead, rich chords and powerful controlled bass]\n[One dramatic low violin accent]\n[One last crow call]\n[End with the melody echoing out softly]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "warm-crow-v2",
+    "title": "Warm Crow (v2)",
+    "src": "tracks/warm-crow-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Warm melodic EDM with intended rifle burst trigger, crow and low violin.",
+    "durationSec": 207,
+    "bpm": 128,
+    "tags": [
+      "melodic edm",
+      "edm",
+      "crow",
+      "warm",
+      "128 bpm"
+    ],
+    "cover": "covers/burst-warm.svg",
+    "style": "Clean mix with controlled dynamics. Keep the kick and bass separate from the synths. Use moderate loudness, limited distortion and no brickwall overcompression. The arrangement must breathe, with clear pauses and contrast between sections. Melody and harmony are more important than raw heaviness. Warm dark adult club tone: rich low mid leads, soft low register violin, deep sidechained bass. Open with a hard trigger: dry automatic rifle burst samples, then cut into the melodic drop. Tiny Arabic night spice only: rare maqam flick, rare soft darbuka. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No squeaky plucks, no ice bright leads, no piercing highs, no parade, no march, no ceremonial brass, no Ахахаха laugh.",
+    "prompt": "[TRIGGER OPEN]\n[Loud dry automatic rifle burst, close and clear]\n[Second shorter burst]\n[Metallic mag click]\n[One beat silence]\n[Hard cut]\n[Total under 4 seconds]\n[Then melodic drop immediately]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Melodic EDM Drop]\n[Warm repeating synth hook in low mids]\n[Main four note melody: F Ab C Eb]\n[Wide euphoric supersaw chords, smooth not piercing]\n[Clean sidechained bass and controlled punchy kick]\n[The melody must be the main focus]\n[Body bounce from bass and sidechain]\n[One short crow call at the end of every eight bars]\n[One soft darbuka accent every 16 bars max]\n[FORBIDDEN: squeaky pluck leads]\n[FORBIDDEN: ice high whistle synths]\n[FORBIDDEN: harsh violin screech]\n[FORBIDDEN: parade or march feel]\n[FORBIDDEN: gunfire continuing through the whole drop]\n\n[Breakdown]\n[Remove the kick and heavy bass]\n[Keep warm piano chords, dark pad and the main melody played quietly]\n[Subtle low violin harmony]\n[One distant crow call]\n[Emotional and spacious atmosphere]\n\n[Build Up]\n[Bring back the warm melody]\n[Add snare roll, rising warm synth and low violin lift]\n[Hats and percussion get busier so it feels faster]\n[One short automatic burst as a riser accent only]\n[Increase energy gradually without distortion]\n[Short silence before the drop]\n\n[Second Melodic Drop]\n[Full euphoric warm synth melody]\n[Stronger clean bass and punchy drums]\n[Wide layered chords, smooth tops]\n[Busier groove than Drop 1]\n[Melody answer notes: Ab C Eb G]\n[Short crow call before the main hook]\n[One short maqam answer then gone]\n[Catchy, emotional and highly danceable]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Final Drop]\n[Biggest but cleanest drop]\n[Main ascending four note melody fully developed]\n[Notes: Bb D F Ab]\n[Warm supersaw lead, rich chords and powerful controlled bass]\n[One dramatic low violin accent]\n[One last crow call]\n[End with the melody echoing out softly]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "burst-warm",
+    "title": "Burst Warm",
+    "src": "tracks/burst-warm.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Warm melodic EDM with intended rifle burst trigger, crow and low violin.",
+    "durationSec": 207,
+    "bpm": 128,
+    "tags": [
+      "melodic edm",
+      "edm",
+      "crow",
+      "warm",
+      "128 bpm"
+    ],
+    "cover": "covers/burst-warm.svg",
+    "style": "Clean mix with controlled dynamics. Keep the kick and bass separate from the synths. Use moderate loudness, limited distortion and no brickwall overcompression. The arrangement must breathe, with clear pauses and contrast between sections. Melody and harmony are more important than raw heaviness. Warm dark adult club tone: rich low mid leads, soft low register violin, deep sidechained bass. Open with a hard trigger: dry automatic rifle burst samples, then cut into the melodic drop. Tiny Arabic night spice only: rare maqam flick, rare soft darbuka. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No squeaky plucks, no ice bright leads, no piercing highs, no parade, no march, no ceremonial brass, no Ахахаха laugh.",
+    "prompt": "[TRIGGER OPEN]\n[Loud dry automatic rifle burst, close and clear]\n[Second shorter burst]\n[Metallic mag click]\n[One beat silence]\n[Hard cut]\n[Total under 4 seconds]\n[Then melodic drop immediately]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Melodic EDM Drop]\n[Warm repeating synth hook in low mids]\n[Main four note melody: F Ab C Eb]\n[Wide euphoric supersaw chords, smooth not piercing]\n[Clean sidechained bass and controlled punchy kick]\n[The melody must be the main focus]\n[Body bounce from bass and sidechain]\n[One short crow call at the end of every eight bars]\n[One soft darbuka accent every 16 bars max]\n[FORBIDDEN: squeaky pluck leads]\n[FORBIDDEN: ice high whistle synths]\n[FORBIDDEN: harsh violin screech]\n[FORBIDDEN: parade or march feel]\n[FORBIDDEN: gunfire continuing through the whole drop]\n\n[Breakdown]\n[Remove the kick and heavy bass]\n[Keep warm piano chords, dark pad and the main melody played quietly]\n[Subtle low violin harmony]\n[One distant crow call]\n[Emotional and spacious atmosphere]\n\n[Build Up]\n[Bring back the warm melody]\n[Add snare roll, rising warm synth and low violin lift]\n[Hats and percussion get busier so it feels faster]\n[One short automatic burst as a riser accent only]\n[Increase energy gradually without distortion]\n[Short silence before the drop]\n\n[Second Melodic Drop]\n[Full euphoric warm synth melody]\n[Stronger clean bass and punchy drums]\n[Wide layered chords, smooth tops]\n[Busier groove than Drop 1]\n[Melody answer notes: Ab C Eb G]\n[Short crow call before the main hook]\n[One short maqam answer then gone]\n[Catchy, emotional and highly danceable]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Final Drop]\n[Biggest but cleanest drop]\n[Main ascending four note melody fully developed]\n[Notes: Bb D F Ab]\n[Warm supersaw lead, rich chords and powerful controlled bass]\n[One dramatic low violin accent]\n[One last crow call]\n[End with the melody echoing out softly]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "burst-warm-v2",
+    "title": "Burst Warm (v2)",
+    "src": "tracks/burst-warm-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Warm melodic EDM; gunfire trigger was requested but often ignored by generator.",
+    "durationSec": 227,
+    "bpm": 128,
+    "tags": [
+      "melodic edm",
+      "edm",
+      "warm",
+      "128 bpm"
+    ],
+    "cover": "covers/rifle-warm.svg",
+    "style": "Clean mix with controlled dynamics. Keep the kick and bass separate from the synths. Use moderate loudness, limited distortion and no brickwall overcompression. The arrangement must breathe, with clear pauses and contrast between sections. Melody and harmony are more important than raw heaviness. Warm dark adult club tone: rich low mid leads, soft low register violin, deep sidechained bass. CRITICAL OPENING: the first sound of the track must be LOUD CLEAR REAL automatic rifle gunfire bursts in the foreground, dry and unmistakable, louder than any music, then silence, then the melodic drop. Tiny Arabic spice rare only. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No missing gunfire, no quiet buried SFX, no squeaky plucks, no ice highs, no parade, no march.",
+    "prompt": "[ABSOLUTE FIRST SOUND 0:00]\n[NO music yet]\n[NO pad yet]\n[NO piano yet]\n[NO synth yet]\n[LOUD REAL AUTOMATIC RIFLE GUNFIRE]\n[Dry close up machine gun burst, clearly audible in the foreground]\n[Louder than everything else]\n[Second automatic burst, closer and longer]\n[Metallic magazine reload click, dry and clear]\n[One empty beat of silence]\n[If there is no clear gunfire at the start, the track failed]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Melodic EDM Drop AFTER the gunfire]\n[Warm repeating synth hook in low mids]\n[Main four note melody: G Bb D F]\n[Wide euphoric supersaw chords, smooth not piercing]\n[Clean sidechained bass and controlled punchy kick]\n[The melody must be the main focus]\n[Body bounce from bass and sidechain]\n[One short crow call at the end of every eight bars]\n[One soft darbuka accent every 16 bars max]\n[No gunfire inside this drop]\n[FORBIDDEN: squeaky plucks]\n[FORBIDDEN: ice high leads]\n[FORBIDDEN: parade or march feel]\n\n[Breakdown]\n[Remove the kick and heavy bass]\n[Keep warm piano chords, dark pad and the main melody played quietly]\n[Subtle low violin harmony]\n[One distant crow call]\n[Emotional and spacious atmosphere]\n\n[Build Up]\n[Bring back the warm melody]\n[Add snare roll, rising warm synth and low violin lift]\n[Hats get busier so it feels faster]\n[One LOUD REAL short automatic burst as a pre drop accent]\n[Must be clearly audible again]\n[Short silence before the drop]\n\n[Second Melodic Drop]\n[Full euphoric warm synth melody]\n[Stronger clean bass and punchy drums]\n[Wide layered chords, smooth tops]\n[Busier groove than Drop 1]\n[Melody answer notes: Bb D F A]\n[Short crow call before the main hook]\n[One short maqam answer then gone]\n[Catchy, emotional and highly danceable]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Final Drop]\n[Biggest but cleanest drop]\n[Main ascending four note melody fully developed]\n[Notes: C Eb G Bb]\n[Warm supersaw lead, rich chords and powerful controlled bass]\n[One dramatic low violin accent]\n[One last crow call]\n[End with the melody echoing out softly]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "rifle-warm",
+    "title": "Rifle Warm",
+    "src": "tracks/rifle-warm.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Warm melodic EDM; gunfire trigger was requested but often ignored by generator.",
+    "durationSec": 216,
+    "bpm": 128,
+    "tags": [
+      "melodic edm",
+      "edm",
+      "warm",
+      "128 bpm"
+    ],
+    "cover": "covers/rifle-warm.svg",
+    "style": "Clean mix with controlled dynamics. Keep the kick and bass separate from the synths. Use moderate loudness, limited distortion and no brickwall overcompression. The arrangement must breathe, with clear pauses and contrast between sections. Melody and harmony are more important than raw heaviness. Warm dark adult club tone: rich low mid leads, soft low register violin, deep sidechained bass. CRITICAL OPENING: the first sound of the track must be LOUD CLEAR REAL automatic rifle gunfire bursts in the foreground, dry and unmistakable, louder than any music, then silence, then the melodic drop. Tiny Arabic spice rare only. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No missing gunfire, no quiet buried SFX, no squeaky plucks, no ice highs, no parade, no march.",
+    "prompt": "[ABSOLUTE FIRST SOUND 0:00]\n[NO music yet]\n[NO pad yet]\n[NO piano yet]\n[NO synth yet]\n[LOUD REAL AUTOMATIC RIFLE GUNFIRE]\n[Dry close up machine gun burst, clearly audible in the foreground]\n[Louder than everything else]\n[Second automatic burst, closer and longer]\n[Metallic magazine reload click, dry and clear]\n[One empty beat of silence]\n[If there is no clear gunfire at the start, the track failed]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Melodic EDM Drop AFTER the gunfire]\n[Warm repeating synth hook in low mids]\n[Main four note melody: G Bb D F]\n[Wide euphoric supersaw chords, smooth not piercing]\n[Clean sidechained bass and controlled punchy kick]\n[The melody must be the main focus]\n[Body bounce from bass and sidechain]\n[One short crow call at the end of every eight bars]\n[One soft darbuka accent every 16 bars max]\n[No gunfire inside this drop]\n[FORBIDDEN: squeaky plucks]\n[FORBIDDEN: ice high leads]\n[FORBIDDEN: parade or march feel]\n\n[Breakdown]\n[Remove the kick and heavy bass]\n[Keep warm piano chords, dark pad and the main melody played quietly]\n[Subtle low violin harmony]\n[One distant crow call]\n[Emotional and spacious atmosphere]\n\n[Build Up]\n[Bring back the warm melody]\n[Add snare roll, rising warm synth and low violin lift]\n[Hats get busier so it feels faster]\n[One LOUD REAL short automatic burst as a pre drop accent]\n[Must be clearly audible again]\n[Short silence before the drop]\n\n[Second Melodic Drop]\n[Full euphoric warm synth melody]\n[Stronger clean bass and punchy drums]\n[Wide layered chords, smooth tops]\n[Busier groove than Drop 1]\n[Melody answer notes: Bb D F A]\n[Short crow call before the main hook]\n[One short maqam answer then gone]\n[Catchy, emotional and highly danceable]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Final Drop]\n[Biggest but cleanest drop]\n[Main ascending four note melody fully developed]\n[Notes: C Eb G Bb]\n[Warm supersaw lead, rich chords and powerful controlled bass]\n[One dramatic low violin accent]\n[One last crow call]\n[End with the melody echoing out softly]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "rifle-warm-v2",
+    "title": "Rifle Warm (v2)",
+    "src": "tracks/rifle-warm-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Warm melodic EDM; generator sang ta ta as soft vocal instead of gunfire.",
+    "durationSec": 191,
+    "bpm": 128,
+    "tags": [
+      "melodic edm",
+      "edm",
+      "warm",
+      "vocal",
+      "128 bpm"
+    ],
+    "cover": "covers/ta-warm.svg",
+    "style": "Clean mix with controlled dynamics. Keep the kick and bass separate from the synths. Use moderate loudness, limited distortion and no brickwall overcompression. The arrangement must breathe, with clear pauses and contrast between sections. Melody and harmony are more important than raw heaviness. Warm dark adult club tone: rich low mid leads, soft low register violin, deep sidechained bass. Opening MUST be automatic gunfire: vocalized rapid fire plus machine gun percussion as the first bars, then melodic drop. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No quiet buried SFX, no squeaky plucks, no ice highs, no parade, no march.",
+    "prompt": "[OPENING GUNFIRE IDENTITY]\n[No melodic synth yet]\n[No soft pad yet]\n[First bars are gunfire only]\n[Rapid machine gun percussion hits, dry metallic, automatic rifle tempo]\n[Vocalist imitates automatic fire out loud, aggressive and clear]\nТа та та та та та та\nТа та та та\n[Metallic mag click]\n[One beat silence]\n[Hard cut into the drop]\n[The words above are performed as gunfire imitation, not sung melody]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Melodic EDM Drop]\n[Warm repeating synth hook in low mids]\n[Main four note melody: D F A C]\n[Wide euphoric supersaw chords, smooth not piercing]\n[Clean sidechained bass and controlled punchy kick]\n[The melody must be the main focus]\n[Body bounce from bass and sidechain]\n[No gunfire inside this drop]\n[FORBIDDEN: squeaky plucks]\n[FORBIDDEN: ice high leads]\n[FORBIDDEN: parade or march feel]\n\n[Breakdown]\n[Remove the kick and heavy bass]\n[Keep warm piano chords, dark pad and the main melody played quietly]\n[Subtle low violin harmony]\n[Emotional and spacious atmosphere]\n\n[Build Up]\n[Bring back the warm melody]\n[Add snare roll, rising warm synth and low violin lift]\n[Hats get busier so it feels faster]\n[Vocal gunfire imitation again, short]\nТа та та та\n[Machine gun percussion accent]\n[Short silence before the drop]\n\n[Second Melodic Drop]\n[Full euphoric warm synth melody]\n[Stronger clean bass and punchy drums]\n[Wide layered chords, smooth tops]\n[Busier groove than Drop 1]\n[Melody answer notes: F A C E]\n[Catchy, emotional and highly danceable]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Final Drop]\n[Biggest but cleanest drop]\n[Main ascending four note melody fully developed]\n[Notes: A C E G]\n[Warm supersaw lead, rich chords and powerful controlled bass]\n[One dramatic low violin accent]\n[End with the melody echoing out softly]",
+    "lyrics": [
+      "Та та та та та та та",
+      "Та та та та",
+      "Диджей Зууббастик"
+    ],
+    "id": "ta-warm",
+    "title": "Ta Warm",
+    "src": "tracks/ta-warm.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Warm melodic EDM; generator sang ta ta as soft vocal instead of gunfire.",
+    "durationSec": 207,
+    "bpm": 128,
+    "tags": [
+      "melodic edm",
+      "edm",
+      "warm",
+      "vocal",
+      "128 bpm"
+    ],
+    "cover": "covers/ta-warm.svg",
+    "style": "Clean mix with controlled dynamics. Keep the kick and bass separate from the synths. Use moderate loudness, limited distortion and no brickwall overcompression. The arrangement must breathe, with clear pauses and contrast between sections. Melody and harmony are more important than raw heaviness. Warm dark adult club tone: rich low mid leads, soft low register violin, deep sidechained bass. Opening MUST be automatic gunfire: vocalized rapid fire plus machine gun percussion as the first bars, then melodic drop. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No quiet buried SFX, no squeaky plucks, no ice highs, no parade, no march.",
+    "prompt": "[OPENING GUNFIRE IDENTITY]\n[No melodic synth yet]\n[No soft pad yet]\n[First bars are gunfire only]\n[Rapid machine gun percussion hits, dry metallic, automatic rifle tempo]\n[Vocalist imitates automatic fire out loud, aggressive and clear]\nТа та та та та та та\nТа та та та\n[Metallic mag click]\n[One beat silence]\n[Hard cut into the drop]\n[The words above are performed as gunfire imitation, not sung melody]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Melodic EDM Drop]\n[Warm repeating synth hook in low mids]\n[Main four note melody: D F A C]\n[Wide euphoric supersaw chords, smooth not piercing]\n[Clean sidechained bass and controlled punchy kick]\n[The melody must be the main focus]\n[Body bounce from bass and sidechain]\n[No gunfire inside this drop]\n[FORBIDDEN: squeaky plucks]\n[FORBIDDEN: ice high leads]\n[FORBIDDEN: parade or march feel]\n\n[Breakdown]\n[Remove the kick and heavy bass]\n[Keep warm piano chords, dark pad and the main melody played quietly]\n[Subtle low violin harmony]\n[Emotional and spacious atmosphere]\n\n[Build Up]\n[Bring back the warm melody]\n[Add snare roll, rising warm synth and low violin lift]\n[Hats get busier so it feels faster]\n[Vocal gunfire imitation again, short]\nТа та та та\n[Machine gun percussion accent]\n[Short silence before the drop]\n\n[Second Melodic Drop]\n[Full euphoric warm synth melody]\n[Stronger clean bass and punchy drums]\n[Wide layered chords, smooth tops]\n[Busier groove than Drop 1]\n[Melody answer notes: F A C E]\n[Catchy, emotional and highly danceable]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[Final Drop]\n[Biggest but cleanest drop]\n[Main ascending four note melody fully developed]\n[Notes: A C E G]\n[Warm supersaw lead, rich chords and powerful controlled bass]\n[One dramatic low violin accent]\n[End with the melody echoing out softly]",
+    "lyrics": [
+      "Та та та та та та та",
+      "Та та та та",
+      "Диджей Зууббастик"
+    ],
+    "id": "ta-warm-v2",
+    "title": "Ta Warm (v2)",
+    "src": "tracks/ta-warm-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Dark electro club with loud rave air raid siren hook.",
+    "durationSec": 194,
+    "bpm": 140,
+    "tags": [
+      "electro",
+      "edm",
+      "rave",
+      "siren",
+      "140 bpm",
+      "club"
+    ],
+    "cover": "covers/siren-electro.svg",
+    "style": "Dark electro club banger, 140 BPM, cold and mean, not warm melodic. Rave air raid siren is a main hook spice. Rolling syncopated electro bass, punchy kick, strong sidechain bounce, shuffled hats, metallic stabs, short acid flicks. Club Hard Count open then siren scream into the drop. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No warm piano ballad mood, no soft violin romance, no euphoric melodic EDM wallpaper, no Crow Melody clone, no parade, no march, no gunfire Foley.",
+    "prompt": "[OPEN]\n[Kick alone in the dark]\n[Floor tom avalanche]\n[Rising rave air raid siren, loud and clear]\n[Siren is a synth siren scream, unmistakable]\n[One beat hole]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[DROP 1]\n[Dark electro club smash]\n[Syncopated rolling bass carries the groove]\n[Punchy kick]\n[Strong sidechain bounce]\n[Metallic rave stabs]\n[Short acid flick]\n[Siren answers every 8 bars as a hook stab, not constant]\n[Hook notes: A C E G]\n[Body pump, not headbang only]\n[About 30 seconds]\n\n[BREAKDOWN]\n[Kick out]\n[Filtered bass pulse]\n[Long siren swell rising]\n[Cold space]\n[Tension]\n\n[BUILD]\n[Snare roll accelerates]\n[Siren climbs higher]\n[Bass pulses faster]\n[One beat silence]\n\n[DROP 2]\n[Bigger and denser]\n[New bass figure]\n[New stab notes: C Eb G Bb]\n[Busier hats]\n[Siren hits on the first bar then stops]\n[Must feel faster than Drop 1]\n[About 35 seconds]\n\n[FINAL]\n[Heaviest bass]\n[Short siren scream]\n[Hard clean cut]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "siren-electro",
+    "title": "Siren Electro",
+    "src": "tracks/siren-electro.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Dark electro club with loud rave air raid siren hook.",
+    "durationSec": 199,
+    "bpm": 140,
+    "tags": [
+      "electro",
+      "edm",
+      "rave",
+      "siren",
+      "140 bpm",
+      "club"
+    ],
+    "cover": "covers/siren-electro.svg",
+    "style": "Dark electro club banger, 140 BPM, cold and mean, not warm melodic. Rave air raid siren is a main hook spice. Rolling syncopated electro bass, punchy kick, strong sidechain bounce, shuffled hats, metallic stabs, short acid flicks. Club Hard Count open then siren scream into the drop. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, zero hiss, zero mud, zero artifacts, zero lo fi dirt, zero clipping. No warm piano ballad mood, no soft violin romance, no euphoric melodic EDM wallpaper, no Crow Melody clone, no parade, no march, no gunfire Foley.",
+    "prompt": "[OPEN]\n[Kick alone in the dark]\n[Floor tom avalanche]\n[Rising rave air raid siren, loud and clear]\n[Siren is a synth siren scream, unmistakable]\n[One beat hole]\n\n[DJ Vocal Tag]\nДиджей Зууббастик\n\n[DROP 1]\n[Dark electro club smash]\n[Syncopated rolling bass carries the groove]\n[Punchy kick]\n[Strong sidechain bounce]\n[Metallic rave stabs]\n[Short acid flick]\n[Siren answers every 8 bars as a hook stab, not constant]\n[Hook notes: A C E G]\n[Body pump, not headbang only]\n[About 30 seconds]\n\n[BREAKDOWN]\n[Kick out]\n[Filtered bass pulse]\n[Long siren swell rising]\n[Cold space]\n[Tension]\n\n[BUILD]\n[Snare roll accelerates]\n[Siren climbs higher]\n[Bass pulses faster]\n[One beat silence]\n\n[DROP 2]\n[Bigger and denser]\n[New bass figure]\n[New stab notes: C Eb G Bb]\n[Busier hats]\n[Siren hits on the first bar then stops]\n[Must feel faster than Drop 1]\n[About 35 seconds]\n\n[FINAL]\n[Heaviest bass]\n[Short siren scream]\n[Hard clean cut]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "siren-electro-v2",
+    "title": "Siren Electro (v2)",
+    "src": "tracks/siren-electro-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Dark hybrid EDM with glitch chops; solid but low sticky trigger.",
+    "durationSec": 238,
+    "bpm": 136,
+    "tags": [
+      "edm",
+      "dark edm",
+      "bass",
+      "glitch",
+      "136 bpm"
+    ],
+    "cover": "covers/sticky-drop.svg",
+    "style": "[dark EDM] [hybrid] [bass music] [electronic] [dance] [BPM 136] [modern] [underground] [hypnotic] [intense] [dynamic arrangement] [complex arrangement] [energy progression] [polished] [studio quality] [high fidelity] [punchy mix] [wide mix] [deep low end] [heavy sidechain] [mono bass] [no clipping] [professional mastering] [reese bass] [sub bass] [hard hitting bass] [punchy kick] [fast hi hats] [glitch percussion] [analog synth] [dark arpeggio] [vocal chops] [no singing] [no lyrics] [no choir] [no guitar] [no piano] [no violin] [no long intro] [no boring arrangement] [no generic drop] [no repetitive melody] [no parade] [no march]",
+    "prompt": "[INSTANT START]\n[NO INTRO]\n[instrumental]\n[no singing]\n[no lyrics]\n\n[IMPACT]\n[WHOOSH]\n[vocal chops]\n[glitch effects]\n[HARD STOP]\n[SILENCE]\n\n[spoken word]\n[male vocal]\n[megaphone voice]\n[short staccato vocal]\nДиджей Зууббастик\n\n[section: drop]\n[DROP 1]\n[KEY: A MINOR]\n[4/4]\n[SYNCOPATED]\n[OFFBEAT]\n[groovy]\n[driving rhythm]\n[reese bass]\n[sub bass]\n[punchy kick]\n[open hi hat]\n[clap]\n[heavy sidechain]\n[dark arpeggio]\n[lead synth]\n[STAB]\n[MEMORABLE HOOK]\n[dense arrangement]\n[wide stereo]\n[About 20 seconds then leave]\n\n[CUT TO SILENCE]\n[DRAMATIC PAUSE]\n\n[section: breakdown]\n[BREAKDOWN]\n[HALF TIME]\n[SPARSE]\n[REMOVE DRUMS]\n[filtered reese pulse]\n[dark ambient]\n[vocal chops]\n[REVERSE]\n[build tension]\n\n[section: bridge]\n[BEAT SWITCH]\n[TEMPO CHANGE feel denser]\n[FAST BUILD UP]\n[PRE DROP TENSION]\n[RISER]\n[rolling drums]\n[double time drums]\n[stutter effects]\n[glitch percussion]\n[ADD LAYERS]\n[drop with silence]\n\n[section: drop]\n[DROP 2]\n[unexpected drop]\n[KEY: C MINOR]\n[DOUBLE TIME]\n[NEW variation]\n[distorted bass]\n[fat bass]\n[aggressive drums]\n[fast hi hats]\n[percussion fills]\n[dark synth]\n[arpeggio variation]\n[call and response]\n[bass and stab trade hits]\n[MORE energy than DROP 1]\n[dense arrangement]\n[About 30 seconds]\n\n[TAPE STOP]\n[GLITCH]\n[SILENCE]\n\n[FINAL DROP]\n[drop climax]\n[KEY: E MINOR]\n[explosive drop]\n[WALL OF SOUND]\n[rumbling bass]\n[heavy drums]\n[final climax]\n[vocal chops one shot]\n[HARD ENDING]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "sticky-drop",
+    "title": "Sticky Drop",
+    "src": "tracks/sticky-drop.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Dark hybrid EDM with glitch chops; solid but low sticky trigger.",
+    "durationSec": 232,
+    "bpm": 136,
+    "tags": [
+      "edm",
+      "dark edm",
+      "bass",
+      "glitch",
+      "136 bpm"
+    ],
+    "cover": "covers/sticky-drop.svg",
+    "style": "[dark EDM] [hybrid] [bass music] [electronic] [dance] [BPM 136] [modern] [underground] [hypnotic] [intense] [dynamic arrangement] [complex arrangement] [energy progression] [polished] [studio quality] [high fidelity] [punchy mix] [wide mix] [deep low end] [heavy sidechain] [mono bass] [no clipping] [professional mastering] [reese bass] [sub bass] [hard hitting bass] [punchy kick] [fast hi hats] [glitch percussion] [analog synth] [dark arpeggio] [vocal chops] [no singing] [no lyrics] [no choir] [no guitar] [no piano] [no violin] [no long intro] [no boring arrangement] [no generic drop] [no repetitive melody] [no parade] [no march]",
+    "prompt": "[INSTANT START]\n[NO INTRO]\n[instrumental]\n[no singing]\n[no lyrics]\n\n[IMPACT]\n[WHOOSH]\n[vocal chops]\n[glitch effects]\n[HARD STOP]\n[SILENCE]\n\n[spoken word]\n[male vocal]\n[megaphone voice]\n[short staccato vocal]\nДиджей Зууббастик\n\n[section: drop]\n[DROP 1]\n[KEY: A MINOR]\n[4/4]\n[SYNCOPATED]\n[OFFBEAT]\n[groovy]\n[driving rhythm]\n[reese bass]\n[sub bass]\n[punchy kick]\n[open hi hat]\n[clap]\n[heavy sidechain]\n[dark arpeggio]\n[lead synth]\n[STAB]\n[MEMORABLE HOOK]\n[dense arrangement]\n[wide stereo]\n[About 20 seconds then leave]\n\n[CUT TO SILENCE]\n[DRAMATIC PAUSE]\n\n[section: breakdown]\n[BREAKDOWN]\n[HALF TIME]\n[SPARSE]\n[REMOVE DRUMS]\n[filtered reese pulse]\n[dark ambient]\n[vocal chops]\n[REVERSE]\n[build tension]\n\n[section: bridge]\n[BEAT SWITCH]\n[TEMPO CHANGE feel denser]\n[FAST BUILD UP]\n[PRE DROP TENSION]\n[RISER]\n[rolling drums]\n[double time drums]\n[stutter effects]\n[glitch percussion]\n[ADD LAYERS]\n[drop with silence]\n\n[section: drop]\n[DROP 2]\n[unexpected drop]\n[KEY: C MINOR]\n[DOUBLE TIME]\n[NEW variation]\n[distorted bass]\n[fat bass]\n[aggressive drums]\n[fast hi hats]\n[percussion fills]\n[dark synth]\n[arpeggio variation]\n[call and response]\n[bass and stab trade hits]\n[MORE energy than DROP 1]\n[dense arrangement]\n[About 30 seconds]\n\n[TAPE STOP]\n[GLITCH]\n[SILENCE]\n\n[FINAL DROP]\n[drop climax]\n[KEY: E MINOR]\n[explosive drop]\n[WALL OF SOUND]\n[rumbling bass]\n[heavy drums]\n[final climax]\n[vocal chops one shot]\n[HARD ENDING]",
+    "lyrics": [
+      "Диджей Зууббастик"
+    ],
+    "id": "sticky-drop-v2",
+    "title": "Sticky Drop (v2)",
+    "src": "tracks/sticky-drop-v2.mp3"
   }
 ]
