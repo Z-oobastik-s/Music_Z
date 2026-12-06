@@ -2407,6 +2407,8 @@ button img, a img {
 .player-time span { opacity: 0.55; }
 .player-time time { color: var(--muted); }
 
+.player-more { display: none; }
+
 .player-side {
   display: flex;
   align-items: center;
@@ -2708,27 +2710,26 @@ button img, a img {
   :root, [data-theme="dark"], [data-theme="light"] {
     --gap: 8px;
     --player-h: auto;
-    --player-clearance: calc(168px + env(safe-area-inset-bottom, 0px));
+    --player-clearance: calc(72px + env(safe-area-inset-bottom, 0px));
   }
 
-  html, body, #app {
+  /* One scrollport: the document. body and #app must NOT be scroll containers,
+     or Chrome on Android eats the finger swipe and the page never moves. */
+  html {
     height: auto;
-    min-height: 100%;
     overflow-x: hidden;
     overflow-y: auto;
-    touch-action: pan-y;
-    overscroll-behavior-y: contain;
-    -webkit-overflow-scrolling: touch;
+    touch-action: auto;
+    overscroll-behavior-y: auto;
   }
-  html.is-scroll-lock,
-  html.is-scroll-lock body {
+  body, #app {
+    height: auto;
+    min-height: 100%;
+    overflow: visible;
+    touch-action: auto;
+  }
+  html.is-scroll-lock {
     overflow: hidden;
-  }
-  html.is-scroll-lock body {
-    position: fixed;
-    left: 0;
-    right: 0;
-    width: 100%;
   }
 
   .shell {
@@ -2757,12 +2758,6 @@ button img, a img {
     width: 2.5rem;
     height: 2.5rem;
     flex-shrink: 0;
-  }
-  html, body, #app {
-    overflow: auto;
-    height: auto;
-    min-height: 100%;
-    overscroll-behavior-y: contain;
   }
   .main {
     height: auto;
@@ -2861,9 +2856,9 @@ button img, a img {
     min-height: 2.2rem;
   }
   .chip {
-    min-height: 2rem;
-    padding: 0.35rem 0.7rem;
-    font-size: 0.62rem;
+    min-height: 1.7rem;
+    padding: 0.22rem 0.55rem;
+    font-size: 0.58rem;
     letter-spacing: 0.04em;
   }
   .chip-src {
@@ -2873,16 +2868,18 @@ button img, a img {
     opacity: 0.28;
   }
   .ico-btn {
-    width: 2.35rem;
-    height: 2.35rem;
+    width: 2rem;
+    height: 2rem;
   }
   .track-main .ico-btn {
-    width: 2.35rem;
-    height: 2.35rem;
+    width: 2rem;
+    height: 2rem;
+  }
+  .track-item {
+    padding: 0.4rem 0.45rem 0.35rem;
   }
 
-  /* Mini player: title row, transport row, seek row, volume row.
-     Title never shares a row with the transport, so it cannot paint over the buttons. */
+  /* Compact bar. Extra controls live in .is-expanded so the list stays visible. */
   .player {
     left: 0;
     right: 0;
@@ -2890,21 +2887,18 @@ button img, a img {
     height: auto;
     min-height: 0;
     overflow: hidden;
-    align-items: stretch;
-    border-radius: 18px 18px 0 0;
+    align-items: center;
+    border-radius: 16px 16px 0 0;
     border-bottom: 0;
-    padding: 0.5rem 0.7rem calc(0.45rem + var(--safe-bottom));
-    background: color-mix(in srgb, var(--panel) 92%, black);
+    padding: 0.4rem 0.55rem calc(0.35rem + var(--safe-bottom));
+    background: color-mix(in srgb, var(--panel) 94%, black);
+    box-shadow: 0 -10px 28px rgba(0, 0, 0, 0.45);
   }
   .player-row {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas:
-      "now queue"
-      "ctrl ctrl"
-      "seek time"
-      "vol vol";
-    gap: 0.28rem 0.45rem;
+    grid-template-columns: minmax(0, 1fr) 2.35rem 2.6rem 2.35rem 2.1rem;
+    grid-template-areas: "now prev play next more";
+    gap: 0.1rem 0.15rem;
     align-items: center;
     width: 100%;
     min-width: 0;
@@ -2912,73 +2906,96 @@ button img, a img {
   .now-play {
     grid-area: now;
     min-width: 0;
-    width: auto;
-    max-width: 100%;
     overflow: hidden;
+    gap: 0.45rem;
+    cursor: pointer;
   }
-  .now-play img {
-    width: 40px;
-    height: 40px;
+  .now-play img { width: 42px; height: 42px; border-radius: 8px; }
+  .now-play strong { font-size: 0.78rem; }
+  .now-play span { font-size: 0.64rem; }
+  .player-ctrl { display: contents; }
+  .player-ctrl [data-shuffle],
+  .player-ctrl [data-repeat] { display: none; }
+  .player-ctrl [data-prev] { grid-area: prev; }
+  .player-ctrl [data-next] { grid-area: next; }
+  .player-ctrl .play-main { grid-area: play; width: 2.5rem; height: 2.5rem; }
+  .player-ctrl button { width: 2.3rem; height: 2.3rem; }
+  .player-more {
+    grid-area: more;
+    display: grid;
+    place-items: center;
+    width: 2.1rem;
+    height: 2.1rem;
+    border: 0;
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+    border-radius: 999px;
   }
-  .now-play strong,
-  .now-play span {
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+  .player-more svg { transition: transform 0.2s ease; }
+  .wave-seek,
+  .player-time,
+  .player-side { display: none; }
+
+  .player.is-expanded {
+    align-items: stretch;
+    padding-top: 0.55rem;
   }
-  .player-ctrl {
-    grid-area: ctrl;
+  .player.is-expanded .player-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "now more"
+      "ctrl ctrl"
+      "seek time"
+      "vol vol";
+    gap: 0.35rem 0.4rem;
+  }
+  .player.is-expanded .player-ctrl {
     display: flex;
+    grid-area: ctrl;
     width: 100%;
     justify-content: space-between;
-    gap: 0.15rem;
   }
-  .player-ctrl button {
-    width: 2.5rem;
-    height: 2.5rem;
-    flex: 0 0 auto;
-  }
-  .player-ctrl .play-main {
-    width: 2.85rem;
-    height: 2.85rem;
-  }
-  .player-side {
-    display: contents;
-  }
-  .player-side > svg { display: none; }
-  .player-side .queue-btn {
-    grid-area: queue;
-    width: 2.5rem;
-    height: 2.5rem;
-    justify-self: end;
-  }
-  .player-side input[type="range"] {
-    display: block;
-    grid-area: vol;
-    width: 100%;
-    min-width: 0;
-    height: 1.6rem;
-    margin: 0;
-  }
-  .wave-seek {
+  .player.is-expanded .player-ctrl [data-shuffle],
+  .player.is-expanded .player-ctrl [data-repeat] { display: grid; }
+  .player.is-expanded .player-more svg { transform: rotate(180deg); }
+  .player.is-expanded .wave-seek {
+    display: flex;
     grid-area: seek;
-    display: flex;
     min-width: 0;
-    width: auto;
   }
-  .player-time {
-    grid-area: time;
+  .player.is-expanded .player-time {
     display: flex;
+    grid-area: time;
     justify-self: end;
     font-size: 0.62rem;
     white-space: nowrap;
   }
-  .wave-wrap { height: 26px; }
+  .player.is-expanded .player-side {
+    display: grid;
+    grid-area: vol;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 0.35rem;
+    width: 100%;
+  }
+  .player.is-expanded .player-side > svg { display: none; }
+  .player.is-expanded .player-side input[type="range"] {
+    display: block;
+    width: 100%;
+    height: 1.5rem;
+    margin: 0;
+  }
+  .player.is-expanded .player-side .queue-btn {
+    width: 2.3rem;
+    height: 2.3rem;
+  }
+  .wave-wrap { height: 22px; }
 
   .hero-art,
   .hero-banner {
-    height: 118px;
-    grid-template-columns: minmax(0, 1fr) minmax(120px, 48%);
+    height: 88px;
+    grid-template-columns: minmax(0, 1fr) minmax(110px, 46%);
   }
   .hero-brand { padding: 0.45rem 0.3rem 0.45rem 0.7rem; gap: 0.22rem; }
   .hero-brand-mark { max-height: 54px; }
@@ -3044,7 +3061,6 @@ button img, a img {
 
 @media (max-width: 980px) and (orientation: landscape) {
   .hero-art,
-  .hero-banner { height: 72px; }
-  .player-side input[type="range"] { display: none; }
-  .player-row { grid-template-areas: "now queue" "ctrl ctrl" "seek time"; }
+  .hero-banner { height: 64px; }
+  .player.is-expanded .player-side input[type="range"] { display: none; }
 }

@@ -411,6 +411,9 @@ function render(tracks: Track[]): void {
           <input type="range" min="0" max="100" value="88" data-vol aria-label="Громкость" />
           <button type="button" class="queue-btn" data-queue title="Очередь">${ICONS.queue}</button>
         </div>
+        <button type="button" class="player-more" data-player-more aria-expanded="false" title="Открыть плеер" aria-label="Открыть плеер">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 14l6-6 6 6"/></svg>
+        </button>
       </div>
     </footer>
 
@@ -548,7 +551,6 @@ function render(tracks: Track[]): void {
     if (scrollLocks === 0) {
       scrollLockY = window.scrollY;
       document.documentElement.classList.add("is-scroll-lock");
-      document.body.style.top = `-${scrollLockY}px`;
     }
     scrollLocks += 1;
   }
@@ -557,7 +559,6 @@ function render(tracks: Track[]): void {
     scrollLocks = Math.max(0, scrollLocks - 1);
     if (scrollLocks > 0) return;
     document.documentElement.classList.remove("is-scroll-lock");
-    document.body.style.top = "";
     window.scrollTo(0, scrollLockY);
   }
 
@@ -1467,6 +1468,7 @@ function render(tracks: Track[]): void {
   for (const el of [listEl, listMusicEl, lyricsEl, app.querySelector(".stage-mid")].filter(Boolean)) {
     el!.addEventListener("scroll", onUiScroll, { passive: true });
   }
+  window.addEventListener("scroll", onUiScroll, { passive: true });
 
   listEl.addEventListener("click", onTrackListClick);
   listMusicEl.addEventListener("click", onTrackListClick);
@@ -1632,7 +1634,22 @@ function render(tracks: Track[]): void {
   paintDeco();
 
   const playerBar = app.querySelector<HTMLElement>("footer.player");
+  const moreBtn = app.querySelector<HTMLButtonElement>("[data-player-more]");
   let lastPlayerH = 0;
+  const setPlayerExpanded = (open: boolean): void => {
+    if (!playerBar) return;
+    playerBar.classList.toggle("is-expanded", open);
+    moreBtn?.setAttribute("aria-expanded", open ? "true" : "false");
+    lastPlayerH = 0;
+    requestAnimationFrame(syncPlayerClearance);
+  };
+  moreBtn?.addEventListener("click", () => {
+    setPlayerExpanded(!playerBar?.classList.contains("is-expanded"));
+  });
+  playerBar?.querySelector(".now-play")?.addEventListener("click", () => {
+    if (!window.matchMedia("(max-width: 980px)").matches) return;
+    setPlayerExpanded(!playerBar.classList.contains("is-expanded"));
+  });
   const syncPlayerClearance = (): void => {
     if (!playerBar || !window.matchMedia("(max-width: 980px)").matches) return;
     const h = Math.ceil(playerBar.getBoundingClientRect().height);
