@@ -1595,6 +1595,23 @@ function render(tracks: Track[]): void {
   paintLyrics();
   paintDeco();
 
+  const playerBar = app.querySelector<HTMLElement>("footer.player") ?? document.querySelector<HTMLElement>("footer.player");
+  const syncPlayerClearance = (): void => {
+    const el = playerBar ?? document.querySelector<HTMLElement>("footer.player");
+    if (!el) return;
+    const h = Math.ceil(el.getBoundingClientRect().height);
+    if (h > 0) {
+      document.documentElement.style.setProperty("--player-h", `${h}px`);
+    }
+  };
+  syncPlayerClearance();
+  requestAnimationFrame(syncPlayerClearance);
+  window.addEventListener("resize", syncPlayerClearance, { passive: true });
+  window.visualViewport?.addEventListener("resize", syncPlayerClearance, { passive: true });
+  if (typeof ResizeObserver !== "undefined" && playerBar) {
+    new ResizeObserver(syncPlayerClearance).observe(playerBar);
+  }
+
   if (deep?.id) {
     requestAnimationFrame(() => {
       app.querySelector<HTMLElement>(`.track-item[data-id="${CSS.escape(deep.id)}"]`)?.scrollIntoView({
