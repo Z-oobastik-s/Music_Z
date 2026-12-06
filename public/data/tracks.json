@@ -7310,5 +7310,498 @@
     "id": "sticky-drop-v2",
     "title": "Sticky Drop (v2)",
     "src": "tracks/sticky-drop-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Warehouse tech house into denser EDM rave; filter open then mute bomb.",
+    "bpm": 126,
+    "tags": [
+      "edm",
+      "rave",
+      "tech house",
+      "techno",
+      "126 bpm",
+      "warehouse"
+    ],
+    "cover": "covers/filter-mute.svg",
+    "style": "EDM, rave, peak time techno, tech house, club, dance, groovy, hypnotic, dark stylish warehouse, 126 BPM, rolling offbeat bass, body sidechain first, dry punchy kick under bass, tribal tom ghost notes, open hat swing, filter disco sweep into full floor, hard mute bomb mid track, second half denser rave, rubber band twang synth spice, studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, no hiss, no mud, no artifacts, no lo fi dirt, no clipping, almost instrumental, one short DJ tag only, no singing, no female voice, no choir, no neural pop singer, no soft ballad, no piano, no violin, no crow, no brass, no parade, no march, no holiday, no slap house clone, no Reese essay, no Club Hard Count open",
+    "prompt": "[Adult warehouse EDM rave]\n[Groove on from second zero]\n[No dark kick trailer]\n[No parade]\n[No singing anywhere after the tag]\n\n[Filter closed groove]\n[Offbeat rolling bass already pumping]\n[Kick under the bass]\n[Tribal tom ghosts]\n[Hat swing]\n[Filter opens over sixteen bars]\n[Rubber band twang synth once when filter opens]\n\n[DJ Tag once only]\n[Dry short male bark then silence]\nDJ Зууббастик\n\n[Floor fully open]\n[Hypnotic tech house body bounce]\n[EDM rave stab motif notes: F# A C# E]\n[Bass keeps moving hips]\n[About forty seconds continuous groove]\n[No vocal]\n\n[Hard mute bomb]\n[Everything dies for one bar]\n[Rubber band twang in the hole]\n[No countdown chant]\n[No breakdown soft bed]\n\n[Second half denser]\n[Same 126 BPM]\n[Must feel faster denser than first floor]\n[Busier hats]\n[More bass notes]\n[New rave stab answer notes: A C E G]\n[Wider sidechain]\n[Peak time techno pressure]\n[About forty five seconds]\n[No vocal]\n\n[Outro]\n[Filter closes]\n[Bass alone four bars]\n[Hard cut]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "durationSec": 200,
+    "id": "filter-mute",
+    "title": "Filter Mute",
+    "src": "tracks/filter-mute.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Warehouse tech house into denser EDM rave; filter open then mute bomb.",
+    "bpm": 126,
+    "tags": [
+      "edm",
+      "rave",
+      "tech house",
+      "techno",
+      "126 bpm",
+      "warehouse"
+    ],
+    "cover": "covers/filter-mute.svg",
+    "style": "EDM, rave, peak time techno, tech house, club, dance, groovy, hypnotic, dark stylish warehouse, 126 BPM, rolling offbeat bass, body sidechain first, dry punchy kick under bass, tribal tom ghost notes, open hat swing, filter disco sweep into full floor, hard mute bomb mid track, second half denser rave, rubber band twang synth spice, studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, no hiss, no mud, no artifacts, no lo fi dirt, no clipping, almost instrumental, one short DJ tag only, no singing, no female voice, no choir, no neural pop singer, no soft ballad, no piano, no violin, no crow, no brass, no parade, no march, no holiday, no slap house clone, no Reese essay, no Club Hard Count open",
+    "prompt": "[Adult warehouse EDM rave]\n[Groove on from second zero]\n[No dark kick trailer]\n[No parade]\n[No singing anywhere after the tag]\n\n[Filter closed groove]\n[Offbeat rolling bass already pumping]\n[Kick under the bass]\n[Tribal tom ghosts]\n[Hat swing]\n[Filter opens over sixteen bars]\n[Rubber band twang synth once when filter opens]\n\n[DJ Tag once only]\n[Dry short male bark then silence]\nDJ Зууббастик\n\n[Floor fully open]\n[Hypnotic tech house body bounce]\n[EDM rave stab motif notes: F# A C# E]\n[Bass keeps moving hips]\n[About forty seconds continuous groove]\n[No vocal]\n\n[Hard mute bomb]\n[Everything dies for one bar]\n[Rubber band twang in the hole]\n[No countdown chant]\n[No breakdown soft bed]\n\n[Second half denser]\n[Same 126 BPM]\n[Must feel faster denser than first floor]\n[Busier hats]\n[More bass notes]\n[New rave stab answer notes: A C E G]\n[Wider sidechain]\n[Peak time techno pressure]\n[About forty five seconds]\n[No vocal]\n\n[Outro]\n[Filter closes]\n[Bass alone four bars]\n[Hard cut]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "durationSec": 202,
+    "id": "filter-mute-v2",
+    "title": "Filter Mute (v2)",
+    "src": "tracks/filter-mute-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Modern club EDM with DJ hard cuts; crown phrase Рам пам пам then instant drop.",
+    "bpm": 130,
+    "tags": [
+      "edm",
+      "rave",
+      "bass house",
+      "club",
+      "130 bpm"
+    ],
+    "cover": "covers/ram-pam.svg",
+    "style": "EDM, rave, bass house, club, dance, groovy, modern 2020s club mix, 130 BPM, rolling syncopated bass, body sidechain first, kick tucked under bass, dry club drums, no festival trailer, no 2010s big room build, DJ hard cuts, micro edits, filter LFO pump as transition, pitch drop whip then snap, phrase then instant drop zero build fluff, vinyl needle rip spice, studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, no hiss, no mud, no artifacts, no lo fi dirt, no clipping, almost instrumental, spoken crown phrases only, dry close shout no melody, no female, no choir, no neural pop singer, no auto tune shine, no soft ballad, no piano, no violin, no crow, no brass, no parade, no march, no snare roll riser, no reverse cymbal climb, no white noise festival build",
+    "prompt": "[Modern club EDM rave]\n[Transitions = hard DJ cuts and micro edits, not 2019 festival builds]\n[Forbidden transition tools: snare roll climb, white noise riser, reverse cymbal swell, long tension trailer]\n[Groove first always]\n[No melodic singing]\n[No neural pop voice]\n\n[Open already dancing]\n[Bass rolling from bar one]\n[Kick under bass]\n[Dry hats]\n[Vinyl needle rip once]\n[8 bars then cut]\n\n[DJ Tag]\n[One dry spoken word only]\nDJ Зууббастик\n\n[Drop 1 groove]\n[Bass house body bounce]\n[Syncopated bass notes: E G B D]\n[Sidechain pump]\n[EDM club energy]\n[About 20 bars]\n[Instrumental]\n\n[Transition 1: DJ hard cut]\n[Whole mix mute on the downbeat]\n[Bass alone answers two hits]\n[Hats re enter backwards for one bar]\n[Snap to full groove denser]\n[No riser]\n\n[Transition 2: filter LFO]\n[Lowpass LFO pumps eight bars]\n[Bass stays loud]\n[Kick ghosted]\n[Open filter on the hit with zero climb]\n\n[Mid floor]\n[New bass figure notes: F# A C# E]\n[Busier hats]\n[16 bars]\n[Instrumental]\n\n[Crown weapon]\n[Dry close male shout]\n[Spoken rhythm on the kick]\n[Zero melody, zero auto tune]\n[Words only, then absolute silence]\n\nРам пам пам, суки\n\n[Zero build after the phrase]\n[No snare roll]\n[No riser]\n[One kick hole]\n[Instant nuclear drop]\n\n[Drop 2]\n[Same 130 BPM]\n[Must feel denser and nastier than Drop 1]\n[Chest bass more notes]\n[Wider EDM smash]\n[Stab answers: A C E G]\n[About 28 bars]\n[Instrumental after the hit]\n\n[Transition 3: pitch whip]\n[Whole mix pitch down whip one bar]\n[Snap back to pitch on the drop hit]\n[Vinyl needle rip]\n[Final denser 16 bars]\n[Hard cut end]\n\nРам пам пам",
+    "lyrics": [
+      "DJ Зууббастик",
+      "Рам пам пам, суки",
+      "Рам пам пам"
+    ],
+    "durationSec": 196,
+    "id": "ram-pam",
+    "title": "Ram Pam",
+    "src": "tracks/ram-pam.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Modern club EDM with DJ hard cuts; crown phrase Рам пам пам then instant drop.",
+    "bpm": 130,
+    "tags": [
+      "edm",
+      "rave",
+      "bass house",
+      "club",
+      "130 bpm"
+    ],
+    "cover": "covers/ram-pam.svg",
+    "style": "EDM, rave, bass house, club, dance, groovy, modern 2020s club mix, 130 BPM, rolling syncopated bass, body sidechain first, kick tucked under bass, dry club drums, no festival trailer, no 2010s big room build, DJ hard cuts, micro edits, filter LFO pump as transition, pitch drop whip then snap, phrase then instant drop zero build fluff, vinyl needle rip spice, studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, no hiss, no mud, no artifacts, no lo fi dirt, no clipping, almost instrumental, spoken crown phrases only, dry close shout no melody, no female, no choir, no neural pop singer, no auto tune shine, no soft ballad, no piano, no violin, no crow, no brass, no parade, no march, no snare roll riser, no reverse cymbal climb, no white noise festival build",
+    "prompt": "[Modern club EDM rave]\n[Transitions = hard DJ cuts and micro edits, not 2019 festival builds]\n[Forbidden transition tools: snare roll climb, white noise riser, reverse cymbal swell, long tension trailer]\n[Groove first always]\n[No melodic singing]\n[No neural pop voice]\n\n[Open already dancing]\n[Bass rolling from bar one]\n[Kick under bass]\n[Dry hats]\n[Vinyl needle rip once]\n[8 bars then cut]\n\n[DJ Tag]\n[One dry spoken word only]\nDJ Зууббастик\n\n[Drop 1 groove]\n[Bass house body bounce]\n[Syncopated bass notes: E G B D]\n[Sidechain pump]\n[EDM club energy]\n[About 20 bars]\n[Instrumental]\n\n[Transition 1: DJ hard cut]\n[Whole mix mute on the downbeat]\n[Bass alone answers two hits]\n[Hats re enter backwards for one bar]\n[Snap to full groove denser]\n[No riser]\n\n[Transition 2: filter LFO]\n[Lowpass LFO pumps eight bars]\n[Bass stays loud]\n[Kick ghosted]\n[Open filter on the hit with zero climb]\n\n[Mid floor]\n[New bass figure notes: F# A C# E]\n[Busier hats]\n[16 bars]\n[Instrumental]\n\n[Crown weapon]\n[Dry close male shout]\n[Spoken rhythm on the kick]\n[Zero melody, zero auto tune]\n[Words only, then absolute silence]\n\nРам пам пам, суки\n\n[Zero build after the phrase]\n[No snare roll]\n[No riser]\n[One kick hole]\n[Instant nuclear drop]\n\n[Drop 2]\n[Same 130 BPM]\n[Must feel denser and nastier than Drop 1]\n[Chest bass more notes]\n[Wider EDM smash]\n[Stab answers: A C E G]\n[About 28 bars]\n[Instrumental after the hit]\n\n[Transition 3: pitch whip]\n[Whole mix pitch down whip one bar]\n[Snap back to pitch on the drop hit]\n[Vinyl needle rip]\n[Final denser 16 bars]\n[Hard cut end]\n\nРам пам пам",
+    "lyrics": [
+      "DJ Зууббастик",
+      "Рам пам пам, суки",
+      "Рам пам пам"
+    ],
+    "durationSec": 207,
+    "id": "ram-pam-v2",
+    "title": "Ram Pam (v2)",
+    "src": "tracks/ram-pam-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Western bass EDM rave: desert duel SFX, bear roar, gunshot triggered drops.",
+    "bpm": 150,
+    "tags": [
+      "edm",
+      "rave",
+      "western",
+      "bass",
+      "150 bpm",
+      "club"
+    ],
+    "cover": "covers/bear-duel.svg",
+    "style": "Modern 2026 western bass EDM rave, 150 BPM, cinematic desert outlaw atmosphere but built for a powerful club. Start with a dry desert wind, one huge realistic bear roar, revolver cylinder click, hammer cock and a single sharp gunshot; the gunshot must trigger an immediate massive EDM drop. Use a deep groovy bassline, punchy kick, fast drums, crisp percussion, clean sub bass, distorted bass stabs and modern rave hits. Add western sounds as short foreground transitions: spurs, leather creaks, whip crack, metal impact, distant whistle and twangy electric guitar accents, never a full country song. Create large contrast between dusty western tension, sudden silence and explosive EDM returns. Use fake-outs, tape stops, reverse shots, glitch cuts and sub drops. Full varied arrangement, not a repetitive loop. Modern clean mix, controlled distortion, no sad melody, no retro 90s synths, no pop chorus, no DJ vocals.",
+    "prompt": "[WESTERN OPENING — SOUND EFFECTS ONLY]\n[Dry desert wind]\n[Distant empty desert atmosphere]\n[Leather creak]\n[Slow metal spur movement]\n[One huge realistic bear roar, close and unmistakable]\n[The roar echoes across the desert]\n[Revolver cylinder spins and locks]\n[Revolver hammer cock]\n[Complete silence for half a beat]\n[One sharp realistic gunshot]\n\n[DROP 1 — GUNSHOT TRIGGERS THE DROP]\n[The EDM drop starts instantly on the gunshot]\n[150 BPM]\n[Deep groovy bassline]\n[Punchy kick]\n[Fast club drums]\n[Crisp claps and rapid hi-hats]\n[Clean sub bass]\n[Sharp modern rave stabs]\n[Distorted bass accents]\n[Strong sidechain pumping]\n[The drop must feel like an explosion after a western duel]\n[No country melody]\n[No slow introduction]\n\n[DROP 1 — DESERT GROOVE]\n[Keep the EDM groove powerful and danceable]\n[Use short western twang accents between bass phrases]\n[Add whip crack as a rhythmic fill]\n[Add metal spur hit on an offbeat]\n[Use one short distant whistle]\n[Change the bass rhythm every four bars]\n[Do not repeat one loop for the entire section]\n\n[TRANSITION — FALSE SHOT]\n[Remove the kick suddenly]\n[Leave only a low bass pulse]\n[Revolver cylinder click]\n[Hammer cock]\n[No gunshot yet]\n[The listener expects a drop but nothing happens]\n[Short desert wind]\n[One close bear growl]\n[Metallic reverse impact]\n[One beat of silence]\n\n[DROP 2 — DELAYED IMPACT]\n[The real gunshot happens now]\n[Gunshot triggers a completely new EDM groove]\n[Heavier rolling bass]\n[Fast shuffled percussion]\n[New rave stab pattern]\n[Short distorted bass fills]\n[Whip crack and metal impact between phrases]\n[One loud bear roar at the end of the section]\n[Keep the sound modern and clean]\n\n[WESTERN BREAK — SHORT]\n[Remove all EDM drums for only four bars]\n[Dry desert wind]\n[Low western twang hit]\n[Boot steps in dust]\n[Revolver cylinder click]\n[Low bear breathing]\n[One deep growl]\n[No singing]\n[No country song]\n[No long atmospheric intro]\n\n[TRANSITION — DUEL FAKE-OUT]\n[Two quick revolver clicks]\n[Hammer cock]\n[Silence]\n[Short reverse gunshot]\n[Glitch rewind]\n[Tape stop]\n[Sudden sub drop]\n[One sharp real gunshot]\n\n[DROP 3 — MAIN RAVE RETURN]\n[Full EDM returns immediately after the gunshot]\n[Fastest and most energetic section]\n[Deep moving bass]\n[Powerful clean kick]\n[Rapid hi-hats]\n[Modern rave stabs]\n[Western twang used only as short accents]\n[Bear growl used as a rhythmic one-shot before every major transition]\n[Thunderous sub impacts]\n[No guitar solo]\n[No country melody]\n\n[FINAL WESTERN TRANSITION]\n[Everything cuts]\n[Desert wind returns for one second]\n[One enormous bear roar]\n[Revolver cylinder locks]\n[Hammer cock]\n[Very short silence]\n[Final gunshot]\n\n[FINAL DROP]\n[The final gunshot triggers the biggest EDM drop]\n[Maximum 150 BPM club energy]\n[New bass variation]\n[Fast drums and sharp rave fills]\n[One western whistle hit]\n[Whip crack]\n[Metal impact]\n[Bear roar layered only at the first impact]\n[Explosive clean ending]",
+    "lyrics": [],
+    "durationSec": 253,
+    "id": "bear-duel",
+    "title": "Bear Duel",
+    "src": "tracks/bear-duel.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Western bass EDM rave: desert duel SFX, bear roar, gunshot triggered drops.",
+    "bpm": 150,
+    "tags": [
+      "edm",
+      "rave",
+      "western",
+      "bass",
+      "150 bpm",
+      "club"
+    ],
+    "cover": "covers/bear-duel.svg",
+    "style": "Modern 2026 western bass EDM rave, 150 BPM, cinematic desert outlaw atmosphere but built for a powerful club. Start with a dry desert wind, one huge realistic bear roar, revolver cylinder click, hammer cock and a single sharp gunshot; the gunshot must trigger an immediate massive EDM drop. Use a deep groovy bassline, punchy kick, fast drums, crisp percussion, clean sub bass, distorted bass stabs and modern rave hits. Add western sounds as short foreground transitions: spurs, leather creaks, whip crack, metal impact, distant whistle and twangy electric guitar accents, never a full country song. Create large contrast between dusty western tension, sudden silence and explosive EDM returns. Use fake-outs, tape stops, reverse shots, glitch cuts and sub drops. Full varied arrangement, not a repetitive loop. Modern clean mix, controlled distortion, no sad melody, no retro 90s synths, no pop chorus, no DJ vocals.",
+    "prompt": "[WESTERN OPENING — SOUND EFFECTS ONLY]\n[Dry desert wind]\n[Distant empty desert atmosphere]\n[Leather creak]\n[Slow metal spur movement]\n[One huge realistic bear roar, close and unmistakable]\n[The roar echoes across the desert]\n[Revolver cylinder spins and locks]\n[Revolver hammer cock]\n[Complete silence for half a beat]\n[One sharp realistic gunshot]\n\n[DROP 1 — GUNSHOT TRIGGERS THE DROP]\n[The EDM drop starts instantly on the gunshot]\n[150 BPM]\n[Deep groovy bassline]\n[Punchy kick]\n[Fast club drums]\n[Crisp claps and rapid hi-hats]\n[Clean sub bass]\n[Sharp modern rave stabs]\n[Distorted bass accents]\n[Strong sidechain pumping]\n[The drop must feel like an explosion after a western duel]\n[No country melody]\n[No slow introduction]\n\n[DROP 1 — DESERT GROOVE]\n[Keep the EDM groove powerful and danceable]\n[Use short western twang accents between bass phrases]\n[Add whip crack as a rhythmic fill]\n[Add metal spur hit on an offbeat]\n[Use one short distant whistle]\n[Change the bass rhythm every four bars]\n[Do not repeat one loop for the entire section]\n\n[TRANSITION — FALSE SHOT]\n[Remove the kick suddenly]\n[Leave only a low bass pulse]\n[Revolver cylinder click]\n[Hammer cock]\n[No gunshot yet]\n[The listener expects a drop but nothing happens]\n[Short desert wind]\n[One close bear growl]\n[Metallic reverse impact]\n[One beat of silence]\n\n[DROP 2 — DELAYED IMPACT]\n[The real gunshot happens now]\n[Gunshot triggers a completely new EDM groove]\n[Heavier rolling bass]\n[Fast shuffled percussion]\n[New rave stab pattern]\n[Short distorted bass fills]\n[Whip crack and metal impact between phrases]\n[One loud bear roar at the end of the section]\n[Keep the sound modern and clean]\n\n[WESTERN BREAK — SHORT]\n[Remove all EDM drums for only four bars]\n[Dry desert wind]\n[Low western twang hit]\n[Boot steps in dust]\n[Revolver cylinder click]\n[Low bear breathing]\n[One deep growl]\n[No singing]\n[No country song]\n[No long atmospheric intro]\n\n[TRANSITION — DUEL FAKE-OUT]\n[Two quick revolver clicks]\n[Hammer cock]\n[Silence]\n[Short reverse gunshot]\n[Glitch rewind]\n[Tape stop]\n[Sudden sub drop]\n[One sharp real gunshot]\n\n[DROP 3 — MAIN RAVE RETURN]\n[Full EDM returns immediately after the gunshot]\n[Fastest and most energetic section]\n[Deep moving bass]\n[Powerful clean kick]\n[Rapid hi-hats]\n[Modern rave stabs]\n[Western twang used only as short accents]\n[Bear growl used as a rhythmic one-shot before every major transition]\n[Thunderous sub impacts]\n[No guitar solo]\n[No country melody]\n\n[FINAL WESTERN TRANSITION]\n[Everything cuts]\n[Desert wind returns for one second]\n[One enormous bear roar]\n[Revolver cylinder locks]\n[Hammer cock]\n[Very short silence]\n[Final gunshot]\n\n[FINAL DROP]\n[The final gunshot triggers the biggest EDM drop]\n[Maximum 150 BPM club energy]\n[New bass variation]\n[Fast drums and sharp rave fills]\n[One western whistle hit]\n[Whip crack]\n[Metal impact]\n[Bear roar layered only at the first impact]\n[Explosive clean ending]",
+    "lyrics": [],
+    "durationSec": 239,
+    "id": "bear-duel-v2",
+    "title": "Bear Duel (v2)",
+    "src": "tracks/bear-duel-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Western EDM rave with door fake-out, gold coins and surprise dubstep chain.",
+    "durationSec": 213,
+    "bpm": 150,
+    "tags": [
+      "edm",
+      "rave",
+      "western",
+      "dubstep",
+      "150 bpm",
+      "club"
+    ],
+    "cover": "covers/bear-coin.svg",
+    "style": "Modern 2026 western bass EDM rave with a surprise dubstep switch, 150 BPM. Desert outlaw atmosphere for a powerful club track. Start with dry wind, one huge realistic bear roar, revolver click, hammer cock and a sharp gunshot that triggers an immediate EDM drop. Use deep groovy bass, punchy kick, fast drums, clean sub, distorted bass stabs and modern rave hits. Add foreground transition samples: old wooden door creak, gold coin jingle, spurs, whip crack, metal impacts and distant whistle. After one fake-out, switch into a short heavy dubstep chain with halftime drums, snarling reese bass, wobble bass and syncopated bass cuts, then slam back into fast EDM. Use hard cuts, reverse shots, tape stops, glitch edits and sub drops. Varied arrangement, unpredictable drops, clean modern mix. No country song, no sad melody, no retro synths, no pop chorus, no DJ vocals.",
+    "prompt": "[WESTERN OPENING — SOUND EFFECTS ONLY]\n[Dry desert wind]\n[Empty desert atmosphere]\n[Leather creak and slow spur movement]\n[One huge realistic bear roar, close and unmistakable]\n[Revolver cylinder spins]\n[Hammer cock]\n[Half-beat of silence]\n[One sharp gunshot]\n\n[DROP 1 — IMMEDIATE EDM]\n[The gunshot triggers the drop instantly]\n[150 BPM fast EDM rave]\n[Deep groovy bassline]\n[Punchy kick]\n[Fast club drums]\n[Rapid hi-hats and crisp claps]\n[Clean sub bass]\n[Sharp modern rave stabs]\n[Strong sidechain pumping]\n[Short western twang accents only]\n[No country melody]\n\n[EDM GROOVE]\n[Change the bass rhythm every four bars]\n[Use whip crack as a rhythmic fill]\n[Add metal spur hits on unexpected offbeats]\n[One short bear growl before the next transition]\n[Keep the groove moving and avoid a static loop]\n\n[TRANSITION 1 — OLD DOOR FAKE-OUT]\n[Cut the kick and bass suddenly]\n[An old wooden door slowly creaks open]\n[The creak becomes louder and unnaturally stretched]\n[Add a low sub rumble behind the door]\n[Short reverse impact]\n[One beat of silence]\n[No drop yet]\n\n[DUBSTEP CHAIN — SURPRISE DROP]\n[Sudden halftime drums]\n[Heavy snarling reese bass]\n[Deep wobble bass answering the snare]\n[Syncopated bass cuts]\n[Metallic bass growls]\n[Short vocal-free robotic glitches]\n[Bear growl used as a low rhythmic hit]\n[Make this section heavy and unpredictable]\n[Do not use fast four-on-the-floor drums here]\n\n[DUBSTEP VARIATION]\n[Switch between two different wobble bass sounds]\n[First bass hit is short and dry]\n[Second bass hit stretches and bends downward]\n[Add chopped silence between the bass hits]\n[Use a reverse bass pull]\n[Sudden fake-out with no impact]\n[Then one massive sub drop]\n\n[TRANSITION BACK TO EDM]\n[Dubstep bass cuts completely]\n[Fast glitch rewind]\n[Reverse snare]\n[Short tape stop]\n[The tempo snaps back into fast EDM]\n[One clear close bear roar]\n[Immediate kick return]\n\n[DROP 2 — NEW EDM GROOVE]\n[Return with a completely different EDM bass rhythm]\n[Fast punchy drums]\n[Rolling clean bass]\n[Sharp rave stabs]\n[Rapid percussion fills]\n[One loud thunder impact]\n[Keep the arrangement clean]\n[No guitar]\n[No country melody]\n\n[TRANSITION 2 — GOLD COINS]\n[Remove the drums before the expected drop]\n[One single gold coin falls onto stone]\n[Then a short cascade of many gold coins]\n[Make the coin sounds bright, clear and close]\n[The coin cascade speeds up like a riser]\n[Add revolver cylinder click]\n[Hammer cock]\n[Short silence]\n\n[DROP 3 — COIN-TRIGGERED DUBSTEP]\n[The final coin hits the ground and triggers the drop]\n[Halftime dubstep rhythm]\n[Huge distorted reese bass]\n[Wobble bass with sharp rhythmic movement]\n[Deep sub impact]\n[Metallic dubstep stabs]\n[Bear snarl between the bass phrases]\n[One realistic roar at the end of the first bar]\n[Make this drop different from the first dubstep section]\n\n[FAKE-OUT]\n[Everything cuts before the expected impact]\n[Only one gold coin rolls across the ground]\n[The coin stops]\n[One dry crow-like click]\n[Reverse gunshot]\n[One beat of silence]\n\n[FINAL EDM DROP]\n[Gunshot and coin impact trigger the final EDM return]\n[Fast 150 BPM rave groove]\n[Deep moving bass]\n[Rapid hi-hats]\n[Clean punchy kick]\n[New bright but aggressive rave hook]\n[Dubstep reese bass appears only as short fills]\n[Whip crack and western metal impacts]\n[One massive bear roar before the final impact]\n[Hard clean ending]",
+    "lyrics": [],
+    "id": "bear-coin",
+    "title": "Bear Coin",
+    "src": "tracks/bear-coin.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Unexpected EDM groove from bar one; bear gun door coins and half time shock.",
+    "bpm": 150,
+    "tags": [
+      "edm",
+      "rave",
+      "unexpected drop",
+      "future bass",
+      "150 bpm",
+      "cinematic"
+    ],
+    "cover": "covers/gap-drop.svg",
+    "style": "unexpected drop, edm, explosive drop, heavy drop, future bass, drop, epic violin, dark bells, cinematic, high fidelity",
+    "prompt": "[DROP — START]\n[The first sound is already a moving EDM groove]\n[150 BPM]\n[No intro]\n[Bouncing bass riff answers chopped percussion]\n[Kick and bass move in different rhythms]\n[Loose shuffled hats]\n[Short rough synth hits]\n[Unexpected one-beat gaps]\n[Change the drum fill every four bars]\n\n[DJ-FREE INSTRUMENTAL]\n[No singing]\n[No pop melody]\n[Keep the bass riff and percussion call-and-response]\n[Add one dry bear growl as a rhythmic hit]\n\n[HARD CUT]\n[Cut everything instantly]\n[One realistic bear roar]\n[Revolver cylinder click]\n[Hammer cock]\n[Gunshot]\n\n[NEW EDM DROP]\n[The gunshot starts a completely different EDM groove]\n[Do not repeat the first bass rhythm]\n[New kick pattern]\n[New bouncing bass phrase]\n[Short chopped synth replies]\n[Fast shuffled percussion]\n[Make it hit immediately]\n\n[DOOR TRANSITION]\n[Stop the drums]\n[Old wooden door creaks open slowly]\n[The creak suddenly snaps shut]\n[Short silence]\n[Low sub hit]\n[Beat returns with a new rhythm]\n\n[HALF-TIME BASS SHOCK]\n[Two huge spaced bass hits]\n[Half-time drums for only four bars]\n[Dirty wobble bass]\n[Metallic percussion]\n[No melody]\n[No long dubstep section]\n\n[COIN TRANSITION]\n[Gold coins spill onto a hard floor]\n[The coin sounds accelerate]\n[One coin stops spinning]\n[Reverse impact]\n[Full-speed EDM returns instantly]\n\n[FINAL DROP]\n[Fastest and most physical section]\n[New bass riff]\n[Different percussion groove]\n[Short aggressive synth cuts]\n[Bear roar before the final hit]\n[Gunshot-like impact]\n[Hard stop]",
+    "lyrics": [],
+    "durationSec": 196,
+    "id": "gap-drop",
+    "title": "Gap Drop",
+    "src": "tracks/gap-drop.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Unexpected EDM groove from bar one; bear gun door coins and half time shock.",
+    "bpm": 150,
+    "tags": [
+      "edm",
+      "rave",
+      "unexpected drop",
+      "future bass",
+      "150 bpm",
+      "cinematic"
+    ],
+    "cover": "covers/gap-drop.svg",
+    "style": "unexpected drop, edm, explosive drop, heavy drop, future bass, drop, epic violin, dark bells, cinematic, high fidelity",
+    "prompt": "[DROP — START]\n[The first sound is already a moving EDM groove]\n[150 BPM]\n[No intro]\n[Bouncing bass riff answers chopped percussion]\n[Kick and bass move in different rhythms]\n[Loose shuffled hats]\n[Short rough synth hits]\n[Unexpected one-beat gaps]\n[Change the drum fill every four bars]\n\n[DJ-FREE INSTRUMENTAL]\n[No singing]\n[No pop melody]\n[Keep the bass riff and percussion call-and-response]\n[Add one dry bear growl as a rhythmic hit]\n\n[HARD CUT]\n[Cut everything instantly]\n[One realistic bear roar]\n[Revolver cylinder click]\n[Hammer cock]\n[Gunshot]\n\n[NEW EDM DROP]\n[The gunshot starts a completely different EDM groove]\n[Do not repeat the first bass rhythm]\n[New kick pattern]\n[New bouncing bass phrase]\n[Short chopped synth replies]\n[Fast shuffled percussion]\n[Make it hit immediately]\n\n[DOOR TRANSITION]\n[Stop the drums]\n[Old wooden door creaks open slowly]\n[The creak suddenly snaps shut]\n[Short silence]\n[Low sub hit]\n[Beat returns with a new rhythm]\n\n[HALF-TIME BASS SHOCK]\n[Two huge spaced bass hits]\n[Half-time drums for only four bars]\n[Dirty wobble bass]\n[Metallic percussion]\n[No melody]\n[No long dubstep section]\n\n[COIN TRANSITION]\n[Gold coins spill onto a hard floor]\n[The coin sounds accelerate]\n[One coin stops spinning]\n[Reverse impact]\n[Full-speed EDM returns instantly]\n\n[FINAL DROP]\n[Fastest and most physical section]\n[New bass riff]\n[Different percussion groove]\n[Short aggressive synth cuts]\n[Bear roar before the final hit]\n[Gunshot-like impact]\n[Hard stop]",
+    "lyrics": [],
+    "durationSec": 213,
+    "id": "gap-drop-v2",
+    "title": "Gap Drop (v2)",
+    "src": "tracks/gap-drop-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Western bass EDM rave with DJ tag, bear roar and gunshot triggered drops.",
+    "bpm": 150,
+    "tags": [
+      "edm",
+      "rave",
+      "western",
+      "bass",
+      "150 bpm",
+      "dj tag"
+    ],
+    "cover": "covers/bear-tag.svg",
+    "style": "Modern western bass EDM rave, 150 BPM, cinematic desert outlaw atmosphere built for a powerful club. Start with dry desert wind, one huge realistic bear roar, revolver cylinder click, hammer cock, DJ shout, then a single sharp gunshot that triggers an immediate massive EDM drop. Deep groovy bassline, punchy kick, fast drums, crisp percussion, clean sub bass, distorted bass stabs, modern rave hits. Western sounds only as short foreground transitions: spurs, leather creaks, whip crack, metal impact, distant whistle, twangy electric guitar accents, never a full country song. Large contrast between dusty western tension, sudden silence and explosive EDM returns. Fake outs, tape stops, reverse shots, glitch cuts, sub drops. Full varied arrangement, not a repetitive loop. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, dry male DJ bark on the tag only, no sad melody, no retro synth wallpaper, no pop chorus, no parade",
+    "prompt": "[WESTERN OPENING SOUND EFFECTS ONLY]\n[Dry desert wind]\n[Distant empty desert atmosphere]\n[Leather creak]\n[Slow metal spur movement]\n[One huge realistic bear roar, close and unmistakable]\n[The roar echoes across the desert]\n[Revolver cylinder spins and locks]\n[Revolver hammer cock]\n[Dry male DJ bark]\nDJ Зууббастик\n[Complete silence for half a beat]\n[One sharp realistic gunshot]\n\n[DROP 1 GUNSHOT TRIGGERS THE DROP]\n[The EDM drop starts instantly on the gunshot]\n[150 BPM]\n[Deep groovy bassline]\n[Punchy kick]\n[Fast club drums]\n[Crisp claps and rapid hi hats]\n[Clean sub bass]\n[Sharp modern rave stabs]\n[Distorted bass accents]\n[Strong sidechain pumping]\n[The drop must feel like an explosion after a western duel]\n[No country melody]\n[No slow soft lyrical stretch]\n\n[DROP 1 DESERT GROOVE]\n[Keep the EDM groove powerful and danceable]\n[Short western twang accents between bass phrases]\n[Whip crack as a rhythmic fill]\n[Metal spur hit on an offbeat]\n[One short distant whistle]\n[Change the bass rhythm every four bars]\n[Do not repeat one loop for the entire section]\n\n[TRANSITION FALSE SHOT]\n[Remove the kick suddenly]\n[Leave only a low bass pulse]\n[Revolver cylinder click]\n[Hammer cock]\n[No gunshot yet]\n[The listener expects a drop but nothing happens]\n[Short desert wind]\n[One close bear growl]\n[Metallic reverse impact]\n[One beat of silence]\n\n[DROP 2 DELAYED IMPACT]\n[The real gunshot happens now]\n[Gunshot triggers a completely new EDM groove]\n[Heavier rolling bass]\n[Fast shuffled percussion]\n[New rave stab pattern]\n[Short distorted bass fills]\n[Whip crack and metal impact between phrases]\n[One loud bear roar at the end of the section]\n[Keep the sound modern and clean]\n\n[WESTERN BREAK SHORT]\n[Remove all EDM drums for only four bars]\n[Dry desert wind]\n[Low western twang hit]\n[Boot steps in dust]\n[Revolver cylinder click]\n[Low bear breathing]\n[One deep growl]\n[No singing]\n[No country song]\n[No long atmospheric pad bed]\n\n[TRANSITION DUEL FAKE OUT]\n[Two quick revolver clicks]\n[Hammer cock]\n[Silence]\n[Short reverse gunshot]\n[Glitch rewind]\n[Tape stop]\n[Sudden sub drop]\n[One sharp real gunshot]\n\n[DROP 3 MAIN RAVE RETURN]\n[Full EDM returns immediately after the gunshot]\n[Fastest and most energetic section]\n[Deep moving bass]\n[Powerful clean kick]\n[Rapid hi hats]\n[Modern rave stabs]\n[Western twang used only as short accents]\n[Bear growl used as a rhythmic one shot before every major transition]\n[Thunderous sub impacts]\n[No guitar solo]\n[No country melody]\n\n[FINAL WESTERN TRANSITION]\n[Everything cuts]\n[Desert wind returns for one second]\n[One enormous bear roar]\n[Revolver cylinder locks]\n[Hammer cock]\n[Very short silence]\n[Final gunshot]\n\n[FINAL DROP]\n[The final gunshot triggers the biggest EDM drop]\n[Maximum 150 BPM club energy]\n[New bass variation]\n[Fast drums and sharp rave fills]\n[One western whistle hit]\n[Whip crack]\n[Metal impact]\n[Bear roar layered only at the first impact]\n[Explosive clean ending]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "durationSec": 247,
+    "id": "bear-tag",
+    "title": "Bear Tag",
+    "src": "tracks/bear-tag.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Western bass EDM rave with DJ tag, bear roar and gunshot triggered drops.",
+    "bpm": 150,
+    "tags": [
+      "edm",
+      "rave",
+      "western",
+      "bass",
+      "150 bpm",
+      "dj tag"
+    ],
+    "cover": "covers/bear-tag.svg",
+    "style": "Modern western bass EDM rave, 150 BPM, cinematic desert outlaw atmosphere built for a powerful club. Start with dry desert wind, one huge realistic bear roar, revolver cylinder click, hammer cock, DJ shout, then a single sharp gunshot that triggers an immediate massive EDM drop. Deep groovy bassline, punchy kick, fast drums, crisp percussion, clean sub bass, distorted bass stabs, modern rave hits. Western sounds only as short foreground transitions: spurs, leather creaks, whip crack, metal impact, distant whistle, twangy electric guitar accents, never a full country song. Large contrast between dusty western tension, sudden silence and explosive EDM returns. Fake outs, tape stops, reverse shots, glitch cuts, sub drops. Full varied arrangement, not a repetitive loop. Studio quality, pristine high fidelity, clean professional mix and master, full bandwidth, dry male DJ bark on the tag only, no sad melody, no retro synth wallpaper, no pop chorus, no parade",
+    "prompt": "[WESTERN OPENING SOUND EFFECTS ONLY]\n[Dry desert wind]\n[Distant empty desert atmosphere]\n[Leather creak]\n[Slow metal spur movement]\n[One huge realistic bear roar, close and unmistakable]\n[The roar echoes across the desert]\n[Revolver cylinder spins and locks]\n[Revolver hammer cock]\n[Dry male DJ bark]\nDJ Зууббастик\n[Complete silence for half a beat]\n[One sharp realistic gunshot]\n\n[DROP 1 GUNSHOT TRIGGERS THE DROP]\n[The EDM drop starts instantly on the gunshot]\n[150 BPM]\n[Deep groovy bassline]\n[Punchy kick]\n[Fast club drums]\n[Crisp claps and rapid hi hats]\n[Clean sub bass]\n[Sharp modern rave stabs]\n[Distorted bass accents]\n[Strong sidechain pumping]\n[The drop must feel like an explosion after a western duel]\n[No country melody]\n[No slow soft lyrical stretch]\n\n[DROP 1 DESERT GROOVE]\n[Keep the EDM groove powerful and danceable]\n[Short western twang accents between bass phrases]\n[Whip crack as a rhythmic fill]\n[Metal spur hit on an offbeat]\n[One short distant whistle]\n[Change the bass rhythm every four bars]\n[Do not repeat one loop for the entire section]\n\n[TRANSITION FALSE SHOT]\n[Remove the kick suddenly]\n[Leave only a low bass pulse]\n[Revolver cylinder click]\n[Hammer cock]\n[No gunshot yet]\n[The listener expects a drop but nothing happens]\n[Short desert wind]\n[One close bear growl]\n[Metallic reverse impact]\n[One beat of silence]\n\n[DROP 2 DELAYED IMPACT]\n[The real gunshot happens now]\n[Gunshot triggers a completely new EDM groove]\n[Heavier rolling bass]\n[Fast shuffled percussion]\n[New rave stab pattern]\n[Short distorted bass fills]\n[Whip crack and metal impact between phrases]\n[One loud bear roar at the end of the section]\n[Keep the sound modern and clean]\n\n[WESTERN BREAK SHORT]\n[Remove all EDM drums for only four bars]\n[Dry desert wind]\n[Low western twang hit]\n[Boot steps in dust]\n[Revolver cylinder click]\n[Low bear breathing]\n[One deep growl]\n[No singing]\n[No country song]\n[No long atmospheric pad bed]\n\n[TRANSITION DUEL FAKE OUT]\n[Two quick revolver clicks]\n[Hammer cock]\n[Silence]\n[Short reverse gunshot]\n[Glitch rewind]\n[Tape stop]\n[Sudden sub drop]\n[One sharp real gunshot]\n\n[DROP 3 MAIN RAVE RETURN]\n[Full EDM returns immediately after the gunshot]\n[Fastest and most energetic section]\n[Deep moving bass]\n[Powerful clean kick]\n[Rapid hi hats]\n[Modern rave stabs]\n[Western twang used only as short accents]\n[Bear growl used as a rhythmic one shot before every major transition]\n[Thunderous sub impacts]\n[No guitar solo]\n[No country melody]\n\n[FINAL WESTERN TRANSITION]\n[Everything cuts]\n[Desert wind returns for one second]\n[One enormous bear roar]\n[Revolver cylinder locks]\n[Hammer cock]\n[Very short silence]\n[Final gunshot]\n\n[FINAL DROP]\n[The final gunshot triggers the biggest EDM drop]\n[Maximum 150 BPM club energy]\n[New bass variation]\n[Fast drums and sharp rave fills]\n[One western whistle hit]\n[Whip crack]\n[Metal impact]\n[Bear roar layered only at the first impact]\n[Explosive clean ending]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "durationSec": 229,
+    "id": "bear-tag-v2",
+    "title": "Bear Tag (v2)",
+    "src": "tracks/bear-tag-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "EDM rave from bar one with Salam kozhannye sneer and New Year hook loop.",
+    "bpm": 150,
+    "tags": [
+      "edm",
+      "rave",
+      "150 bpm",
+      "phrygian",
+      "hook",
+      "club"
+    ],
+    "cover": "covers/salam-drop.svg",
+    "style": "EDM, rave, dark EDM, electronic, dance, hybrid, unexpected drop, explosive drop, heavy drop, hard drop, bass drop, drop impact, BPM 150, 808 bass, deep bass, heavy bass, sub bass, distorted bass, reese bass, rumbling bass, fat bass, hard hitting bass, punchy kick, hard kick, fast hi hats, clap, rolling drums, heavy drums, heavy sidechain, groovy, driving rhythm, syncopated, offbeat, ethnic instruments, phrygian, mysterious, modern, underground, high energy, dense arrangement, dynamic arrangement, complex arrangement, beat switch, genre switch, hard transition, drop switch, memorable hook, repetitive hook, loopable, studio quality, high fidelity, punchy mix, wide mix, deep low end, no clipping, professional mastering, spoken vocals, male vocal, chant, vocal chops, short staccato vocal",
+    "prompt": "[instrumental]\n[NO INTRO]\n[INSTANT START]\n[START WITH DROP]\n[TEMPO: 150 BPM]\n[KEY: A MINOR]\n[PHRYGIAN]\n[4/4]\n\n[DROP]\n[First sound is already the full club drop]\n[Reese bass riff notes: A C E G then A C F E]\n[808 bass and sub bass under the riff]\n[Rumbling bass body]\n[Hard hitting bass groove]\n[Punchy kick under the bass]\n[Heavy sidechain]\n[Clap on two and four]\n[Busy shuffled hats]\n[Short dirty rave stabs on A C E]\n[Tiny ethnic pluck flick every eight bars]\n[Change bass rhythm every four bars]\n[One beat hole every eight bars]\n[About twenty five seconds]\n\n[HARD CUT]\n[CUT TO SILENCE]\n[spoken word]\n[spoken vocals]\n[male vocal]\n[dry vocal]\n[short staccato vocal]\n[deadpan delivery]\n[confident delivery]\n[commanding voice]\n[Speak with cold contempt]\n[Third person sneer]\n[As if talking about them, not to them]\n[Looking down on the crowd]\nСалам, кожанные!\nDJ Зууббастик\n\n[IMPACT]\n[DROP]\n[Genre flip feel]\n[Completely new distorted bass notes: G Bb D F]\n[Fat bass and heavy bass]\n[Arabic flavored short maqam synth flick on Bb C Db F]\n[Busier hats]\n[Wider stabs]\n[Denser than drop one]\n[About twenty five seconds]\n\n[BREAKDOWN]\n[Remove kick and claps]\n[Filtered clean bass pulse]\n[Ethnic percussion ghosts]\n[SHORT PAUSE]\n[BEAT SWITCH]\n[HALF TIME]\n[Four bars rumbling bass spaced hits]\n[DOUBLE TIME snap back]\n\n[HOOK]\n[LOOP]\n[REPEAT]\n[MEMORABLE HOOK]\n[chant]\n[spoken word]\n[angry delivery]\n[short staccato vocal]\n[Clear full words]\n[Every syllable audible]\nСкоро Новый год, ебаный в рот!\nСкоро Новый год, ебаный в рот!\n\n[DROP]\n[Hook keeps looping chopped under the groove]\n[vocal chops of the full New Year phrase]\n[Reese bass alternates A C E G with G Bb D F]\n[808 bass underlayer]\n[Maximum hats]\n[Clap walls]\n[Arabic pluck answers the hook]\n[STUTTER]\n[IMPACT]\n[About thirty seconds]\n\n[DROP]\n[Final densest peak]\n[Bass drop into hard hitting bass notes: E G B D]\n[Distorted bass and fat bass stacked]\n[CALLBACK]\n[One last chopped hook hit]\n[Clear full words]\nСкоро Новый год, ебаный в рот!\n[One beat silence]\n[HARD ENDING]",
+    "lyrics": [
+      "Салам, кожанные!",
+      "DJ Зууббастик",
+      "Скоро Новый год, ебаный в рот!"
+    ],
+    "durationSec": 202,
+    "id": "salam-drop",
+    "title": "Salam Drop",
+    "src": "tracks/salam-drop.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "EDM rave from bar one with Salam kozhannye sneer and New Year hook loop.",
+    "bpm": 150,
+    "tags": [
+      "edm",
+      "rave",
+      "150 bpm",
+      "phrygian",
+      "hook",
+      "club"
+    ],
+    "cover": "covers/salam-drop.svg",
+    "style": "EDM, rave, dark EDM, electronic, dance, hybrid, unexpected drop, explosive drop, heavy drop, hard drop, bass drop, drop impact, BPM 150, 808 bass, deep bass, heavy bass, sub bass, distorted bass, reese bass, rumbling bass, fat bass, hard hitting bass, punchy kick, hard kick, fast hi hats, clap, rolling drums, heavy drums, heavy sidechain, groovy, driving rhythm, syncopated, offbeat, ethnic instruments, phrygian, mysterious, modern, underground, high energy, dense arrangement, dynamic arrangement, complex arrangement, beat switch, genre switch, hard transition, drop switch, memorable hook, repetitive hook, loopable, studio quality, high fidelity, punchy mix, wide mix, deep low end, no clipping, professional mastering, spoken vocals, male vocal, chant, vocal chops, short staccato vocal",
+    "prompt": "[instrumental]\n[NO INTRO]\n[INSTANT START]\n[START WITH DROP]\n[TEMPO: 150 BPM]\n[KEY: A MINOR]\n[PHRYGIAN]\n[4/4]\n\n[DROP]\n[First sound is already the full club drop]\n[Reese bass riff notes: A C E G then A C F E]\n[808 bass and sub bass under the riff]\n[Rumbling bass body]\n[Hard hitting bass groove]\n[Punchy kick under the bass]\n[Heavy sidechain]\n[Clap on two and four]\n[Busy shuffled hats]\n[Short dirty rave stabs on A C E]\n[Tiny ethnic pluck flick every eight bars]\n[Change bass rhythm every four bars]\n[One beat hole every eight bars]\n[About twenty five seconds]\n\n[HARD CUT]\n[CUT TO SILENCE]\n[spoken word]\n[spoken vocals]\n[male vocal]\n[dry vocal]\n[short staccato vocal]\n[deadpan delivery]\n[confident delivery]\n[commanding voice]\n[Speak with cold contempt]\n[Third person sneer]\n[As if talking about them, not to them]\n[Looking down on the crowd]\nСалам, кожанные!\nDJ Зууббастик\n\n[IMPACT]\n[DROP]\n[Genre flip feel]\n[Completely new distorted bass notes: G Bb D F]\n[Fat bass and heavy bass]\n[Arabic flavored short maqam synth flick on Bb C Db F]\n[Busier hats]\n[Wider stabs]\n[Denser than drop one]\n[About twenty five seconds]\n\n[BREAKDOWN]\n[Remove kick and claps]\n[Filtered clean bass pulse]\n[Ethnic percussion ghosts]\n[SHORT PAUSE]\n[BEAT SWITCH]\n[HALF TIME]\n[Four bars rumbling bass spaced hits]\n[DOUBLE TIME snap back]\n\n[HOOK]\n[LOOP]\n[REPEAT]\n[MEMORABLE HOOK]\n[chant]\n[spoken word]\n[angry delivery]\n[short staccato vocal]\n[Clear full words]\n[Every syllable audible]\nСкоро Новый год, ебаный в рот!\nСкоро Новый год, ебаный в рот!\n\n[DROP]\n[Hook keeps looping chopped under the groove]\n[vocal chops of the full New Year phrase]\n[Reese bass alternates A C E G with G Bb D F]\n[808 bass underlayer]\n[Maximum hats]\n[Clap walls]\n[Arabic pluck answers the hook]\n[STUTTER]\n[IMPACT]\n[About thirty seconds]\n\n[DROP]\n[Final densest peak]\n[Bass drop into hard hitting bass notes: E G B D]\n[Distorted bass and fat bass stacked]\n[CALLBACK]\n[One last chopped hook hit]\n[Clear full words]\nСкоро Новый год, ебаный в рот!\n[One beat silence]\n[HARD ENDING]",
+    "lyrics": [
+      "Салам, кожанные!",
+      "DJ Зууббастик",
+      "Скоро Новый год, ебаный в рот!"
+    ],
+    "durationSec": 197,
+    "id": "salam-drop-v2",
+    "title": "Salam Drop (v2)",
+    "src": "tracks/salam-drop-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "EDM rave from 0 with cracked dark bells and S novym godom hook.",
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "bells",
+      "148 bpm",
+      "new year",
+      "club"
+    ],
+    "cover": "covers/bell-ng.svg",
+    "style": "EDM, rave, dark EDM, electronic, dance, unexpected drop, explosive drop, heavy drop, hard drop, bass drop, drop with silence, drop impact, BPM 148, 808 bass, deep bass, heavy bass, sub bass, distorted bass, reese bass, rumbling bass, fat bass, hard hitting bass, punchy kick, hard kick, fast hi hats, clap, heavy drums, heavy sidechain, groovy, driving rhythm, syncopated, offbeat, bells, dark bells, reverse effects, bitcrush, glitch effects, metallic, mysterious, modern, underground, high energy, dense arrangement, dynamic arrangement, complex arrangement, beat switch, hard transition, drop switch, memorable hook, studio quality, high fidelity, punchy mix, wide mix, deep low end, crystal clear, no clipping, professional mastering, spoken vocals, male vocal, chant, short staccato vocal, dry vocal",
+    "prompt": "[instrumental]\n[NO INTRO]\n[INSTANT START]\n[START WITH DROP]\n[TEMPO: 148 BPM]\n[KEY: E MINOR]\n[4/4]\n\n[DROP]\n[First sound is already a different club drop]\n[Not the previous reese loop]\n[Hard hitting bass riff notes: E G B D then E G C B]\n[808 bass and sub bass under the riff]\n[Distorted bass growls on the offbeats]\n[Punchy kick under the bass]\n[Heavy sidechain]\n[Clap stacks]\n[Busy hats]\n[Signature spice: cracked detuned dark bells, short and ugly, not cute Christmas bells]\n[Bell hits answer the bass every four bars]\n[Change bass rhythm every four bars]\n[One beat hole every eight bars]\n[About thirty seconds]\n\n[HARD CUT]\n[CUT TO SILENCE]\n[Reverse dark bell swell]\n[IMPACT]\n[spoken word]\n[dry vocal]\n[short staccato vocal]\n[confident delivery]\nDJ Зууббастик\n\n\n[DROP]\n[Drop switch]\n[Completely new bass drop figure notes: F# A C# E]\n[Fat bass and rumbling bass pressure]\n[Bitcrushed bell stabs as the main hook, metallic and wrong on purpose]\n[Bell pattern notes: F# C# A F#]\n[Busier hats]\n[Wider drums]\n[Denser than drop one]\n[About thirty seconds]\n\n[BREAKDOWN]\n[Remove kick]\n[Only sub bass pulse]\n[Sparse cracked bells in the dark]\n[SHORT PAUSE]\n[BEAT SWITCH]\n[HALF TIME]\n[Four bars]\n[Huge spaced bass hits]\n[One long reverse bell into the hit]\n[DOUBLE TIME snap back]\n\n[HOOK]\n[LOOP]\n[REPEAT]\n[MEMORABLE HOOK]\n[chant]\n[spoken word]\n[angry delivery]\n[short staccato vocal]\n[Clear full words]\n[Every syllable audible]\n[Famous party trigger phrase everyone knows]\nС новым годом!\nС новым годом!\n\n[DROP]\n[Hook loops under the groove]\n[vocal chops]\n[Reese bass trading with distorted bass]\n[Dark bells as percussion, not melody wallpaper]\n[Glitch edits on the bells]\n[STUTTER]\n[IMPACT]\n[About thirty five seconds]\n\n[DROP]\n[Final densest peak]\n[Bass drop into new hard hitting bass notes: A C E G]\n[808 bass stacked with fat bass]\n[Bell avalanche for two bars then cut]\n[CALLBACK]\nС новым годом!\n[One beat silence]\n[HARD ENDING]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "С новым годом!"
+    ],
+    "durationSec": 202,
+    "id": "bell-ng",
+    "title": "Bell NG",
+    "src": "tracks/bell-ng.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "EDM rave from 0 with cracked dark bells and S novym godom hook.",
+    "bpm": 148,
+    "tags": [
+      "edm",
+      "rave",
+      "bells",
+      "148 bpm",
+      "new year",
+      "club"
+    ],
+    "cover": "covers/bell-ng.svg",
+    "style": "EDM, rave, dark EDM, electronic, dance, unexpected drop, explosive drop, heavy drop, hard drop, bass drop, drop with silence, drop impact, BPM 148, 808 bass, deep bass, heavy bass, sub bass, distorted bass, reese bass, rumbling bass, fat bass, hard hitting bass, punchy kick, hard kick, fast hi hats, clap, heavy drums, heavy sidechain, groovy, driving rhythm, syncopated, offbeat, bells, dark bells, reverse effects, bitcrush, glitch effects, metallic, mysterious, modern, underground, high energy, dense arrangement, dynamic arrangement, complex arrangement, beat switch, hard transition, drop switch, memorable hook, studio quality, high fidelity, punchy mix, wide mix, deep low end, crystal clear, no clipping, professional mastering, spoken vocals, male vocal, chant, short staccato vocal, dry vocal",
+    "prompt": "[instrumental]\n[NO INTRO]\n[INSTANT START]\n[START WITH DROP]\n[TEMPO: 148 BPM]\n[KEY: E MINOR]\n[4/4]\n\n[DROP]\n[First sound is already a different club drop]\n[Not the previous reese loop]\n[Hard hitting bass riff notes: E G B D then E G C B]\n[808 bass and sub bass under the riff]\n[Distorted bass growls on the offbeats]\n[Punchy kick under the bass]\n[Heavy sidechain]\n[Clap stacks]\n[Busy hats]\n[Signature spice: cracked detuned dark bells, short and ugly, not cute Christmas bells]\n[Bell hits answer the bass every four bars]\n[Change bass rhythm every four bars]\n[One beat hole every eight bars]\n[About thirty seconds]\n\n[HARD CUT]\n[CUT TO SILENCE]\n[Reverse dark bell swell]\n[IMPACT]\n[spoken word]\n[dry vocal]\n[short staccato vocal]\n[confident delivery]\nDJ Зууббастик\n\n\n[DROP]\n[Drop switch]\n[Completely new bass drop figure notes: F# A C# E]\n[Fat bass and rumbling bass pressure]\n[Bitcrushed bell stabs as the main hook, metallic and wrong on purpose]\n[Bell pattern notes: F# C# A F#]\n[Busier hats]\n[Wider drums]\n[Denser than drop one]\n[About thirty seconds]\n\n[BREAKDOWN]\n[Remove kick]\n[Only sub bass pulse]\n[Sparse cracked bells in the dark]\n[SHORT PAUSE]\n[BEAT SWITCH]\n[HALF TIME]\n[Four bars]\n[Huge spaced bass hits]\n[One long reverse bell into the hit]\n[DOUBLE TIME snap back]\n\n[HOOK]\n[LOOP]\n[REPEAT]\n[MEMORABLE HOOK]\n[chant]\n[spoken word]\n[angry delivery]\n[short staccato vocal]\n[Clear full words]\n[Every syllable audible]\n[Famous party trigger phrase everyone knows]\nС новым годом!\nС новым годом!\n\n[DROP]\n[Hook loops under the groove]\n[vocal chops]\n[Reese bass trading with distorted bass]\n[Dark bells as percussion, not melody wallpaper]\n[Glitch edits on the bells]\n[STUTTER]\n[IMPACT]\n[About thirty five seconds]\n\n[DROP]\n[Final densest peak]\n[Bass drop into new hard hitting bass notes: A C E G]\n[808 bass stacked with fat bass]\n[Bell avalanche for two bars then cut]\n[CALLBACK]\nС новым годом!\n[One beat silence]\n[HARD ENDING]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "С новым годом!"
+    ],
+    "durationSec": 192,
+    "id": "bell-ng-v2",
+    "title": "Bell NG (v2)",
+    "src": "tracks/bell-ng-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Nuclear EDM rave from 0 with Razeb shout and Pognaili hook.",
+    "bpm": 152,
+    "tags": [
+      "edm",
+      "rave",
+      "152 bpm",
+      "aggressive",
+      "brostep",
+      "club"
+    ],
+    "cover": "covers/razeb-go.svg",
+    "style": "EDM, rave, dark EDM, brostep, electronic, dance, unexpected drop, explosive drop, heavy drop, hard drop, epic drop, bass drop, drop with silence, drop climax, drop impact, BPM 152, 808 bass, deep bass, heavy bass, sub bass, distorted bass, reese bass, rumbling bass, fat bass, hard hitting bass, punchy kick, hard kick, aggressive drums, heavy drums, fast hi hats, clap, heavy sidechain, groovy, driving rhythm, syncopated, offbeat, chaotic, aggressive, powerful, intense, raw, gritty, modern, underground, high energy, dense arrangement, dynamic arrangement, beat switch, genre switch, hard transition, drop switch, memorable hook, tape stop, glitch effects, reverse effects, impacts, stutter effects, studio quality, high fidelity, punchy mix, wide mix, deep low end, no clipping, professional mastering, male vocal, spoken vocals, shout, yell, aggressive vocal, angry delivery, commanding voice, in your face, upfront vocal, short staccato vocal, raspy voice, gritty voice",
+    "prompt": "[instrumental]\n[NO INTRO]\n[INSTANT START]\n[START WITH DROP]\n[TEMPO: 152 BPM]\n[KEY: D MINOR]\n[4/4]\n\n[DROP]\n[First sound is already a nuclear club smash]\n[Not bells]\n[Not the previous bell drop]\n[Snarling distorted bass riff notes: D F A C then D F Bb A]\n[808 bass and sub bass crushing under it]\n[Reese bass movement between kicks]\n[Hard kick under the bass]\n[Heavy sidechain body punch]\n[Aggressive drums]\n[Clap walls]\n[Fast hi hats]\n[One beat silence holes that feel violent]\n[Change bass rhythm every four bars]\n[About twenty five seconds of pure razeb]\n\n[HARD CUT]\n[CUT TO SILENCE]\n[DRAMATIC PAUSE]\n[shout]\n[yell]\n[aggressive vocal]\n[angry delivery]\n[commanding voice]\n[in your face]\n[raspy voice]\n[short staccato vocal]\n[Clear full words]\nDJ Зууббастик\nРазъёб!\n\n[IMPACT]\n[DROP]\n[Drop switch into a totally different weapon]\n[Halftime feel for eight bars only]\n[Huge brostep style reese bass dive notes: F A C Eb]\n[Wobble answers the snare]\n[Then SNAP back to full speed 152 BPM EDM]\n[New hard hitting bass notes: A C E G]\n[Fat bass stacked with distorted bass]\n[Faster hats than drop one]\n[More violent gaps]\n[About thirty five seconds]\n\n[BREAKDOWN]\n[Remove drums]\n[Only rumbling bass pulse]\n[SHORT PAUSE]\n[Whoosh]\n[REVERSE]\n[STUTTER]\n[Tape stop]\n[One beat silence]\n\n[HOOK]\n[LOOP]\n[REPEAT]\n[MEMORABLE HOOK]\n[chant]\n[shout]\n[yell]\n[aggressive vocal]\n[angry delivery]\n[Clear full words]\n[Every syllable audible]\nПогнали!\nПогнали!\n\n[DROP]\n[Hook chops under the destroyer groove]\n[vocal chops]\n[Bass drop into new figure notes: E G B D]\n[808 bass plus reese bass trading hits]\n[Aggressive drums maximum]\n[Glitch cuts every eight bars]\n[STUTTER]\n[IMPACT]\n[About thirty seconds]\n\n[DROP]\n[Final climax]\n[Drop climax denser than everything before]\n[Wall of sound]\n[Hard hitting bass notes: G Bb D F]\n[Distorted bass and fat bass stacked]\n[CALLBACK]\nРазъёб!\n[One beat silence]\n[HARD ENDING]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "Разъёб!",
+      "Погнали!"
+    ],
+    "durationSec": 208,
+    "id": "razeb-go",
+    "title": "Razeb Go",
+    "src": "tracks/razeb-go.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Nuclear EDM rave from 0 with Razeb shout and Pognaili hook.",
+    "bpm": 152,
+    "tags": [
+      "edm",
+      "rave",
+      "152 bpm",
+      "aggressive",
+      "brostep",
+      "club"
+    ],
+    "cover": "covers/razeb-go.svg",
+    "style": "EDM, rave, dark EDM, brostep, electronic, dance, unexpected drop, explosive drop, heavy drop, hard drop, epic drop, bass drop, drop with silence, drop climax, drop impact, BPM 152, 808 bass, deep bass, heavy bass, sub bass, distorted bass, reese bass, rumbling bass, fat bass, hard hitting bass, punchy kick, hard kick, aggressive drums, heavy drums, fast hi hats, clap, heavy sidechain, groovy, driving rhythm, syncopated, offbeat, chaotic, aggressive, powerful, intense, raw, gritty, modern, underground, high energy, dense arrangement, dynamic arrangement, beat switch, genre switch, hard transition, drop switch, memorable hook, tape stop, glitch effects, reverse effects, impacts, stutter effects, studio quality, high fidelity, punchy mix, wide mix, deep low end, no clipping, professional mastering, male vocal, spoken vocals, shout, yell, aggressive vocal, angry delivery, commanding voice, in your face, upfront vocal, short staccato vocal, raspy voice, gritty voice",
+    "prompt": "[instrumental]\n[NO INTRO]\n[INSTANT START]\n[START WITH DROP]\n[TEMPO: 152 BPM]\n[KEY: D MINOR]\n[4/4]\n\n[DROP]\n[First sound is already a nuclear club smash]\n[Not bells]\n[Not the previous bell drop]\n[Snarling distorted bass riff notes: D F A C then D F Bb A]\n[808 bass and sub bass crushing under it]\n[Reese bass movement between kicks]\n[Hard kick under the bass]\n[Heavy sidechain body punch]\n[Aggressive drums]\n[Clap walls]\n[Fast hi hats]\n[One beat silence holes that feel violent]\n[Change bass rhythm every four bars]\n[About twenty five seconds of pure razeb]\n\n[HARD CUT]\n[CUT TO SILENCE]\n[DRAMATIC PAUSE]\n[shout]\n[yell]\n[aggressive vocal]\n[angry delivery]\n[commanding voice]\n[in your face]\n[raspy voice]\n[short staccato vocal]\n[Clear full words]\nDJ Зууббастик\nРазъёб!\n\n[IMPACT]\n[DROP]\n[Drop switch into a totally different weapon]\n[Halftime feel for eight bars only]\n[Huge brostep style reese bass dive notes: F A C Eb]\n[Wobble answers the snare]\n[Then SNAP back to full speed 152 BPM EDM]\n[New hard hitting bass notes: A C E G]\n[Fat bass stacked with distorted bass]\n[Faster hats than drop one]\n[More violent gaps]\n[About thirty five seconds]\n\n[BREAKDOWN]\n[Remove drums]\n[Only rumbling bass pulse]\n[SHORT PAUSE]\n[Whoosh]\n[REVERSE]\n[STUTTER]\n[Tape stop]\n[One beat silence]\n\n[HOOK]\n[LOOP]\n[REPEAT]\n[MEMORABLE HOOK]\n[chant]\n[shout]\n[yell]\n[aggressive vocal]\n[angry delivery]\n[Clear full words]\n[Every syllable audible]\nПогнали!\nПогнали!\n\n[DROP]\n[Hook chops under the destroyer groove]\n[vocal chops]\n[Bass drop into new figure notes: E G B D]\n[808 bass plus reese bass trading hits]\n[Aggressive drums maximum]\n[Glitch cuts every eight bars]\n[STUTTER]\n[IMPACT]\n[About thirty seconds]\n\n[DROP]\n[Final climax]\n[Drop climax denser than everything before]\n[Wall of sound]\n[Hard hitting bass notes: G Bb D F]\n[Distorted bass and fat bass stacked]\n[CALLBACK]\nРазъёб!\n[One beat silence]\n[HARD ENDING]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "Разъёб!",
+      "Погнали!"
+    ],
+    "durationSec": 208,
+    "id": "razeb-go-v2",
+    "title": "Razeb Go (v2)",
+    "src": "tracks/razeb-go-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Hypnotic electro New Year club: dark bell motif, delayed 808 drop, S novym godom.",
+    "bpm": 140,
+    "tags": [
+      "edm",
+      "rave",
+      "electro",
+      "140 bpm",
+      "bells",
+      "new year",
+      "club"
+    ],
+    "cover": "covers/hypno-ng.svg",
+    "style": "EDM, rave, electro, dark EDM, electronic, dance, BPM 140, unexpected drop, delayed drop, drop switch, double drop, 808 bass, clean bass, sub bass, heavy bass, punchy kick, open hi hat, clap, glitch percussion, bells, dark bells, champagne cork pop, distant fireworks, adult New Year club night, hypnotic, stylish, modern, underground, high energy, wide arrangement, dynamic arrangement, sparse then dense, beat switch, hard ending, studio quality, high fidelity, punchy mix, wide mix, deep low end, no clipping, professional mastering, spoken vocals, male vocal, dry vocal, short staccato vocal, shout",
+    "prompt": "[START WITH BEAT]\n[TEMPO: 140 BPM]\n[KEY: B MINOR]\n[4/4]\n[instrumental]\n\n[DROP]\n[Main motif is weird pitched New Year bells, not a generic bass loop]\n[Bell hook notes: B D F# A, short, sharp, slightly detuned on purpose]\n[Clean bass and sub bass support under the bells]\n[Punchy kick]\n[Open hi hats sparse]\n[Clap late]\n[Groove feels hypnotic and adult club, not festival neural wallpaper]\n[Champagne cork pop as a one shot on bar twelve]\n[Keep this motif identity for the first ride]\n\n[INTERLUDE]\n[Kick drops out]\n[Only bell motif and sub pulse]\n[Distant fireworks stereo flicker]\n[Door is not used]\n[Western is not used]\n[Bear is not used]\n\n[DROP]\n[Delayed drop feel]\n[Second drop is different: 808 bass takes the lead]\n[Bass figure notes: F# A C# E]\n[Bells become answering percussion only]\n[Busier hats]\n[Glitch percussion fills]\n[Denser than the first ride]\n\n[HOOK]\n[spoken word]\n[dry vocal]\n[short staccato vocal]\n[shout]\n[Clear full words]\nDJ Зууббастик\nС новым годом!\n\n[DROP]\n[Double drop energy]\n[Bell motif returns bigger notes: D F# A C#]\n[808 bass and heavy bass locked]\n[Cork pops on transitions]\n[Fireworks hits between phrases]\n[LOOP]\nС новым годом!\nС новым годом!\n[vocal chops]\n\n[OUTRO]\n[Bells alone two bars]\n[One cork]\n[HARD ENDING]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "С новым годом!"
+    ],
+    "durationSec": 196,
+    "id": "hypno-ng",
+    "title": "Hypno NG",
+    "src": "tracks/hypno-ng.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Hypnotic electro New Year club: dark bell motif, delayed 808 drop, S novym godom.",
+    "bpm": 140,
+    "tags": [
+      "edm",
+      "rave",
+      "electro",
+      "140 bpm",
+      "bells",
+      "new year",
+      "club"
+    ],
+    "cover": "covers/hypno-ng.svg",
+    "style": "EDM, rave, electro, dark EDM, electronic, dance, BPM 140, unexpected drop, delayed drop, drop switch, double drop, 808 bass, clean bass, sub bass, heavy bass, punchy kick, open hi hat, clap, glitch percussion, bells, dark bells, champagne cork pop, distant fireworks, adult New Year club night, hypnotic, stylish, modern, underground, high energy, wide arrangement, dynamic arrangement, sparse then dense, beat switch, hard ending, studio quality, high fidelity, punchy mix, wide mix, deep low end, no clipping, professional mastering, spoken vocals, male vocal, dry vocal, short staccato vocal, shout",
+    "prompt": "[START WITH BEAT]\n[TEMPO: 140 BPM]\n[KEY: B MINOR]\n[4/4]\n[instrumental]\n\n[DROP]\n[Main motif is weird pitched New Year bells, not a generic bass loop]\n[Bell hook notes: B D F# A, short, sharp, slightly detuned on purpose]\n[Clean bass and sub bass support under the bells]\n[Punchy kick]\n[Open hi hats sparse]\n[Clap late]\n[Groove feels hypnotic and adult club, not festival neural wallpaper]\n[Champagne cork pop as a one shot on bar twelve]\n[Keep this motif identity for the first ride]\n\n[INTERLUDE]\n[Kick drops out]\n[Only bell motif and sub pulse]\n[Distant fireworks stereo flicker]\n[Door is not used]\n[Western is not used]\n[Bear is not used]\n\n[DROP]\n[Delayed drop feel]\n[Second drop is different: 808 bass takes the lead]\n[Bass figure notes: F# A C# E]\n[Bells become answering percussion only]\n[Busier hats]\n[Glitch percussion fills]\n[Denser than the first ride]\n\n[HOOK]\n[spoken word]\n[dry vocal]\n[short staccato vocal]\n[shout]\n[Clear full words]\nDJ Зууббастик\nС новым годом!\n\n[DROP]\n[Double drop energy]\n[Bell motif returns bigger notes: D F# A C#]\n[808 bass and heavy bass locked]\n[Cork pops on transitions]\n[Fireworks hits between phrases]\n[LOOP]\nС новым годом!\nС новым годом!\n[vocal chops]\n\n[OUTRO]\n[Bells alone two bars]\n[One cork]\n[HARD ENDING]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "С новым годом!"
+    ],
+    "durationSec": 194,
+    "id": "hypno-ng-v2",
+    "title": "Hypno NG (v2)",
+    "src": "tracks/hypno-ng-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "EDM rave New Year smash: classic winter bell melody, huge bass, S novym godom.",
+    "bpm": 150,
+    "tags": [
+      "edm",
+      "rave",
+      "bells",
+      "150 bpm",
+      "new year",
+      "big room",
+      "club"
+    ],
+    "cover": "covers/ding-bells.svg",
+    "style": "EDM, rave, big room, bass house, club banger, dance, festival club, BPM 150, unexpected drop, explosive drop, heavy drop, hard drop, bass drop, drop with silence, drop impact, groovy, driving, heavy sidechain, bouncing bass, rolling bass, fat bass, 808 bass, sub bass, distorted bass, hard hitting bass, punchy kick, hard kick, clap walls, busy hats, open hi hat, bright bells, sleigh bells, party bells, metallic bells, supersaw lead, bright stab, wide supersaw, euphoric, powerful, intense, high energy, adult New Year party, champagne cork pop, party whistle, dense arrangement, dynamic arrangement, beat switch, drop switch, memorable hook, studio quality, high fidelity, punchy mix, wide mix, deep low end, crystal clear, no clipping, professional mastering, spoken vocals, male vocal, shout, yell, dry vocal, short staccato vocal, angry grin delivery, commanding voice",
+    "prompt": "[START WITH DROP]\n[TEMPO: 150 BPM]\n[KEY: C MAJOR]\n[4/4]\n[instrumental]\n\n[DROP]\n[First hit is already the main club drop]\n[Dancefloor smash, not soft wallpaper]\n[Main hook is a bright pitched New Year bell melody everyone knows from winter parties]\n[Play this exact bell melody clearly and catchy on bright bells plus metallic sleigh bells]\n[Phrase A notes: E E E, then E E E, then E G C D E]\n[Phrase B notes: F F F F, then F E E E, then E D D E D, then G]\n[Repeat Phrase A]\n[Phrase C notes: F F F F, then F E E E, then G G F D C]\n[Short staccato notes, festive and sharp, slightly louder on the last note of each phrase]\n[Under the melody: bouncing bass and rolling bass notes C G C Eb then C G Bb G]\n[Fat bass, 808 bass, sub bass crushing the chest]\n[Distorted bass growls between kicks]\n[Punchy kick four on the floor]\n[Heavy sidechain so the bells pump]\n[Clap walls]\n[Busy hats]\n[Signature spice: party whistle answers the end of Phrase B]\n[Champagne cork pop answers the final C of Phrase C]\n[Keep the melody readable even when the bass is huge]\n[About thirty seconds of pure drop]\n\n[BREAKDOWN]\n[Energy falls on purpose]\n[Kick and bass mute]\n[Only the bright bell melody alone, Phrase A soft then louder]\n[Sleigh bells shake quietly]\n[One cork]\n[Keep short]\n\n[BUILD]\n[Snare roll accelerates]\n[Hats 8ths to 16ths]\n[Riser]\n[Bass ghost notes sneak in]\n[Melody chops stutter: E E E then silence]\n[One beat hole]\n[spoken word]\n[dry vocal]\n[short staccato vocal]\n[shout]\n[yell]\n[angry grin delivery]\n[commanding voice]\n[Clear full words]\n[wet mouth open before the shout]\n[lip smack once]\nDJ Зууббастик\nС новым годом!\n\n[DROP]\n[Denser and brighter than Drop 1 at the same BPM]\n[Same bell melody Phrase A B A C but thicker]\n[Bells doubled with wide supersaw lead playing the same notes]\n[More bouncing bass notes: Eb G Bb D then Eb G C Bb]\n[Busier hats]\n[Clap stacks]\n[Party whistle every eight bars]\n[LOOP]\nС новым годом!\nС новым годом!\n[vocal chops on the last syllable]\n[Melody and vocal lock so the drop feels like a New Year anthem smash]\n\n[FINAL PEAK]\n[Even denser than Drop 2]\n[Full Phrase A into Phrase C at maximum width]\n[Rolling bass maximum bounce]\n[Supersaw + bright bells + sleigh bells stacked]\n[One whistle]\n[One cork into silence]\n[HARD ENDING]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "С новым годом!"
+    ],
+    "durationSec": 202,
+    "id": "ding-bells",
+    "title": "Ding Bells",
+    "src": "tracks/ding-bells.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "EDM rave New Year smash: classic winter bell melody, huge bass, S novym godom.",
+    "bpm": 150,
+    "tags": [
+      "edm",
+      "rave",
+      "bells",
+      "150 bpm",
+      "new year",
+      "big room",
+      "club"
+    ],
+    "cover": "covers/ding-bells.svg",
+    "style": "EDM, rave, big room, bass house, club banger, dance, festival club, BPM 150, unexpected drop, explosive drop, heavy drop, hard drop, bass drop, drop with silence, drop impact, groovy, driving, heavy sidechain, bouncing bass, rolling bass, fat bass, 808 bass, sub bass, distorted bass, hard hitting bass, punchy kick, hard kick, clap walls, busy hats, open hi hat, bright bells, sleigh bells, party bells, metallic bells, supersaw lead, bright stab, wide supersaw, euphoric, powerful, intense, high energy, adult New Year party, champagne cork pop, party whistle, dense arrangement, dynamic arrangement, beat switch, drop switch, memorable hook, studio quality, high fidelity, punchy mix, wide mix, deep low end, crystal clear, no clipping, professional mastering, spoken vocals, male vocal, shout, yell, dry vocal, short staccato vocal, angry grin delivery, commanding voice",
+    "prompt": "[START WITH DROP]\n[TEMPO: 150 BPM]\n[KEY: C MAJOR]\n[4/4]\n[instrumental]\n\n[DROP]\n[First hit is already the main club drop]\n[Dancefloor smash, not soft wallpaper]\n[Main hook is a bright pitched New Year bell melody everyone knows from winter parties]\n[Play this exact bell melody clearly and catchy on bright bells plus metallic sleigh bells]\n[Phrase A notes: E E E, then E E E, then E G C D E]\n[Phrase B notes: F F F F, then F E E E, then E D D E D, then G]\n[Repeat Phrase A]\n[Phrase C notes: F F F F, then F E E E, then G G F D C]\n[Short staccato notes, festive and sharp, slightly louder on the last note of each phrase]\n[Under the melody: bouncing bass and rolling bass notes C G C Eb then C G Bb G]\n[Fat bass, 808 bass, sub bass crushing the chest]\n[Distorted bass growls between kicks]\n[Punchy kick four on the floor]\n[Heavy sidechain so the bells pump]\n[Clap walls]\n[Busy hats]\n[Signature spice: party whistle answers the end of Phrase B]\n[Champagne cork pop answers the final C of Phrase C]\n[Keep the melody readable even when the bass is huge]\n[About thirty seconds of pure drop]\n\n[BREAKDOWN]\n[Energy falls on purpose]\n[Kick and bass mute]\n[Only the bright bell melody alone, Phrase A soft then louder]\n[Sleigh bells shake quietly]\n[One cork]\n[Keep short]\n\n[BUILD]\n[Snare roll accelerates]\n[Hats 8ths to 16ths]\n[Riser]\n[Bass ghost notes sneak in]\n[Melody chops stutter: E E E then silence]\n[One beat hole]\n[spoken word]\n[dry vocal]\n[short staccato vocal]\n[shout]\n[yell]\n[angry grin delivery]\n[commanding voice]\n[Clear full words]\n[wet mouth open before the shout]\n[lip smack once]\nDJ Зууббастик\nС новым годом!\n\n[DROP]\n[Denser and brighter than Drop 1 at the same BPM]\n[Same bell melody Phrase A B A C but thicker]\n[Bells doubled with wide supersaw lead playing the same notes]\n[More bouncing bass notes: Eb G Bb D then Eb G C Bb]\n[Busier hats]\n[Clap stacks]\n[Party whistle every eight bars]\n[LOOP]\nС новым годом!\nС новым годом!\n[vocal chops on the last syllable]\n[Melody and vocal lock so the drop feels like a New Year anthem smash]\n\n[FINAL PEAK]\n[Even denser than Drop 2]\n[Full Phrase A into Phrase C at maximum width]\n[Rolling bass maximum bounce]\n[Supersaw + bright bells + sleigh bells stacked]\n[One whistle]\n[One cork into silence]\n[HARD ENDING]",
+    "lyrics": [
+      "DJ Зууббастик",
+      "С новым годом!"
+    ],
+    "durationSec": 206,
+    "id": "ding-bells-v2",
+    "title": "Ding Bells (v2)",
+    "src": "tracks/ding-bells-v2.mp3"
   }
 ]
