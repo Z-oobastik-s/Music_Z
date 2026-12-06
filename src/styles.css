@@ -2702,16 +2702,41 @@ button img, a img {
 }
 .backdrop.is-open { display: block; }
 
+/* Phone shell: one document scroll, drawer nav, stacked mini player.
+   Desktop keeps the inner-scroll kit above this breakpoint. */
 @media (max-width: 980px) {
   :root, [data-theme="dark"], [data-theme="light"] {
-    --player-h: 112px;
-    --gap: 6px;
+    --gap: 8px;
+    --player-h: auto;
+    --player-clearance: calc(168px + env(safe-area-inset-bottom, 0px));
   }
+
+  html, body, #app {
+    height: auto;
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    touch-action: pan-y;
+    overscroll-behavior-y: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+  html.is-scroll-lock,
+  html.is-scroll-lock body {
+    overflow: hidden;
+  }
+  html.is-scroll-lock body {
+    position: fixed;
+    left: 0;
+    right: 0;
+    width: 100%;
+  }
+
   .shell {
-    grid-template-columns: 1fr;
+    display: block;
     height: auto;
     min-height: 100dvh;
     overflow: visible;
+    padding-bottom: var(--player-clearance);
   }
   .side {
     position: fixed;
@@ -2780,7 +2805,10 @@ button img, a img {
     contain: none;
     -webkit-overflow-scrolling: auto;
   }
-  .lyrics-panel { max-height: 280px; }
+  .lyrics-panel { max-height: none; }
+  .lyrics-body { overflow: visible; flex: none; }
+  .browse-grid { overflow: visible; }
+  .page-panel .track-list { overflow: visible; flex: none; }
   .deco-panel { display: none; }
 
   .topbar {
@@ -2853,69 +2881,99 @@ button img, a img {
     height: 2.35rem;
   }
 
+  /* Mini player: title row, transport row, seek row, volume row.
+     Title never shares a row with the transport, so it cannot paint over the buttons. */
   .player {
+    left: 0;
+    right: 0;
+    bottom: 0;
     height: auto;
-    min-height: var(--player-h);
-    padding: 0.55rem 0.7rem 0.5rem;
+    min-height: 0;
+    overflow: hidden;
     align-items: stretch;
+    border-radius: 18px 18px 0 0;
+    border-bottom: 0;
+    padding: 0.5rem 0.7rem calc(0.45rem + var(--safe-bottom));
+    background: color-mix(in srgb, var(--panel) 92%, black);
   }
   .player-row {
-    grid-template-columns: minmax(0, 1fr) auto auto;
-    grid-template-rows: auto auto;
-    gap: 0.35rem 0.35rem;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "now queue"
+      "ctrl ctrl"
+      "seek time"
+      "vol vol";
+    gap: 0.28rem 0.45rem;
     align-items: center;
+    width: 100%;
+    min-width: 0;
   }
-  .now-play { grid-column: 1; grid-row: 1; }
+  .now-play {
+    grid-area: now;
+    min-width: 0;
+    width: auto;
+    max-width: 100%;
+    overflow: hidden;
+  }
   .now-play img {
-    width: 42px;
-    height: 42px;
+    width: 40px;
+    height: 40px;
+  }
+  .now-play strong,
+  .now-play span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   .player-ctrl {
-    grid-column: 2;
-    grid-row: 1;
-    justify-self: end;
-    gap: 0.05rem;
+    grid-area: ctrl;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    gap: 0.15rem;
   }
   .player-ctrl button {
-    width: 2.35rem;
-    height: 2.35rem;
+    width: 2.5rem;
+    height: 2.5rem;
+    flex: 0 0 auto;
   }
   .player-ctrl .play-main {
-    width: 2.7rem;
-    height: 2.7rem;
+    width: 2.85rem;
+    height: 2.85rem;
   }
   .player-side {
-    display: flex;
-    grid-column: 3;
-    grid-row: 1;
-    align-items: center;
-    justify-content: flex-end;
-    gap: 0;
-    min-width: 0;
+    display: contents;
   }
-  .player-side > svg,
-  .player-side > input[type="range"] {
-    display: none;
-  }
+  .player-side > svg { display: none; }
   .player-side .queue-btn {
-    width: 2.35rem;
-    height: 2.35rem;
+    grid-area: queue;
+    width: 2.5rem;
+    height: 2.5rem;
+    justify-self: end;
+  }
+  .player-side input[type="range"] {
+    display: block;
+    grid-area: vol;
+    width: 100%;
+    min-width: 0;
+    height: 1.6rem;
+    margin: 0;
   }
   .wave-seek {
-    grid-column: 1 / 3;
-    grid-row: 2;
+    grid-area: seek;
     display: flex;
     min-width: 0;
+    width: auto;
   }
   .player-time {
-    grid-column: 3;
-    grid-row: 2;
+    grid-area: time;
     display: flex;
     justify-self: end;
-    align-self: center;
     font-size: 0.62rem;
+    white-space: nowrap;
   }
-  .wave-wrap { height: 28px; }
+  .wave-wrap { height: 26px; }
 
   .hero-art,
   .hero-banner {
@@ -2962,36 +3020,31 @@ button img, a img {
 }
 
 @media (max-width: 480px) {
-  :root, [data-theme="dark"], [data-theme="light"] {
-    --player-h: 108px;
-  }
   .theme-label { font-size: 0.52rem; }
   .hero-art,
-  .hero-banner { height: 100px; }
-  .hero-brand-mark { max-height: 46px; }
+  .hero-banner { height: 96px; }
+  .hero-brand-mark { max-height: 44px; }
   .hero-brand-tag { display: none; }
   .hero-girl-stage { --hero-girl-scale: 0.85; }
-  .hero-actions { grid-template-columns: 1fr 1fr 2.35rem; gap: 0.3rem; }
-  .player {
-    padding: 0.45rem 0.55rem 0.4rem;
+  .hero-actions {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 2.4rem;
+    gap: 0.3rem;
   }
-  .player-ctrl button {
-    width: 2.2rem;
-    height: 2.2rem;
+  .hero-actions .btn {
+    font-size: 0.56rem;
+    letter-spacing: 0.04em;
+    padding: 0.4rem 0.35rem;
   }
+  .player { padding: 0.4rem 0.55rem calc(0.35rem + var(--safe-bottom)); }
+  .player-ctrl button { width: 2.25rem; height: 2.25rem; }
+  .player-ctrl .play-main { width: 2.6rem; height: 2.6rem; }
   .now-play strong { font-size: 0.78rem; }
-  .track-actions {
-    padding-left: calc(1.35rem + 40px + 0.5rem);
-  }
-  .panel-head {
-    gap: 0.35rem;
-    flex-wrap: wrap;
-  }
+  .panel-head { gap: 0.35rem; flex-wrap: wrap; }
 }
 
-/* Keep player clearance in sync when bar grows with content */
-@media (max-width: 980px) {
-  :root, [data-theme="dark"], [data-theme="light"] {
-    --player-clearance: calc(var(--player-h) + var(--gap) * 2 + var(--safe-bottom) + 10px);
-  }
+@media (max-width: 980px) and (orientation: landscape) {
+  .hero-art,
+  .hero-banner { height: 72px; }
+  .player-side input[type="range"] { display: none; }
+  .player-row { grid-template-areas: "now queue" "ctrl ctrl" "seek time"; }
 }

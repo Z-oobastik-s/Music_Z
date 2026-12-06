@@ -541,9 +541,31 @@ function render(tracks: Track[]): void {
   let browseList: Track[] | null = null;
   let browseTitle: string | null = null;
 
+  let scrollLocks = 0;
+  let scrollLockY = 0;
+
+  function lockPageScroll(): void {
+    if (scrollLocks === 0) {
+      scrollLockY = window.scrollY;
+      document.documentElement.classList.add("is-scroll-lock");
+      document.body.style.top = `-${scrollLockY}px`;
+    }
+    scrollLocks += 1;
+  }
+
+  function unlockPageScroll(): void {
+    scrollLocks = Math.max(0, scrollLocks - 1);
+    if (scrollLocks > 0) return;
+    document.documentElement.classList.remove("is-scroll-lock");
+    document.body.style.top = "";
+    window.scrollTo(0, scrollLockY);
+  }
+
   function closeSide(): void {
+    const wasOpen = side.classList.contains("is-open");
     side.classList.remove("is-open");
     backdrop.classList.remove("is-open");
+    if (wasOpen) unlockPageScroll();
   }
 
   function setView(id: ViewId): void {
@@ -566,6 +588,7 @@ function render(tracks: Track[]): void {
     if (id === "genres") paintGenres();
     if (id === "music" || id === "home") paintList();
     closeSide();
+    if (window.matchMedia("(max-width: 980px)").matches) window.scrollTo(0, 0);
   }
 
   function playList(list: Track[], start?: Track): void {
@@ -757,7 +780,7 @@ function render(tracks: Track[]): void {
     modalBody.textContent = text;
     modalText = text;
     modalCopy.hidden = false;
-    modal.hidden = false;
+    revealModal();
   }
 
   function setQueueBtnActive(on: boolean): void {
@@ -775,7 +798,7 @@ function render(tracks: Track[]): void {
     if (!q.length) {
       modalBody.className = "modal-body modal-queue";
       modalBody.innerHTML = `<p class="queue-empty">Очередь пуста: выбери трек.</p>`;
-      modal.hidden = false;
+      revealModal();
       return;
     }
     modalBody.className = "modal-body modal-queue";
@@ -796,14 +819,22 @@ function render(tracks: Track[]): void {
         closeModal();
       });
     });
+    revealModal();
+  }
+
+  function revealModal(): void {
+    const wasHidden = modal.hidden;
     modal.hidden = false;
+    if (wasHidden) lockPageScroll();
   }
 
   function closeModal(): void {
+    const wasOpen = !modal.hidden;
     modal.hidden = true;
     modalMode = "text";
     modal.querySelector(".modal-card")?.classList.remove("modal-card--queue");
     setQueueBtnActive(false);
+    if (wasOpen) unlockPageScroll();
   }
 
   app.querySelectorAll("[data-modal-close], [data-modal-close2]").forEach((el) => {
@@ -1454,8 +1485,13 @@ function render(tracks: Track[]): void {
   });
 
   app.querySelector<HTMLButtonElement>("[data-menu]")!.addEventListener("click", () => {
+    if (side.classList.contains("is-open")) {
+      closeSide();
+      return;
+    }
     side.classList.add("is-open");
     backdrop.classList.add("is-open");
+    lockPageScroll();
   });
   backdrop.addEventListener("click", () => {
     side.classList.remove("is-open");
@@ -1595,17 +1631,16 @@ function render(tracks: Track[]): void {
   paintLyrics();
   paintDeco();
 
-  const playerBar = app.querySelector<HTMLElement>("footer.player") ?? document.querySelector<HTMLElement>("footer.player");
+  const playerBar = app.querySelector<HTMLElement>("footer.player");
+  let lastPlayerH = 0;
   const syncPlayerClearance = (): void => {
-    const el = playerBar ?? document.querySelector<HTMLElement>("footer.player");
-    if (!el) return;
-    const h = Math.ceil(el.getBoundingClientRect().height);
-    if (h > 0) {
-      document.documentElement.style.setProperty("--player-h", `${h}px`);
-    }
+    if (!playerBar || !window.matchMedia("(max-width: 980px)").matches) return;
+    const h = Math.ceil(playerBar.getBoundingClientRect().height);
+    if (h < 40 || Math.abs(h - lastPlayerH) < 2) return;
+    lastPlayerH = h;
+    document.documentElement.style.setProperty("--player-clearance", `${h + 8}px`);
   };
   syncPlayerClearance();
-  requestAnimationFrame(syncPlayerClearance);
   window.addEventListener("resize", syncPlayerClearance, { passive: true });
   window.visualViewport?.addEventListener("resize", syncPlayerClearance, { passive: true });
   if (typeof ResizeObserver !== "undefined" && playerBar) {
