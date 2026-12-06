@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="80%">
+      <stop offset="0%" stop-color="#1c1428"/>
+      <stop offset="55%" stop-color="#0a0814"/>
+      <stop offset="100%" stop-color="#030208"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <circle cx="200" cy="180" r="18" fill="#ff2d55" opacity="0.9"/>
+  <circle cx="280" cy="180" r="18" fill="#ff2d55" opacity="0.55"/>
+  <circle cx="360" cy="180" r="18" fill="#ff2d55" opacity="0.3"/>
+  <path d="M120 400 L200 280 L280 420 L360 260 L440 400 L520 300" fill="none" stroke="#7b5cff" stroke-width="6" opacity="0.7"/>
+  <rect x="160" y="480" width="320" height="24" rx="8" fill="#ff2d55" opacity="0.85"/>
+</svg>
