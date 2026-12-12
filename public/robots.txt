@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /Music_Z/
+
+User-agent: Yandex
+Allow: /Music_Z/
+
+User-agent: Googlebot
+Allow: /Music_Z/
+
+Sitemap: https://zoobastik.me/Music_Z/sitemap.xml
