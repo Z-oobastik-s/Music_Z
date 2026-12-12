@@ -60,6 +60,13 @@ function homeJsonLd(tracks: TrackRow[]): string {
       url: `${SITE}/`,
       name: "Music_Z",
       alternateName: [
+        "зуубфонотека",
+        "музыкзетклуб",
+        "zoobmuziket",
+        "зуубрейвволт",
+        "mzredvault",
+        "Music_Z Red Vault",
+        "DJЗууббастик МузыкЗет",
         "Music Z",
         "MusicZ",
         "music z",
@@ -72,7 +79,7 @@ function homeJsonLd(tracks: TrackRow[]): string {
         "Zoobastik Music_Z",
       ],
       description:
-        "Music_Z (Music Z, музыка З, Зет, зэт): онлайн библиотека треков Zoobastiks. EDM, rave, bass house, dark deep, club music. Сайт и GitHub.",
+        "зуубфонотека / музыкзетклуб / zoobmuziket / зуубрейвволт: фирменный каталог Music_Z by Zoobastiks. EDM, rave, bass house, dark deep.",
       inLanguage: "ru-RU",
       publisher: { "@id": `${SITE}/#artist` },
       sameAs: ["https://github.com/Z-oobastik-s/Music_Z"],
