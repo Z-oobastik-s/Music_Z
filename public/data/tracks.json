@@ -7803,5 +7803,147 @@
     "id": "ding-bells-v2",
     "title": "Ding Bells (v2)",
     "src": "tracks/ding-bells-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "EDM rave pump with cinematic film violin hook and orchestral stinger triggers.",
+    "bpm": 140,
+    "tags": [
+      "edm",
+      "rave",
+      "violin",
+      "140 bpm",
+      "cinematic",
+      "bass house",
+      "club"
+    ],
+    "cover": "covers/film-violin.svg",
+    "style": "EDM, rave, bass house, big room, club banger, dance, BPM 140, unexpected drop, explosive drop, heavy drop, hard drop, groovy, driving, heavy sidechain, bouncing bass, rolling bass, fat bass, 808 bass, sub bass, punchy kick, hard kick, clap walls, fast hi hats, cinematic violin, epic violin, film score violin, emotional violin lead, wide supersaw, orchestral stinger, reverse cymbal, powerful, intense, high energy, dark glamorous, modern, underground, dense arrangement, memorable hook, studio quality, high fidelity, punchy mix, wide mix, deep low end, crystal clear, no clipping, professional mastering, spoken vocals, male vocal, shout, dry vocal, short staccato vocal, no long vowels, angry grin delivery",
+    "prompt": "[START WITH DROP]\n[TEMPO: 140 BPM]\n[KEY: D MINOR]\n[4/4]\n[instrumental]\n[Club rave only]\n[Not parade]\n[Not march]\n[Not fanfare]\n\n[DROP]\n[Instant club pump from the first hit]\n[No long build]\n[No soft intro]\n[Bouncing bass and rolling bass notes: D A D F then D A C A]\n[Fat bass, 808 bass, sub bass]\n[Punchy kick]\n[Heavy sidechain body bounce]\n[Clap walls]\n[Fast hi hats]\n[Epic cinematic violin plays a sticky film score hook over the groove]\n[Violin hook notes: D F A C then D F Bb A, long singing notes but club timed]\n[Violin tone like a dark movie theme, beautiful and sharp, not soft ballad]\n[Wide supersaw quietly supports the violin]\n[Keep this as a loop people can ride]\n[About thirty seconds]\n[No vocals]\n\n[TRIGGER]\n[Hard cut]\n[One signature trigger only]\n[Huge orchestral stinger hit]\n[Reverse cymbal suck into one beat hole]\n[Silence for one beat]\n\n[DROP]\n[Immediate drop loop, even more pumping]\n[Same bass identity denser: F A C Eb then F A D C]\n[Busier hats]\n[Violin returns bigger, same hook notes one octave higher: D F A C, D F Bb A]\n[Violin and bass locked]\n[This drop must slam and hypnotize]\n[About thirty seconds]\n[No vocals]\n\n[HARD CUT]\n[One beat hole]\n[spoken word]\n[dry vocal]\n[short staccato vocal]\n[shout]\n[Clear full words]\n[NO melodic singing]\n[NO word stretching]\n[Alone]\nDJ Зууббастик\n\n[DROP]\n[Back to the pump instantly]\n[No long build]\n[Violin hook again]\n[Bass bounce maximum]\n[About sixteen bars]\n[No vocals]\n\n[TRIGGER]\n[Same orchestral stinger]\n[One beat hole]\n\n[DROP]\n[Final denser peak loop]\n[Violin widest and most cinematic]\n[Rolling bass maximum bounce]\n[Clap walls]\n[Fast hats]\n[HARD ENDING]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "durationSec": 201,
+    "id": "film-violin",
+    "title": "Film Violin",
+    "src": "tracks/film-violin.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "EDM rave pump with cinematic film violin hook and orchestral stinger triggers.",
+    "bpm": 140,
+    "tags": [
+      "edm",
+      "rave",
+      "violin",
+      "140 bpm",
+      "cinematic",
+      "bass house",
+      "club"
+    ],
+    "cover": "covers/film-violin.svg",
+    "style": "EDM, rave, bass house, big room, club banger, dance, BPM 140, unexpected drop, explosive drop, heavy drop, hard drop, groovy, driving, heavy sidechain, bouncing bass, rolling bass, fat bass, 808 bass, sub bass, punchy kick, hard kick, clap walls, fast hi hats, cinematic violin, epic violin, film score violin, emotional violin lead, wide supersaw, orchestral stinger, reverse cymbal, powerful, intense, high energy, dark glamorous, modern, underground, dense arrangement, memorable hook, studio quality, high fidelity, punchy mix, wide mix, deep low end, crystal clear, no clipping, professional mastering, spoken vocals, male vocal, shout, dry vocal, short staccato vocal, no long vowels, angry grin delivery",
+    "prompt": "[START WITH DROP]\n[TEMPO: 140 BPM]\n[KEY: D MINOR]\n[4/4]\n[instrumental]\n[Club rave only]\n[Not parade]\n[Not march]\n[Not fanfare]\n\n[DROP]\n[Instant club pump from the first hit]\n[No long build]\n[No soft intro]\n[Bouncing bass and rolling bass notes: D A D F then D A C A]\n[Fat bass, 808 bass, sub bass]\n[Punchy kick]\n[Heavy sidechain body bounce]\n[Clap walls]\n[Fast hi hats]\n[Epic cinematic violin plays a sticky film score hook over the groove]\n[Violin hook notes: D F A C then D F Bb A, long singing notes but club timed]\n[Violin tone like a dark movie theme, beautiful and sharp, not soft ballad]\n[Wide supersaw quietly supports the violin]\n[Keep this as a loop people can ride]\n[About thirty seconds]\n[No vocals]\n\n[TRIGGER]\n[Hard cut]\n[One signature trigger only]\n[Huge orchestral stinger hit]\n[Reverse cymbal suck into one beat hole]\n[Silence for one beat]\n\n[DROP]\n[Immediate drop loop, even more pumping]\n[Same bass identity denser: F A C Eb then F A D C]\n[Busier hats]\n[Violin returns bigger, same hook notes one octave higher: D F A C, D F Bb A]\n[Violin and bass locked]\n[This drop must slam and hypnotize]\n[About thirty seconds]\n[No vocals]\n\n[HARD CUT]\n[One beat hole]\n[spoken word]\n[dry vocal]\n[short staccato vocal]\n[shout]\n[Clear full words]\n[NO melodic singing]\n[NO word stretching]\n[Alone]\nDJ Зууббастик\n\n[DROP]\n[Back to the pump instantly]\n[No long build]\n[Violin hook again]\n[Bass bounce maximum]\n[About sixteen bars]\n[No vocals]\n\n[TRIGGER]\n[Same orchestral stinger]\n[One beat hole]\n\n[DROP]\n[Final denser peak loop]\n[Violin widest and most cinematic]\n[Rolling bass maximum bounce]\n[Clap walls]\n[Fast hats]\n[HARD ENDING]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "durationSec": 225,
+    "id": "film-violin-v2",
+    "title": "Film Violin (v2)",
+    "src": "tracks/film-violin-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Calm 126 club night with warm muted violin hook, glass ping and vinyl triggers.",
+    "bpm": 126,
+    "tags": [
+      "edm",
+      "club",
+      "violin",
+      "126 bpm",
+      "night",
+      "groove"
+    ],
+    "cover": "covers/night-violin.svg",
+    "style": "EDM, rave, deep house groove, club, dance, BPM 126, groovy, smooth drive, heavy sidechain, clean bass, bouncing bass, sub bass, punchy kick, soft clap, open hi hat, warm violin, intimate violin, muted violin, sultry film violin, late night cinema, glass ping, finger snap, vinyl scratch, stylish, modern, underground, chill club energy, spacious arrangement, memorable hook, studio quality, high fidelity, punchy mix, wide mix, deep low end, crystal clear, no clipping, professional mastering, spoken vocals, male vocal, dry vocal, short staccato vocal, no long vowels, calm confident delivery",
+    "prompt": "[START WITH DROP]\n[TEMPO: 126 BPM]\n[KEY: A MINOR]\n[4/4]\n[instrumental]\n[Club night only]\n[Not parade]\n[Not ballad]\n[Almost no builds]\n\n[DROP]\n[Calm club pump from bar one]\n[Clean bouncing bass notes: A E A C then A E G E]\n[Sub bass under]\n[Punchy kick]\n[Heavy sidechain soft pump]\n[Soft clap on two and four]\n[Open hi hats sparse]\n[Warm muted violin is the lead]\n[Different violin character: close mic, breathy bow, intimate film scene, not epic trailer]\n[Violin hook notes: A C E G then A C F E, held notes with tiny vibrato]\n[Glass ping accent on bar eight]\n[Finger snap accent on bar twelve]\n[Ride this loop]\n[About thirty five seconds]\n[No vocals]\n\n[TRIGGER]\n[One vinyl scratch flick]\n[One beat hole]\n[No snare build]\n[No riser wall]\n\n[DROP]\n[Same calm drop denser hats only]\n[Bass notes: C E G B then C E A G]\n[Violin returns with answering phrase notes: E G B D then E G C B]\n[Glass ping every eight bars]\n[About thirty seconds]\n[No vocals]\n\n[HARD CUT]\n[One beat hole]\n[spoken word]\n[dry vocal]\n[short staccato vocal]\n[calm confident delivery]\n[Clear full words]\n[NO melodic singing]\n[NO word stretching]\n[Alone]\nDJ Зууббастик\n\n[DROP]\n[Back to the warm violin loop instantly]\n[No build]\n[Main hook notes again: A C E G, A C F E]\n[Bass bounce calm and deep]\n[About twenty seconds]\n[No vocals]\n\n[TRIGGER]\n[Glass ping]\n[Finger snap]\n[One beat hole]\n\n[DROP]\n[Final calm peak]\n[Violin widest but still intimate]\n[Soft clap stacks]\n[Same groove]\n[HARD ENDING]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "durationSec": 202,
+    "id": "night-violin",
+    "title": "Night Violin",
+    "src": "tracks/night-violin.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Calm 126 club night with warm muted violin hook, glass ping and vinyl triggers.",
+    "bpm": 126,
+    "tags": [
+      "edm",
+      "club",
+      "violin",
+      "126 bpm",
+      "night",
+      "groove"
+    ],
+    "cover": "covers/night-violin.svg",
+    "style": "EDM, rave, deep house groove, club, dance, BPM 126, groovy, smooth drive, heavy sidechain, clean bass, bouncing bass, sub bass, punchy kick, soft clap, open hi hat, warm violin, intimate violin, muted violin, sultry film violin, late night cinema, glass ping, finger snap, vinyl scratch, stylish, modern, underground, chill club energy, spacious arrangement, memorable hook, studio quality, high fidelity, punchy mix, wide mix, deep low end, crystal clear, no clipping, professional mastering, spoken vocals, male vocal, dry vocal, short staccato vocal, no long vowels, calm confident delivery",
+    "prompt": "[START WITH DROP]\n[TEMPO: 126 BPM]\n[KEY: A MINOR]\n[4/4]\n[instrumental]\n[Club night only]\n[Not parade]\n[Not ballad]\n[Almost no builds]\n\n[DROP]\n[Calm club pump from bar one]\n[Clean bouncing bass notes: A E A C then A E G E]\n[Sub bass under]\n[Punchy kick]\n[Heavy sidechain soft pump]\n[Soft clap on two and four]\n[Open hi hats sparse]\n[Warm muted violin is the lead]\n[Different violin character: close mic, breathy bow, intimate film scene, not epic trailer]\n[Violin hook notes: A C E G then A C F E, held notes with tiny vibrato]\n[Glass ping accent on bar eight]\n[Finger snap accent on bar twelve]\n[Ride this loop]\n[About thirty five seconds]\n[No vocals]\n\n[TRIGGER]\n[One vinyl scratch flick]\n[One beat hole]\n[No snare build]\n[No riser wall]\n\n[DROP]\n[Same calm drop denser hats only]\n[Bass notes: C E G B then C E A G]\n[Violin returns with answering phrase notes: E G B D then E G C B]\n[Glass ping every eight bars]\n[About thirty seconds]\n[No vocals]\n\n[HARD CUT]\n[One beat hole]\n[spoken word]\n[dry vocal]\n[short staccato vocal]\n[calm confident delivery]\n[Clear full words]\n[NO melodic singing]\n[NO word stretching]\n[Alone]\nDJ Зууббастик\n\n[DROP]\n[Back to the warm violin loop instantly]\n[No build]\n[Main hook notes again: A C E G, A C F E]\n[Bass bounce calm and deep]\n[About twenty seconds]\n[No vocals]\n\n[TRIGGER]\n[Glass ping]\n[Finger snap]\n[One beat hole]\n\n[DROP]\n[Final calm peak]\n[Violin widest but still intimate]\n[Soft clap stacks]\n[Same groove]\n[HARD ENDING]",
+    "lyrics": [
+      "DJ Зууббастик"
+    ],
+    "durationSec": 193,
+    "id": "night-violin-v2",
+    "title": "Night Violin (v2)",
+    "src": "tracks/night-violin-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Dark deep EDM: muted guitar lead, sparse piano answers, low baritone DJ tag.",
+    "bpm": 124,
+    "tags": [
+      "edm",
+      "dark deep",
+      "guitar",
+      "124 bpm",
+      "club",
+      "rave"
+    ],
+    "cover": "covers/temnyy-grif.svg",
+    "style": "EDM, rave, dark deep house, dark electronic, deep club, dance, BPM 124, unexpected drop, heavy drop, groovy, driving, heavy sidechain, deep bass, clean bass, bouncing bass, sub bass, rumbling bass, punchy kick, soft clap, open hi hat, dry electric guitar, muted guitar plucks, clean guitar riff, felt piano, sparse piano, piano and guitar hybrid, dark atmosphere, stylish, modern, underground, hypnotic, high energy, wide arrangement, memorable hook, studio quality, high fidelity, punchy mix, wide mix, deep low end, crystal clear, no clipping, professional mastering, spoken vocals, male vocal, deep voice, low baritone, dry vocal, short staccato vocal, slow clear diction, no long vowels, calm menace delivery",
+    "prompt": "[START WITH DROP]\n[TEMPO: 124 BPM]\n[KEY: B MINOR]\n[4/4]\n[instrumental]\n[Dark deep club]\n[Not parade]\n[Not ballad]\n[NO BUILD]\n[NO RISER]\n[NO SNARE ROLL]\n[Drop at second zero]\n\n[DROP]\n[Dark deep EDM groove that actually pumps]\n[Deep bouncing bass notes: B F# B D then B F# A F#]\n[Sub bass and rumbling bass under]\n[Punchy kick]\n[Heavy sidechain]\n[Soft clap]\n[Open hats sparse]\n[Lead is a MIX of guitar and piano, never piano alone wrecking the track]\n[Dry muted electric guitar plays the main syncopated riff notes: B D F# A, then B E F# A]\n[Felt piano only answers with short sparse notes between guitar hits: F#, A, then C#, E]\n[Guitar is louder than piano]\n[Piano is decoration, guitar is the hook]\n[Dark moody tone, modern, not 2000s pop song]\n[Key click once every sixteen bars]\n[Ride this dark loop]\n[About forty seconds]\n[No vocals]\n\n[TRIGGER]\n[Muted guitar scrape one shot]\n[One beat hole]\n[No build]\n\n[DROP]\n[Same dark deep pump denser]\n[Bass notes: D F# A C then D F# B A]\n[Guitar riff variation: D F# A C#, then E G# B D]\n[Piano answers only on offbeats: A, C#, F#, sparse]\n[About thirty seconds]\n[No vocals]\n\n[HARD CUT]\n[One beat hole]\n[spoken word]\n[deep voice]\n[low baritone]\n[dry vocal]\n[short staccato vocal]\n[slow clear diction]\n[calm menace delivery]\n[Clear full words]\n[Say each syllable separately and correctly]\n[NO melodic singing]\n[NO word stretching]\n[NO cute voice]\n[NO bright announcer voice]\n[Alone]\nДиджей\nЗуубастик\n\n[DROP]\n[Instant dark deep drop]\n[Guitar and piano mix again]\n[Main guitar riff: B D F# A, B E F# A]\n[Piano sparse answers only]\n[About twenty five seconds]\n[No vocals]\n\n[TRIGGER]\n[Guitar scrape]\n[One beat hole]\n\n[DROP]\n[Final denser dark peak]\n[Deeper sub]\n[Guitar hook widest]\n[Piano still sparse]\n[HARD ENDING]",
+    "lyrics": [
+      "Диджей",
+      "Зуубастик"
+    ],
+    "durationSec": 226,
+    "id": "temnyy-grif",
+    "title": "Dark Fret",
+    "src": "tracks/temnyy-grif.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Dark deep EDM: muted guitar lead, sparse piano answers, low baritone DJ tag.",
+    "bpm": 124,
+    "tags": [
+      "edm",
+      "dark deep",
+      "guitar",
+      "124 bpm",
+      "club",
+      "rave"
+    ],
+    "cover": "covers/temnyy-grif.svg",
+    "style": "EDM, rave, dark deep house, dark electronic, deep club, dance, BPM 124, unexpected drop, heavy drop, groovy, driving, heavy sidechain, deep bass, clean bass, bouncing bass, sub bass, rumbling bass, punchy kick, soft clap, open hi hat, dry electric guitar, muted guitar plucks, clean guitar riff, felt piano, sparse piano, piano and guitar hybrid, dark atmosphere, stylish, modern, underground, hypnotic, high energy, wide arrangement, memorable hook, studio quality, high fidelity, punchy mix, wide mix, deep low end, crystal clear, no clipping, professional mastering, spoken vocals, male vocal, deep voice, low baritone, dry vocal, short staccato vocal, slow clear diction, no long vowels, calm menace delivery",
+    "prompt": "[START WITH DROP]\n[TEMPO: 124 BPM]\n[KEY: B MINOR]\n[4/4]\n[instrumental]\n[Dark deep club]\n[Not parade]\n[Not ballad]\n[NO BUILD]\n[NO RISER]\n[NO SNARE ROLL]\n[Drop at second zero]\n\n[DROP]\n[Dark deep EDM groove that actually pumps]\n[Deep bouncing bass notes: B F# B D then B F# A F#]\n[Sub bass and rumbling bass under]\n[Punchy kick]\n[Heavy sidechain]\n[Soft clap]\n[Open hats sparse]\n[Lead is a MIX of guitar and piano, never piano alone wrecking the track]\n[Dry muted electric guitar plays the main syncopated riff notes: B D F# A, then B E F# A]\n[Felt piano only answers with short sparse notes between guitar hits: F#, A, then C#, E]\n[Guitar is louder than piano]\n[Piano is decoration, guitar is the hook]\n[Dark moody tone, modern, not 2000s pop song]\n[Key click once every sixteen bars]\n[Ride this dark loop]\n[About forty seconds]\n[No vocals]\n\n[TRIGGER]\n[Muted guitar scrape one shot]\n[One beat hole]\n[No build]\n\n[DROP]\n[Same dark deep pump denser]\n[Bass notes: D F# A C then D F# B A]\n[Guitar riff variation: D F# A C#, then E G# B D]\n[Piano answers only on offbeats: A, C#, F#, sparse]\n[About thirty seconds]\n[No vocals]\n\n[HARD CUT]\n[One beat hole]\n[spoken word]\n[deep voice]\n[low baritone]\n[dry vocal]\n[short staccato vocal]\n[slow clear diction]\n[calm menace delivery]\n[Clear full words]\n[Say each syllable separately and correctly]\n[NO melodic singing]\n[NO word stretching]\n[NO cute voice]\n[NO bright announcer voice]\n[Alone]\nДиджей\nЗуубастик\n\n[DROP]\n[Instant dark deep drop]\n[Guitar and piano mix again]\n[Main guitar riff: B D F# A, B E F# A]\n[Piano sparse answers only]\n[About twenty five seconds]\n[No vocals]\n\n[TRIGGER]\n[Guitar scrape]\n[One beat hole]\n\n[DROP]\n[Final denser dark peak]\n[Deeper sub]\n[Guitar hook widest]\n[Piano still sparse]\n[HARD ENDING]",
+    "lyrics": [
+      "Диджей",
+      "Зуубастик"
+    ],
+    "durationSec": 212,
+    "id": "temnyy-grif-v2",
+    "title": "Dark Fret 2",
+    "src": "tracks/temnyy-grif-v2.mp3"
   }
 ]
