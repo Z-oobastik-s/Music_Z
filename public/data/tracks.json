@@ -9811,5 +9811,143 @@
     "id": "hardgroove-lion-v2",
     "title": "Hardgroove Lion 2",
     "src": "tracks/hardgroove-lion-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Riddim dubstep at 140 BPM with wobble bass, digital stabs and hyena cackles.",
+    "bpm": 140,
+    "tags": [
+      "riddim",
+      "dubstep",
+      "140 bpm",
+      "hyena",
+      "instrumental",
+      "wobble"
+    ],
+    "cover": "covers/riddim-hyena.svg",
+    "style": "2027 riddim dubstep, 140 BPM, half time drop, aggressive wobble bass, tight snare, dark digital stabs, hyena cackles, tape stop jump, reverse sweep, sudden silence before drop, instant bass hit on drop start, instrumental drop, bass solo, loud club master",
+    "prompt": "[Intro]\n[Hyena Cackle]\n[Digital Stabs]\n[Instrumental]\n\n[Build]\n[Reverse Sweep]\n[Hyena Cackle]\n[Tape Stop Jump]\n[Silence]\n\n[Drop]\n[Instant Bass Hit]\n[Instrumental Drop]\n[Wobble Bass Solo]\n[Hyena Cackle]\n\n[Break]\n[Hyena Cackle]\n[Digital Stabs]\n\n[Build]\n[Reverse Sweep]\n[Tape Stop Jump]\n[Silence]\n\n[Drop]\n[Spoken]\nDJ Зуббастик\n[Instant Bass Hit]\n[Instrumental Drop]\n[Wobble Bass Solo]\n\n[Break]\n[Hyena Cackle]\n\n[Final Drop]\n[Tape Stop Jump]\n[Silence]\n[Instant Bass Hit]\n[Instrumental Drop]\n[Hyena Cackle]\n\n[Outro]\n[Fade Out]",
+    "lyrics": [
+      "DJ Зуббастик"
+    ],
+    "durationSec": 221,
+    "id": "riddim-hyena",
+    "title": "Riddim Hyena",
+    "src": "tracks/riddim-hyena.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Riddim dubstep at 140 BPM with wobble bass, digital stabs and hyena cackles.",
+    "bpm": 140,
+    "tags": [
+      "riddim",
+      "dubstep",
+      "140 bpm",
+      "hyena",
+      "instrumental",
+      "wobble"
+    ],
+    "cover": "covers/riddim-hyena.svg",
+    "style": "2027 riddim dubstep, 140 BPM, half time drop, aggressive wobble bass, tight snare, dark digital stabs, hyena cackles, tape stop jump, reverse sweep, sudden silence before drop, instant bass hit on drop start, instrumental drop, bass solo, loud club master",
+    "prompt": "[Intro]\n[Hyena Cackle]\n[Digital Stabs]\n[Instrumental]\n\n[Build]\n[Reverse Sweep]\n[Hyena Cackle]\n[Tape Stop Jump]\n[Silence]\n\n[Drop]\n[Instant Bass Hit]\n[Instrumental Drop]\n[Wobble Bass Solo]\n[Hyena Cackle]\n\n[Break]\n[Hyena Cackle]\n[Digital Stabs]\n\n[Build]\n[Reverse Sweep]\n[Tape Stop Jump]\n[Silence]\n\n[Drop]\n[Spoken]\nDJ Зуббастик\n[Instant Bass Hit]\n[Instrumental Drop]\n[Wobble Bass Solo]\n\n[Break]\n[Hyena Cackle]\n\n[Final Drop]\n[Tape Stop Jump]\n[Silence]\n[Instant Bass Hit]\n[Instrumental Drop]\n[Hyena Cackle]\n\n[Outro]\n[Fade Out]",
+    "lyrics": [
+      "DJ Зуббастик"
+    ],
+    "durationSec": 202,
+    "id": "riddim-hyena-v2",
+    "title": "Riddim Hyena 2",
+    "src": "tracks/riddim-hyena-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Hard techno at 152 BPM with acid bass, siren wails and metal screeches.",
+    "bpm": 152,
+    "tags": [
+      "hard techno",
+      "152 bpm",
+      "acid",
+      "siren",
+      "instrumental",
+      "club"
+    ],
+    "cover": "covers/hard-techno-siren.svg",
+    "style": "2027 hard techno, 152 BPM, fast pounding kick, rapid hats, driving acid bass, siren wails, metal screeches, reverse sweep, tape stop jump, sudden silence before drop, instant kick hit on drop start, instrumental drop, acid solo, loud club master",
+    "prompt": "[Intro]\n[Siren Wail]\n[Acid Line]\n[Fast Hats]\n\n[Build]\n[Reverse Sweep]\n[Siren Wail]\n[Tape Stop Jump]\n[Silence]\n\n[Drop]\n[Instant Kick Hit]\n[Instrumental Drop]\n[Acid Solo]\n[Siren Wail]\n\n[Break]\n[Metal Screech]\n[Acid Line]\n\n[Build]\n[Reverse Sweep]\n[Tape Stop Jump]\n[Silence]\n\n[Drop]\n[Spoken]\nDJ Зуббастик\n[Instant Kick Hit]\n[Instrumental Drop]\n[Acid Solo]\n\n[Break]\n[Siren Wail]\n[Metal Screech]\n\n[Final Drop]\n[Tape Stop Jump]\n[Silence]\n[Instant Kick Hit]\n[Instrumental Drop]\n[Siren Wail]\n\n[Outro]\n[Fade Out]",
+    "lyrics": [
+      "DJ Зуббастик"
+    ],
+    "durationSec": 259,
+    "id": "hard-techno-siren",
+    "title": "Hard Techno Siren",
+    "src": "tracks/hard-techno-siren.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Hard techno at 152 BPM with acid bass, siren wails and metal screeches.",
+    "bpm": 152,
+    "tags": [
+      "hard techno",
+      "152 bpm",
+      "acid",
+      "siren",
+      "instrumental",
+      "club"
+    ],
+    "cover": "covers/hard-techno-siren.svg",
+    "style": "2027 hard techno, 152 BPM, fast pounding kick, rapid hats, driving acid bass, siren wails, metal screeches, reverse sweep, tape stop jump, sudden silence before drop, instant kick hit on drop start, instrumental drop, acid solo, loud club master",
+    "prompt": "[Intro]\n[Siren Wail]\n[Acid Line]\n[Fast Hats]\n\n[Build]\n[Reverse Sweep]\n[Siren Wail]\n[Tape Stop Jump]\n[Silence]\n\n[Drop]\n[Instant Kick Hit]\n[Instrumental Drop]\n[Acid Solo]\n[Siren Wail]\n\n[Break]\n[Metal Screech]\n[Acid Line]\n\n[Build]\n[Reverse Sweep]\n[Tape Stop Jump]\n[Silence]\n\n[Drop]\n[Spoken]\nDJ Зуббастик\n[Instant Kick Hit]\n[Instrumental Drop]\n[Acid Solo]\n\n[Break]\n[Siren Wail]\n[Metal Screech]\n\n[Final Drop]\n[Tape Stop Jump]\n[Silence]\n[Instant Kick Hit]\n[Instrumental Drop]\n[Siren Wail]\n\n[Outro]\n[Fade Out]",
+    "lyrics": [
+      "DJ Зуббастик"
+    ],
+    "durationSec": 263,
+    "id": "hard-techno-siren-v2",
+    "title": "Hard Techno Siren 2",
+    "src": "tracks/hard-techno-siren-v2.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Desert western bass at 124 BPM with twang guitar, coyote howls and rattlesnake rattle.",
+    "bpm": 124,
+    "tags": [
+      "western",
+      "desert",
+      "124 bpm",
+      "coyote",
+      "instrumental",
+      "twang"
+    ],
+    "cover": "covers/desert-western-bass.svg",
+    "style": "2027 desert western bass, 124 BPM, spacious groove, dusty kick, warm rolling bass, cowboy twang guitar stabs, desert wind, coyote howls, rattlesnake rattle, sandstorm texture, pyramid desert atmosphere, reverse sweep, sudden silence before drop, instant bass hit on drop start, instrumental drop, guitar solo, wide open master",
+    "prompt": "[Intro]\n[Desert Wind]\n[Coyote Howl]\n[Twang Guitar]\n\n[Build]\n[Rattlesnake Rattle]\n[Sandstorm]\n[Reverse Sweep]\n[Silence]\n\n[Drop]\n[Instant Bass Hit]\n[Instrumental Drop]\n[Twang Guitar Solo]\n[Coyote Howl]\n\n[Break]\n[Desert Wind]\n[Rattlesnake Rattle]\n[Twang Guitar]\n\n[Build]\n[Sandstorm]\n[Reverse Sweep]\n[Silence]\n\n[Drop]\n[Spoken]\nDJ Зуббастик\n[Instant Bass Hit]\n[Instrumental Drop]\n[Bass Solo]\n\n[Break]\n[Coyote Howl]\n[Desert Wind]\n\n[Final Drop]\n[Reverse Sweep]\n[Silence]\n[Instant Bass Hit]\n[Instrumental Drop]\n[Coyote Howl]\n\n[Outro]\n[Desert Wind]\n[Fade Out]",
+    "lyrics": [
+      "DJ Зуббастик"
+    ],
+    "durationSec": 298,
+    "id": "desert-western-bass",
+    "title": "Desert Western Bass",
+    "src": "tracks/desert-western-bass.mp3"
+  },
+  {
+    "artist": "Zoobastiks",
+    "description": "Desert western bass at 124 BPM with twang guitar, coyote howls and rattlesnake rattle.",
+    "bpm": 124,
+    "tags": [
+      "western",
+      "desert",
+      "124 bpm",
+      "coyote",
+      "instrumental",
+      "twang"
+    ],
+    "cover": "covers/desert-western-bass.svg",
+    "style": "2027 desert western bass, 124 BPM, spacious groove, dusty kick, warm rolling bass, cowboy twang guitar stabs, desert wind, coyote howls, rattlesnake rattle, sandstorm texture, pyramid desert atmosphere, reverse sweep, sudden silence before drop, instant bass hit on drop start, instrumental drop, guitar solo, wide open master",
+    "prompt": "[Intro]\n[Desert Wind]\n[Coyote Howl]\n[Twang Guitar]\n\n[Build]\n[Rattlesnake Rattle]\n[Sandstorm]\n[Reverse Sweep]\n[Silence]\n\n[Drop]\n[Instant Bass Hit]\n[Instrumental Drop]\n[Twang Guitar Solo]\n[Coyote Howl]\n\n[Break]\n[Desert Wind]\n[Rattlesnake Rattle]\n[Twang Guitar]\n\n[Build]\n[Sandstorm]\n[Reverse Sweep]\n[Silence]\n\n[Drop]\n[Spoken]\nDJ Зуббастик\n[Instant Bass Hit]\n[Instrumental Drop]\n[Bass Solo]\n\n[Break]\n[Coyote Howl]\n[Desert Wind]\n\n[Final Drop]\n[Reverse Sweep]\n[Silence]\n[Instant Bass Hit]\n[Instrumental Drop]\n[Coyote Howl]\n\n[Outro]\n[Desert Wind]\n[Fade Out]",
+    "lyrics": [
+      "DJ Зуббастик"
+    ],
+    "durationSec": 306,
+    "id": "desert-western-bass-v2",
+    "title": "Desert Western Bass 2",
+    "src": "tracks/desert-western-bass-v2.mp3"
   }
 ]
